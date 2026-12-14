@@ -1,0 +1,262 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<style>* {
+    box-sizing: border-box;
+}
+
+:root {
+  --white: #ffffff;
+  --grey: #f3f3f2;
+  --Line-color: #979797;
+  --font-color: #484848;
+}
+
+/* Text styles */
+
+h1 {
+  font-family: Helvetica;
+  font-size: 3.3vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 3.5vw;
+  letter-spacing: normal;
+  color: #484848;
+}
+
+h2 {
+  font-family: Helvetica;
+  font-size: 2.4vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 2.5vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin:0px;
+}
+
+h3 {
+  font-family: Helvetica;
+  font-size: 1.9vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 2vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin:0px;
+}
+
+
+h4 {
+  font-family: Helvetica;
+  font-size: 1.3vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin:0px;
+}
+
+p,th,td {
+  font-family: Helvetica;
+  font-size: 1.2vw;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin-top:0.5vw;
+  margin-bottom:0.5vw;
+}
+
+
+table
+{
+	
+	/*border: 2px solid black;*/
+	width: 100%;
+	
+}
+table, th, td
+{
+border-collapse: collapse;
+}
+tr
+{
+	vertical-align: top;
+}
+tr:nth-child(even) {
+    background-color: #f3f3f2;
+}
+
+td
+{
+	vertical-align: top;
+	border-bottom:1px solid #979797;
+	/*border:2px solid black;*/
+}
+
+
+th
+{
+	border-bottom: 2px solid #979797;
+	font-weight:normal;
+}
+
+
+td.UBLLine
+{
+	color:#979797;
+	margin: 0em;
+}
+
+hr
+{
+color:var(--Line-color);
+
+}
+
+
+
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+[class*="col-"] {
+    float: left;
+    padding: 1px;
+	margin-top:1px;
+	border: solid 0px #979797;
+}
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+#bottomrow{
+
+border-bottom:2px solid #979797;
+}
+#wrapper{
+padding:1vw;
+border: 1px solid #979797;
+}
+#footer
+{
+border-top: 2px solid #979797;
+background-color: #f3f3f2;
+padding:0px;
+margin-top:1vw;
+}
+#header
+{
+padding: 0.5vw;
+}
+#headerrow
+{
+padding-top:1vw;
+border-bottom:1px solid #979797;
+}
+#tablerow
+{
+padding-top:1vw;
+}
+
+</style>
+<head>
+<link rel="Stylesheet" type="text/css" href="PEPPOL.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PEPPOL BIS 3 Order</title>
+</head>
+<body><div id="wrapper">
+<div class="row" id="bottomrow">
+<div class="col-6">
+<h2 style="margin-bottom:0px">Tilaus</h2>
+<h3 style="margin-top:0px"></h3>
+<h1>Myyvä Yritys Oy</h1>
+</div>
+<div class="col-6" id="header">
+<div class="col-6"><p align="left"><b>Tilauksen päivämäärä</b><br>2024-01-15 <br></p></div>
+<div class="col-6">
+<p align="left"><b>Tilauksen tunnus</b><br>PO-12345<br></p>
+<p align="left"><b>Myyntitilauksen viite</b><br><br></p>
+<p align="left"><b>Alennus-/lisätunnus</b><br><br></p>
+<p align="left"><b>Maksettava summa</b><br> EUR<br></p>
+</div>
+</div>
+</div>
+<div class="row" id="headerrow">
+<div class="col-3"><p><b>OSTAJA</b><br>Ostajan kaupallinen nimiOstava Yritys Oy<br><b>Osoite</b><br><span class="UBLStreetName">Ostajan osoiterivi 1: Kauppakatu 1</span><span class="UBLCityName"><br>Ostajan postinumero: 00100 Ostajan postitoimipaikka: Helsinki</span><br>Ostajan maakoodi: FI</p></div>
+<div class="col-3"><p></p></div>
+<div class="col-6"></div>
+</div>
+<div class="row" id="headerrow">
+<div class="col-3"></div>
+<div class="col-3"></div>
+<div class="col-6"><p></p></div>
+</div>
+<div class="col-12">
+<br><h3>TILAUSRIVIT</h3>
+</div>
+<div class="row" id="tablerow"><div class="col-12"><table>
+<tr class="UBLOrderLineHeader">
+<th align="left" valign="top" width="5%"><b>Rivi</b></th>
+<th align="left" valign="top" width="10%"><b>Tuotetunnus</b></th>
+<th align="left" valign="top" width="35%"><b>Tuote</b></th>
+<th valign="top" align="left" width="10%"><b>Määrä</b></th>
+<th align="left" valign="top" width="10%"><b>Yksikköhinta</b></th>
+<th align="left" valign="top" width="10%"><b>ALV-%</b></th>
+<th align="left" valign="top" width="10%"><b>Rivin lisä<br>Rivin alennus</b></th>
+<th align="right" valign="top" width="10%"><b>Nettosumma</b></th>
+</tr>
+<tr>
+<td>1</td>
+<td></td>
+<td>Testituote<br><br><small></small>
+</td>
+<td align="left">10 kpl<br><small>(Yksikkö: C62)</small>
+</td>
+<td>10.00 EUR</td>
+<td></td>
+<td></td>
+<td align="right">100.00</td>
+</tr>
+</table></div></div>
+<div class="row" id="sum">
+<div class="col-6"><p align="left"><b>Rivisummat yhteensä: </b></p></div>
+<div class="col-6"><p align="right"><b> </b></p></div>
+</div>
+<div class="row" id="headerrow">
+<div class="col-6"><h2 align="left">Maksettava summa: </h2></div>
+<div class="col-6"><h2 align="right"> </h2></div>
+</div>
+<div class="row" id="footer">
+<div class="col-4"><p><b>MYYJÄ</b><br>Myyjän nimi: <b>Myyvä Yritys Oy</b><br><b>Osoite</b></p></div>
+<div class="col-4"></div>
+<div class="col-4"></div>
+</div>
+<div class="row" id="tablerow"><div class="col-12"><p><small>Myyjän verkkolaskuosoite: 003787654321
+											[0037]
+										<br>Ostajan verkkolaskuosoite: 003712345678
+										[0037]
+										<br>Laskutettavan verkko-osoite: <br><br>Liiketoimintaprosessin tyyppi: urn:fdc:peppol.eu:poacc:bis:ordering:3<br>Määrittelytunnus: urn:fdc:peppol.eu:poacc:trns:order:3<br><br>This Order visualization is generated from SFTI BIS Order 3 XSL Stylesheet Version 1.1<br></small></p></div></div>
+</div></body>
+</html>
