@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<CodeList xmlns="http://docs.oasis-open.org/codelist/ns/genericode/1.0/">
+	<Identification>
+		<ShortName>UNCL5189</ShortName>
+		<Version></Version>
+		<CanonicalUri></CanonicalUri>
+		<CanonicalVersionUri></CanonicalVersionUri>
+	</Identification>
+	<ColumnSet>
+		<Column Id="code" Use="required">
+			<ShortName>Code</ShortName>
+			<Data Type="string"/>
+		</Column>
+		<Column Id="name" Use="optional">
+			<ShortName>Name</ShortName>
+			<Data Type="string"/>
+		</Column>
+		<Key Id="codeKey">
+			<ShortName>CodeKey</ShortName>
+			<ColumnRef Ref="code"/>
+		</Key>
+	</ColumnSet>
+	<SimpleCodeList>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>41</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Bonus aikataulua edellä valmistuneesta työstä</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>42</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Muu bonus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>60</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Valmistajan kuluttaja-alennus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>62</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Sotilasaseman perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>63</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Työtapaturman perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>64</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Erityissopimus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>65</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tuotantovirhealennus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>66</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Uuden myyntipisteen alennus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>67</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Näytealennus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>68</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Poistuvan valikoiman alennus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>70</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Incoterm-alennus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>71</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Myyntipisteen kynnysalennus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>88</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Materiaalilisä/-vähennys</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>95</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Alennus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>100</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Erityishyvitys</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>102</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kiinteä pitkäaikainen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>103</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tilapäinen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>104</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vakio</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>105</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vuosiliikevaihto</SimpleValue>
+			</Value>
+		</Row>
+	</SimpleCodeList>
+</CodeList>

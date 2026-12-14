@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<CodeList xmlns="http://docs.oasis-open.org/codelist/ns/genericode/1.0/">
+  <Identification>
+    <ShortName>Status Clarification Reason Code</ShortName>
+    <Version/>
+    <CanonicalUri/>
+    <CanonicalVersionUri/>
+  </Identification>
+  <ColumnSet>
+    <Column Id="code" Use="required">
+      <ShortName>Code</ShortName>
+      <Data Type="string"/>
+    </Column>
+    <Column Id="name" Use="optional">
+      <ShortName>Name</ShortName>
+      <Data Type="string"/>
+    </Column>
+    <Key Id="codeKey">
+      <ShortName>CodeKey</ShortName>
+      <ColumnRef Ref="code"/>
+    </Key>
+  </ColumnSet>
+  <SimpleCodeList>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>NON</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Ei huomautettavaa</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>REF</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Viitteet virheelliset</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>LEG</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Lakisääteiset tiedot virheelliset</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>REC</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Vastaanottaja tuntematon</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>QUA</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Tuotteen laatu riittämätön</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>DEL</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Toimitusongelmia</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>PRI</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Hinnat virheelliset</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>QTY</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Määrä virheellinen</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>REF</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Viitteet virheelliset</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>ITM</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Tuotteet virheelliset</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>PAY</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Maksuehdot virheelliset</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>UNR</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Ei tunnistettu</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>FIN</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Rahoitustiedot virheelliset</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>PPD</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Osittain maksettu</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>OTH</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Muu</SimpleValue>
+      </Value>
+    </Row>
+  </SimpleCodeList>
+</CodeList>

@@ -1,0 +1,1474 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<CodeList xmlns="http://docs.oasis-open.org/codelist/ns/genericode/1.0/">
+	<Identification>
+		<ShortName>UNCL7161</ShortName>
+		<Version></Version>
+		<CanonicalUri></CanonicalUri>
+		<CanonicalVersionUri></CanonicalVersionUri>
+	</Identification>
+	<ColumnSet>
+		<Column Id="code" Use="required">
+			<ShortName>Code</ShortName>
+			<Data Type="string"/>
+		</Column>
+		<Column Id="name" Use="optional">
+			<ShortName>Name</ShortName>
+			<Data Type="string"/>
+		</Column>
+		<Key Id="codeKey">
+			<ShortName>CodeKey</ShortName>
+			<ColumnRef Ref="code"/>
+		</Key>
+	</ColumnSet>
+	<SimpleCodeList>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Mainonta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tietoliikenne</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tekninen muutos</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAD</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tilausvalmistus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAE</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kulut</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAF</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Toimipaikan ulkopuolinen työ</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAH</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lisäkäsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAI</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Todistaminen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAS</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Hyväksyntä</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAT</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Pikatoimitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAV</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Erikoisrakentaminen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAY</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lentoasemapalvelut</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AAZ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Käyttöoikeus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Pakollinen varastointi</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABB</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Polttoaineen poisto</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Toimitus lentokoneeseen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABD</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Ylityö</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABF</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Työkalut</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABK</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Sekalaiset</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABL</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lisäpakkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABN</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lastin tuenta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABR</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kontitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABS</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Pahvilaatikkopakkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABT</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Säkkikankaaseen kääriminen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ABU</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Polyeteenikalvopakkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ACF</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Muu käsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ACG</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Emalointi</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ACH</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lämpökäsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ACI</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Pinnoitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ACJ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Maalaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ACK</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kiillotus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ACL</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Pohjamaalaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ACM</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Suojakäsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ACS</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Sovitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lähetysten yhdistely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADE</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Konossementti</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADJ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Ilmatyynypakkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADK</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Siirto</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADL</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Liukuarkki</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADM</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Sidonta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADN</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rikkoutuneen palautuspakkauksen korjaus tai vaihto</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADO</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tehokas logistiikka</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADP</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Myymälämarkkinointi</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADQ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tuotevalikoima</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADR</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Muut palvelut</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADT</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Nouto</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADW</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Krooninen sairaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADY</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Uuden tuotteen lanseeraus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ADZ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Suoratoimitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Reitin muutos</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEB</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Irtikytkentä</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Jakelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AED</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vaarallisen lastin käsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEF</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vuokrat ja leasingmaksut</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEH</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Sijaintikohtainen hintaero</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEI</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lentokoneen tankkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEJ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Polttoaineen toimitus varastoon</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEK</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Jälkivaatimus (postiennakko)</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEL</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Pientilauksen käsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEM</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Toimisto- tai hallintopalvelut</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEN</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Takuu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEO</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Keräys ja kierrätys</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEP</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tekijänoikeusmaksun periminen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AES</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Eläinlääkärintarkastus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AET</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Eläkeläispalvelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEU</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lääkkeiden vapaakortin haltija</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEV</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Ympäristönsuojelupalvelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEW</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Ympäristön puhdistuspalvelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEX</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kansallinen sekkien käsittelypalvelu tilialueen ulkopuolella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEY</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kansallinen maksupalvelu tilialueen ulkopuolella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AEZ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kansallinen maksupalvelu tilialueen sisällä</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AJ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Oikaisut</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>AU</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Todentaminen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Luettelointi</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAB</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lähikuljetus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAD</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Sertifiointi</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAE</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vaatimustenmukaisuustodistus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAF</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Alkuperätodistus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAI</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Leikkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAJ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Konsulipalvelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAK</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Asiakkaan nouto</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAL</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Palkanmaksupalvelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAM</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rahankuljetus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAN</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Verkkopankkipalvelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAO</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kahdenvälisen sopimuksen mukainen palvelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAP</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vakuutusvälityspalvelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAQ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Sekin laatiminen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAR</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Etuoikeutettu esillepanopaikka</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAS</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Nosturi</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAT</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Erikoisväripalvelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAU</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lajittelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAV</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Akkujen ja paristojen keräys ja kierrätys</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CAW</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tuotteen takaisinottomaksu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CD</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vaunun lastaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CG</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Puhdistus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CS</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Savukkeiden veromerkintä</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>CT</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Laskenta ja uudelleenlaskenta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>DAB</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Asettelu ja suunnittelu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>DAD</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kuljettajan suorittama purku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>DL</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Toimitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>EG</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kaiverrus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>EP</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Toimituksen kiirehtiminen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ER</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Valuuttakurssitakuu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>FAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Valmistus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>FAB</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rahdin tasaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>FAC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rahdin erikoiskäsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>FC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rahti</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>FH</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Täyttö/käsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>FI</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rahoitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>GAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Hionta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>HAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Letku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>HD</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Käsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>HH</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Nosto ja kuljetus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>IAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Asennus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>IAB</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Asennus ja takuu</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ID</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Toimitus sisätiloihin</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>IF</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tarkastus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>IR</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Asennus ja koulutus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>IS</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Laskutus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>KO</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kosher-käsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>L1</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rahdinkuljettajan suorittama laskenta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>LA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Etiketöinti</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>LAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Työ</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>LAB</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Korjaus ja palautus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>LF</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Laillistaminen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>MAE</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kiinnitys</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>MI</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Laskun postitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ML</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Laskun postitus jokaiseen toimipaikkaan</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>NAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Palauttamattomat pakkaukset</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>OA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Ulkopuoliset kaapeliliittimet</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>PA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lasku lähetyksen mukana</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>PAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Fosfatointi (teräksen käsittely)</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>PC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Pakkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>PL</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lavaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>RAB</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Uudelleenpakkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>RAC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Korjaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>RAD</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Palautuspakkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>RAF</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Uudelleenvarastointi</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>RE</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Uudelleentoimitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>RF</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kunnostus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>RH</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rautatievaunun vuokra</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>RV</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lastaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>SA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tavaran pelastus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>SAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Lähetys ja käsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>SAD</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Erikoispakkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>SAE</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Leimaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>SAI</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vastaanottajan suorittama purku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>SG</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kutistekalvopakkaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>SH</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Erikoiskäsittely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>SM</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Erikoisviimeistely</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>SU</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Asetustyö</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>TAB</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Säiliön vuokraus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>TAC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Testaus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>TT</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kuljetus – laskutus kolmannelta osapuolelta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>TV</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Myyjän järjestämä kuljetus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>V1</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Toimitus piha-alueelle</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>V2</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Toimitus lastauslaiturille</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>WH</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Varastointi</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>XAA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Saman päivän lähetysten yhdistäminen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>YY</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Jaettu nouto</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>ZZZ</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kahdenvälisesti sovittu</SimpleValue>
+			</Value>
+		</Row>
+	</SimpleCodeList>
+</CodeList>

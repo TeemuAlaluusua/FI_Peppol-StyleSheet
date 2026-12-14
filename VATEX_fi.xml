@@ -1,0 +1,730 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<CodeList xmlns="http://docs.oasis-open.org/codelist/ns/genericode/1.0/">
+	<Identification>
+		<ShortName>VATEX</ShortName>
+		<Version></Version>
+		<CanonicalUri></CanonicalUri>
+		<CanonicalVersionUri></CanonicalVersionUri>
+	</Identification>
+	<ColumnSet>
+		<Column Id="code" Use="required">
+			<ShortName>Code</ShortName>
+			<Data Type="string"/>
+		</Column>
+		<Column Id="name" Use="optional">
+			<ShortName>Name</ShortName>
+			<Data Type="string"/>
+		</Column>
+		<Key Id="codeKey">
+			<ShortName>CodeKey</ShortName>
+			<ColumnRef Ref="code"/>
+		</Key>
+	</ColumnSet>
+	<SimpleCodeList>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-79-C</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 79 artiklan c alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1A</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan a alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1B</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan b alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1C</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan c alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1D</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan d alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1E</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan e alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1F</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan f alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1G</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan g alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1H</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan h alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1I</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan i alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1J</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan j alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1K</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan k alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1L</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan l alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1M</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan m alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1N</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan n alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1O</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan o alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1P</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan p alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-132-1Q</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 132 artiklan 1 kohdan q alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-135-1</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 135 artiklan 1 kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1A</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan a alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1B</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan b alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1C</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan c alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1D</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan d alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1E</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan e alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1F</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan f alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1FA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan fa alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1G</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan g alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1H</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan h alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1I</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan i alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1J</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan j alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1K</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan k alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-143-1L</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 143 artiklan 1 kohdan l alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-144</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 144 artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-146-1E</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 146 artiklan 1 kohdan e alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-148</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 148 artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-148-A</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 148 artiklan a alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-148-B</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 148 artiklan b alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-148-C</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 148 artiklan c alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-148-D</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 148 artiklan d alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-148-E</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 148 artiklan e alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-148-F</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 148 artiklan f alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-148-G</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 148 artiklan g alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-151</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 151 artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-151-1A</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 151 artiklan 1 kohdan a alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-151-1AA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 151 artiklan 1 kohdan aa alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-151-1B</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 151 artiklan 1 kohdan b alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-151-1C</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 151 artiklan 1 kohdan c alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-151-1D</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 151 artiklan 1 kohdan d alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-151-1E</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 151 artiklan 1 kohdan e alakohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-159</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 159 artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-309</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Matkatoimistojen EU:n ulkopuolella suorittamat palvelut</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-AE</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Käännetty verovelvollisuus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-D</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Käytettyjen kulkuneuvojen yhteisöhankinta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-F</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Käytettyjen tavaroiden yhteisöhankinta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-G</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vienti EU:n ulkopuolelle</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-I</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Taide-esineiden yhteisöhankinta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-IC</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Yhteisömyynti</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-O</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Ei arvonlisäveron alainen</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-J</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Keräily- ja antiikkiesineiden yhteisöhankinta</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-FRANCHISE</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Ranskan kotimainen pienyritysten ALV-vapautus (franchise en base)</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CNWVAT</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Ranskan kotimainen hyvityslasku ilman ALV:tä (toimittaja luopunut alennuksen ALV:stä)</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-EU-153</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton direktiivin 2006/112/EY 153 artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261-1</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 artiklan 1 kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261-2</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 artiklan 2 kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261-3</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 artiklan 3 kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261-4</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 artiklan 4 kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261-5</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 artiklan 5 kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261-7</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 artiklan 7 kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261-8</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 artiklan 8 kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261A</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 A artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261B</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 B artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261C-1</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 C artiklan 1° kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261C-2</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 C artiklan 2° kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261C-3</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 C artiklan 3° kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261D-1</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 D artiklan 1° kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261D-1BIS</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 D artiklan 1° bis kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261D-2</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 D artiklan 2° kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261D-3</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 D artiklan 3° kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261D-4</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 D artiklan 4° kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261E-1</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 E artiklan 1° kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI261E-2</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 261 E artiklan 2° kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI277A</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 277 A artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI275</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 275 artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-298SEXDECIESA</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 298 sexdecies A artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-CGI295</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 295 artiklan perusteella</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>VATEX-FR-AE</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroton Ranskan yleisen verolain (CGI) 283 artiklan 2 kohdan perusteella</SimpleValue>
+			</Value>
+		</Row>
+	</SimpleCodeList>
+</CodeList>

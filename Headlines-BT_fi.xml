@@ -1,0 +1,2384 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SemanticModel>
+	<BusinessTerm id="BT-1">
+		<TermName>Laskun numero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-2">
+		<TermName>Laskun päivämäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-3">
+		<TermName>Laskun tyyppikoodi</TermName>
+		<DisplayName>Laskun tyyppi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-5">
+		<TermName>Laskun valuuttakoodi</TermName>
+		<DisplayName>Laskun valuutta</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-6">
+		<TermName>Arvonlisäveron kirjanpitovaluutan koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-7">
+		<TermName>Arvonlisäveron kohdistuspäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-8">
+		<TermName>Arvonlisäveron kohdistuspäivän koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-9">
+		<TermName>Eräpäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-10">
+		<TermName>Ostajan viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-11">
+		<TermName>Projektiviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-12">
+		<TermName>Sopimusviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-13">
+		<TermName>Ostotilauksen viite</TermName>
+		<DisplayName>Tilausviite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-14">
+		<TermName>Myyntitilauksen viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-15">
+		<TermName>Vastaanottoilmoituksen viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-16">
+		<TermName>Lähetysilmoituksen viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-17">
+		<TermName>Tarjouskilpailun tai hankintaerän viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-18">
+		<TermName>Laskutettavan kohteen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-18-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+		<DisplayName>Kohteen tyyppi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-19">
+		<TermName>Ostajan tiliöintiviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-20">
+		<TermName>Maksuehdot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-1">
+		<TermName>LASKUN LISÄTIEDOT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-21">
+		<TermName>Laskun lisätiedon aihekoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-22">
+		<TermName>Laskun lisätieto</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-2">
+		<TermName>PROSESSINOHJAUS</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-23">
+		<TermName>Liiketoimintaprosessin tyyppi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-24">
+		<TermName>Määrityksen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-3">
+		<TermName>VIITTAUS AIEMPAAN LASKUUN</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-25">
+		<TermName>Aiemman laskun viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-26">
+		<TermName>Aiemman laskun päivämäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-4">
+		<TermName>MYYJÄ</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-27">
+		<TermName>Myyjän nimi</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-28">
+		<TermName>Myyjän kauppanimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-29">
+		<TermName>Myyjän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-29-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-30">
+		<TermName>Myyjän virallinen rekisteröintitunnus</TermName>
+		<DisplayName>Yritystunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-30-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-31">
+		<TermName>Myyjän ALV-tunnus</TermName>
+		<DisplayName>ALV-tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-32">
+		<TermName>Myyjän verorekisteröintitunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-33">
+		<TermName>Myyjän oikeudelliset lisätiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-34">
+		<TermName>Myyjän sähköinen osoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-34-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-5">
+		<TermName>MYYJÄN POSTIOSOITE</TermName>
+		<DisplayName>Osoite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-35">
+		<TermName>Myyjän osoiterivi 1</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-36">
+		<TermName>Myyjän osoiterivi 2</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-162">
+		<TermName>Myyjän osoiterivi 3</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-37">
+		<TermName>Myyjän postitoimipaikka</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-38">
+		<TermName>Myyjän postinumero</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-39">
+		<TermName>Myyjän maan osa-alue</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-40">
+		<TermName>Myyjän maakoodi</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BG-6">
+		<TermName>MYYJÄN YHTEYSTIEDOT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-41">
+		<TermName>Myyjän yhteyshenkilö</TermName>
+		<DisplayName>Yhteyshenkilö</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-42">
+		<TermName>Myyjän yhteyshenkilön puhelinnumero</TermName>
+		<DisplayName>Puhelin</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-43">
+		<TermName>Myyjän yhteyshenkilön sähköpostiosoite</TermName>
+		<DisplayName>Sähköposti</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-7">
+		<TermName>OSTAJA</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-44">
+		<TermName>Ostajan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-45">
+		<TermName>Ostajan kauppanimi</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-46">
+		<TermName>Ostajan tunnus</TermName>
+		<DisplayName>Tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-46-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+		<DisplayName>Tunnuksen tyyppi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-47">
+		<TermName>Ostajan virallinen rekisteröintitunnus</TermName>
+		<DisplayName>Yritystunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-47-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-48">
+		<TermName>Ostajan ALV-tunnus</TermName>
+		<DisplayName>ALV-tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-49">
+		<TermName>Ostajan sähköinen osoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-49-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-8">
+		<TermName>OSTAJAN POSTIOSOITE</TermName>
+		<DisplayName>Osoite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-50">
+		<TermName>Ostajan osoiterivi 1</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-51">
+		<TermName>Ostajan osoiterivi 2</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-163">
+		<TermName>Ostajan osoiterivi 3</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-52">
+		<TermName>Ostajan postitoimipaikka</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-53">
+		<TermName>Ostajan postinumero</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-54">
+		<TermName>Ostajan maan osa-alue</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-55">
+		<TermName>Ostajan maakoodi</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BG-9">
+		<TermName>OSTAJAN YHTEYSTIEDOT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-56">
+		<TermName>Ostajan yhteyshenkilö</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-57">
+		<TermName>Ostajan yhteyshenkilön puhelinnumero</TermName>
+		<DisplayName>Puhelin</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-58">
+		<TermName>Ostajan yhteyshenkilön sähköpostiosoite</TermName>
+		<DisplayName>Sähköposti</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-10">
+		<TermName>MAKSUNSAAJA</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-59">
+		<TermName>Maksunsaajan nimi</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-60">
+		<TermName>Maksunsaajan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-60-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-61">
+		<TermName>Maksunsaajan virallinen rekisteröintitunnus</TermName>
+		<DisplayName>Yritystunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-61-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-11">
+		<TermName>MYYJÄN VEROEDUSTAJA</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-62">
+		<TermName>Myyjän veroedustajan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-63">
+		<TermName>Myyjän veroedustajan ALV-tunnus</TermName>
+		<DisplayName>ALV-tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-12">
+		<TermName>MYYJÄN VEROEDUSTAJAN POSTIOSOITE</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-64">
+		<TermName>Veroedustajan osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-65">
+		<TermName>Veroedustajan osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-164">
+		<TermName>Veroedustajan osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-66">
+		<TermName>Veroedustajan postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-67">
+		<TermName>Veroedustajan postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-68">
+		<TermName>Veroedustajan maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-69">
+		<TermName>Veroedustajan maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-13">
+		<TermName>TOIMITUSTIEDOT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-70">
+		<TermName>Toimituksen vastaanottajan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-71">
+		<TermName>Toimituspaikan tunnus</TermName>
+		<DisplayName>Toimituspaikan tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-71-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-72">
+		<TermName>Toteutunut toimituspäivä</TermName>
+		<DisplayName>Toimituspäivä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-14">
+		<TermName>LASKUTUSKAUSI</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-73">
+		<TermName>Laskutuskauden alkupäivä</TermName>
+		<DisplayName>Kauden alkupäivä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-74">
+		<TermName>Laskutuskauden loppupäivä</TermName>
+		<DisplayName>Kauden loppupäivä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-15">
+		<TermName>TOIMITUSOSOITE</TermName>
+		<DisplayName>Osoite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-75">
+		<TermName>Toimitusosoitteen osoiterivi 1</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-76">
+		<TermName>Toimitusosoitteen osoiterivi 2</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-165">
+		<TermName>Toimitusosoitteen osoiterivi 3</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-77">
+		<TermName>Toimitusosoitteen postitoimipaikka</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-78">
+		<TermName>Toimitusosoitteen postinumero</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-79">
+		<TermName>Toimitusosoitteen maan osa-alue</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BT-80">
+		<TermName>Toimitusosoitteen maakoodi</TermName>
+		<DisplayName/>
+	</BusinessTerm>
+	<BusinessTerm id="BG-16">
+		<TermName>MAKSUTIEDOT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-81">
+		<TermName>Maksutavan tyyppikoodi</TermName>
+		<DisplayName>Maksutapa</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-82">
+		<TermName>Maksutavan kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-83">
+		<TermName>Maksuviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-17">
+		<TermName>TILISIIRTO</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-84">
+		<TermName>Maksutilin tunnus</TermName>
+		<DisplayName>Tilinumero</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-85">
+		<TermName>Maksutilin nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-86">
+		<TermName>Maksupalveluntarjoajan tunnus</TermName>
+		<DisplayName>Pankin tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-86-1">
+		<TermName>Korttiverkon tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-18">
+		<TermName>MAKSUKORTIN TIEDOT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-87">
+		<TermName>Maksukortin numero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-88">
+		<TermName>Maksukortin haltijan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-19">
+		<TermName>SUORAVELOITUS</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-89">
+		<TermName>Valtakirjan viitetunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-90">
+		<TermName>Pankin antama velkojan tunnus</TermName>
+		<DisplayName>Velkojan tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-91">
+		<TermName>Veloitettavan tilin tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-20">
+		<TermName>LASKUTASON ALENNUKSET</TermName>
+		<DisplayName>ALENNUKSET</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-92">
+		<TermName>Laskutason alennuksen määrä</TermName>
+		<DisplayName>Määrä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-93">
+		<TermName>Laskutason alennuksen peruste</TermName>
+		<DisplayName>Laskentaperuste</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-94">
+		<TermName>Laskutason alennuksen prosenttiosuus</TermName>
+		<DisplayName>Prosentti</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-95">
+		<TermName>Laskutason alennuksen ALV-luokan koodi</TermName>
+		<DisplayName>ALV-luokka</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-96">
+		<TermName>Laskutason alennuksen ALV-kanta</TermName>
+		<DisplayName>ALV-%</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-97">
+		<TermName>Laskutason alennuksen syy</TermName>
+		<DisplayName>Syy</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-98">
+		<TermName>Laskutason alennuksen syykoodi</TermName>
+		<DisplayName>Syykoodi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-21">
+		<TermName>LASKUTASON VELOITUKSET</TermName>
+		<DisplayName>VELOITUKSET</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-99">
+		<TermName>Laskutason veloituksen määrä</TermName>
+		<DisplayName>Määrä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-100">
+		<TermName>Laskutason veloituksen peruste</TermName>
+		<DisplayName>Laskentaperuste</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-101">
+		<TermName>Laskutason veloituksen prosenttiosuus</TermName>
+		<DisplayName>Prosentti</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-102">
+		<TermName>Laskutason veloituksen ALV-luokan koodi</TermName>
+		<DisplayName>ALV-luokka</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-103">
+		<TermName>Laskutason veloituksen ALV-kanta</TermName>
+		<DisplayName>ALV-%</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-104">
+		<TermName>Laskutason veloituksen syy</TermName>
+		<DisplayName>Syy</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-105">
+		<TermName>Laskutason veloituksen syykoodi</TermName>
+		<DisplayName>Syykoodi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-22">
+		<TermName>LASKUN LOPPUSUMMAT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-106">
+		<TermName>Laskurivien nettosumma</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-107">
+		<TermName>Laskutason alennukset yhteensä</TermName>
+		<DisplayName>Alennukset yhteensä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-108">
+		<TermName>Laskutason veloitukset yhteensä</TermName>
+		<DisplayName>Veloitukset yhteensä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-109">
+		<TermName>Laskun veroton kokonaissumma</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-110">
+		<TermName>Laskun arvonlisävero yhteensä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-111">
+		<TermName>Laskun arvonlisävero yhteensä kirjanpitovaluutassa</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-112">
+		<TermName>Laskun verollinen kokonaissumma</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-113">
+		<TermName>Maksettu summa</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-114">
+		<TermName>Pyöristys</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-115">
+		<TermName>Maksettava summa</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-115-1">
+		<TermName>Hyvitettävä summa</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-23">
+		<TermName>ALV-ERITTELY</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-116">
+		<TermName>Veron peruste</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-117">
+		<TermName>Veron määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-118">
+		<TermName>ALV-luokan koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-119">
+		<TermName>ALV-kanta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-120">
+		<TermName>Verottomuuden peruste</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-121">
+		<TermName>Verottomuuden perusteen koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-24">
+		<TermName>LISÄASIAKIRJAT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-122">
+		<TermName>Lisäasiakirjan viite</TermName>
+		<DisplayName>Viite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-123">
+		<TermName>Lisäasiakirjan kuvaus</TermName>
+		<DisplayName>Kuvaus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-124">
+		<TermName>Ulkoisen asiakirjan sijainti</TermName>
+		<DisplayName>Linkki ulkoiseen asiakirjaan</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-125">
+		<TermName>Liitetty asiakirja</TermName>
+		<DisplayName>Liite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-125-1">
+		<TermName>Liitetyn asiakirjan MIME-koodi</TermName>
+		<DisplayName>Tyyppi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-125-2">
+		<TermName>Liitetyn asiakirjan tiedostonimi</TermName>
+		<DisplayName>Tiedostonimi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-25">
+		<TermName>LASKURIVI</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-126">
+		<TermName>Laskurivin tunnus</TermName>
+		<DisplayName>Rivi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-127">
+		<TermName>Laskurivin lisätieto</TermName>
+		<DisplayName>Lisätieto</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-128">
+		<TermName>Laskurivin kohteen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-128-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+		<DisplayName>Tyyppi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-129">
+		<TermName>Laskutettu määrä</TermName>
+		<DisplayName>Määrä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-130">
+		<TermName>Laskutetun määrän yksikön koodi</TermName>
+		<DisplayName>Yksikkö</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-131">
+		<TermName>Laskurivin nettosumma</TermName>
+		<DisplayName>Nettosumma</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-132">
+		<TermName>Viitatun ostotilausrivin viite</TermName>
+		<DisplayName>Tilausrivin viite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-133">
+		<TermName>Laskurivin ostajan tiliöintiviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-26">
+		<TermName>LASKURIVIN KAUSI</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-134">
+		<TermName>Laskurivin kauden alkupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-135">
+		<TermName>Laskurivin kauden loppupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-27">
+		<TermName>LASKURIVIN ALENNUKSET</TermName>
+		<DisplayName>Alennus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-136">
+		<TermName>Laskurivin alennuksen määrä</TermName>
+		<DisplayName>Alennuksen määrä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-137">
+		<TermName>Laskurivin alennuksen peruste</TermName>
+		<DisplayName>Alennuksen peruste</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-138">
+		<TermName>Laskurivin alennusprosentti</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-139">
+		<TermName>Laskurivin alennuksen syy</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-140">
+		<TermName>Laskurivin alennuksen syykoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-28">
+		<TermName>LASKURIVIN VELOITUKSET</TermName>
+		<DisplayName>Veloitus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-141">
+		<TermName>Laskurivin veloituksen määrä</TermName>
+		<DisplayName>Veloituksen määrä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-142">
+		<TermName>Laskurivin veloituksen peruste</TermName>
+		<DisplayName>Veloituksen peruste</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-143">
+		<TermName>Laskurivin veloitusprosentti</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-144">
+		<TermName>Laskurivin veloituksen syy</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-145">
+		<TermName>Laskurivin veloituksen syykoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-29">
+		<TermName>HINTATIEDOT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-146">
+		<TermName>Tuotteen nettohinta</TermName>
+		<DisplayName>Nettohinta</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-147">
+		<TermName>Tuotteen hinnanalennus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-148">
+		<TermName>Tuotteen bruttohinta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-149">
+		<TermName>Tuotteen hinnan perusmäärä</TermName>
+		<DisplayName>Perusmäärä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-150">
+		<TermName>Tuotteen hinnan perusmäärän yksikön koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-30">
+		<TermName>RIVIN ALV-TIEDOT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-151">
+		<TermName>Laskutetun tuotteen ALV-luokan koodi</TermName>
+		<DisplayName>ALV-%</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-152">
+		<TermName>Laskutetun tuotteen ALV-kanta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-31">
+		<TermName>TUOTETIEDOT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-153">
+		<TermName>Tuotteen nimi</TermName>
+		<DisplayName>Nimi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-154">
+		<TermName>Tuotteen kuvaus</TermName>
+		<DisplayName>Kuvaus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-155">
+		<TermName>Myyjän tuotetunnus</TermName>
+		<DisplayName>Myyjän tuotetunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-156">
+		<TermName>Ostajan tuotetunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-157">
+		<TermName>Tuotteen standarditunnus</TermName>
+		<DisplayName>Standarditunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-157-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+		<DisplayName>Tyyppi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-158">
+		<TermName>Tuotteen luokitustunnus</TermName>
+		<DisplayName>Luokituskoodi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-158-1">
+		<TermName>Tunnistejärjestelmän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-158-2">
+		<TermName>Tunnistejärjestelmän version tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-159">
+		<TermName>Tuotteen alkuperämaa</TermName>
+		<DisplayName>Alkuperämaa</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BG-32">
+		<TermName>TUOTTEEN OMINAISUUDET</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-160">
+		<TermName>Tuotteen ominaisuuden nimi</TermName>
+		<DisplayName>Ominaisuus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="BT-161">
+		<TermName>Tuotteen ominaisuuden arvo</TermName>
+		<DisplayName>Ominaisuuden arvo</DisplayName>
+	</BusinessTerm>
+	<!--Order-->
+	<BusinessTerm id="tir01-001">
+		<TermName>Määrityksen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-002">
+		<TermName>Liiketoimintaprosessin tyypin tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-003">
+		<TermName>Tilausnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p001">
+		<TermName>Myyntitilauksen viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-004">
+		<TermName>Tilauspäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-005">
+		<TermName>Tilauksen kellonaika</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-153">
+		<TermName>Konsignaatiotilauksen merkintä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-006">
+		<TermName>Asiakirjatason lisätieto</TermName>
+		<DisplayName>LISÄTIEDOT</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-007">
+		<TermName>Valuutta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p002">
+		<TermName>Ostajan yhteyshenkilö</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-008">
+		<TermName>Ostajan tiliöintiviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_ValidityPeriod">
+		<TermName>Voimassaoloaika</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-009">
+		<TermName>Tilauksen voimassaolon päättymispäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_QuotationReference">
+		<TermName>Tarjousviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-010">
+		<TermName>Tarjousasiakirjan viite</TermName>
+		<DisplayName>Tarjousviite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_Order_Reference">
+		<TermName>Tilausviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-011">
+		<TermName>Alkuperäisen tilauksen viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_Originator_document">
+		<TermName>Alullepanijan asiakirja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-012">
+		<TermName>Alullepanijan asiakirjan viite</TermName>
+		<DisplayName>Alullepanijan viite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_AdditonalDocuments">
+		<TermName>Lisäasiakirjat</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-154">
+		<TermName>Asiakirjan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-016">
+		<TermName>Asiakirjan kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_Attachments">
+		<TermName>Liitteet</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-017">
+		<TermName>Liitetty asiakirja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_ExternalReference">
+		<TermName>Ulkoinen viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-018">
+		<TermName>Ulkoisen asiakirjan URI</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-019">
+		<TermName>Sopimusviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-021">
+		<TermName>Ostajan sähköinen osoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-022">
+		<TermName>Ostajan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-023">
+		<TermName>Ostajan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-032">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-027">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-031">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-024">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-141">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p003">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-033">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-034">
+		<TermName>Ostajan verotunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p004">
+		<TermName/>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p45">
+		<TermName>Hinnasto</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-044">
+		<TermName>Ostajan rekisteröity nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-043">
+		<TermName>Ostajan virallinen rekisteröintitunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-045">
+		<TermName>Ostajan rekisteröity kotipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-046">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-050">
+		<TermName>Yhteyshenkilön nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-047">
+		<TermName>Yhteyshenkilön puhelinnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-049">
+		<TermName>Yhteyshenkilön sähköpostiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-058">
+		<TermName>Myyjän sähköinen osoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-059">
+		<TermName>Myyjän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-060">
+		<TermName>Osapuolen nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-060">
+		<TermName>Myyjän kauppanimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-063">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-064">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-065">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-068">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-142">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p005">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-069">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-044">
+		<TermName>Myyjän rekisteröity nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-043">
+		<TermName>Myyjän virallinen rekisteröintitunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-045">
+		<TermName>Myyjän rekisteröity kotipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-046">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-074">
+		<TermName>Yhteyshenkilön nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-077">
+		<TermName>Yhteyshenkilön puhelinnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-076">
+		<TermName>Yhteyshenkilön sähköpostiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-081">
+		<TermName>Alullepanijan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-082">
+		<TermName>Alullepanijan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-086">
+		<TermName>Yhteyshenkilön nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-083">
+		<TermName>Yhteyshenkilön puhelinnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-085">
+		<TermName>Yhteyshenkilön sähköpostiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_InvoiceeParty">
+		<TermName>Laskun vastaanottaja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-157">
+		<TermName>Laskun vastaanottajan sähköinen osoite</TermName>
+		<DisplayName>Verkkolaskuosoite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-156">
+		<TermName>Laskun vastaanottajan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-155">
+		<TermName>Laskun vastaanottajan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p013">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p014">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p009">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p015">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p016">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p006">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p017">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p018">
+		<TermName>Laskun vastaanottajan verotunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p003">
+		<TermName/>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-159">
+		<TermName>Laskun vastaanottajan rekisteröity nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-158">
+		<TermName>Yritystunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-160">
+		<TermName>Kotipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-161">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_InvoiceeContactInfo">
+		<TermName>Yhteyshenkilö</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p025">
+		<TermName>Yhteyshenkilön nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p026">
+		<TermName>Yhteyshenkilön puhelinnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p027">
+		<TermName>Yhteyshenkilön sähköpostiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-169">
+		<TermName>Toimituspaikan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p028">
+		<TermName>Toimituspaikan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-092">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-093">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-096">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-097">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-144">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p007">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-098">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_RequestedDeliveryPeriod">
+		<TermName>Toivottu toimitusaika</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="OrderResponse_DeliveryPeriod">
+		<TermName>Toimitusaika</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-099">
+		<TermName>Alkupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-100">
+		<TermName>Loppupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_DeliveryParty">
+		<TermName>Toimituksen vastaanottaja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-101">
+		<TermName>Toimituksen vastaanottajan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-102">
+		<TermName>Toimituksen vastaanottajan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_FinalDeliveryAddress">
+		<TermName>Lopullinen toimitusosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p029">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p030">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p031">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p032">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p033">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p034">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p035">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-103">
+		<TermName>Yhteyshenkilön nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-104">
+		<TermName>Yhteyshenkilön puhelinnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-106">
+		<TermName>Yhteyshenkilön sähköpostiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p036">
+		<TermName>Pakkausmerkintä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_TermsOfDelivery">
+		<TermName>Toimitusehdot</TermName>
+		<DisplayName>TOIMITUSEHDOT</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-107">
+		<TermName>Toimitusehdon tunnus</TermName>
+		<DisplayName>INCOTERMS/tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-108">
+		<TermName>Toimituksen erityisehdot</TermName>
+		<DisplayName>Erityisehdot</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="">
+		<TermName>Toimituspaikan tiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-109">
+		<TermName>Toimitusehdon paikka</TermName>
+		<DisplayName>Paikka</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_TermsOfPayment">
+		<TermName>Maksuehdot</TermName>
+		<DisplayName>MAKSUEHDOT</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p010">
+		<TermName>Maksuehdot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="">
+		<TermName>Alennus- ja veloitustiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p002">
+		<TermName>Alennuksen tai veloituksen ilmaisin</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p008">
+		<TermName>Asiakirjatason alennuksen tai veloituksen syykoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-112">
+		<TermName>Alennuksen tai veloituksen syy</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p009">
+		<TermName>Asiakirjatason alennuksen tai veloituksen prosenttiosuus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-113">
+		<TermName>Alennuksen tai veloituksen määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p010">
+		<TermName>Asiakirjatason alennuksen tai veloituksen peruste</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="">
+		<TermName>Veroluokka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p011">
+		<TermName>Veroluokan koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p012">
+		<TermName>Verokanta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="">
+		<TermName>Verojärjestelmän tiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p013">
+		<TermName/>
+	</BusinessTerm>
+	<BusinessTerm id="">
+		<TermName>Verot yhteensä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-114">
+		<TermName>Verot yhteensä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-115">
+		<TermName>Rivisummat yhteensä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-145">
+		<TermName>Loppusumma ilman veroa</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-147">
+		<TermName>Loppusumma veroineen</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-116">
+		<TermName>Asiakirjatason alennukset yhteensä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-117">
+		<TermName>Asiakirjatason veloitukset yhteensä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-148">
+		<TermName>Ennakkomaksut</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-146">
+		<TermName>Loppusumman pyöristys</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-118">
+		<TermName>Maksettava summa</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_OrderLine">
+		<TermName>TILAUSRIVIT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="OrderResp_Line">
+		<TermName>TILAUSVAHVISTUKSEN RIVIT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-123">
+		<TermName>Tilausrivin lisätieto</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-120">
+		<TermName>Rivin tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-132">
+		<TermName>Tilattu määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-128">
+		<TermName>Tilausrivin summa</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-124">
+		<TermName>Osatoimituksen ilmaisin</TermName>
+		<DisplayName>Osatoimitus sallittu</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-125">
+		<TermName>Ostajan tiliöintiviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p037">
+		<TermName>Toimituspaikan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-126">
+		<TermName>Alkupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-127">
+		<TermName>Loppupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_OriginatorInformation">
+		<TermName>Alullepanijan tiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-121">
+		<TermName>Tilausrivin alullepanijan tunnus</TermName>
+		<DisplayName>Tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-122">
+		<TermName>Tilausrivin alullepanijan nimi</TermName>
+		<DisplayName>Nimi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p014">
+		<TermName/>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p015">
+		<TermName>Rivitason alennuksen tai veloituksen syykoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p016">
+		<TermName>Rivitason alennuksen tai veloituksen syy</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p017">
+		<TermName>Rivitason alennuksen tai veloituksen prosenttiosuus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p018">
+		<TermName>Rivitason alennuksen tai veloituksen määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p019">
+		<TermName>Rivitason alennuksen tai veloituksen peruste</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-130">
+		<TermName>Tuotteen hinta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-131">
+		<TermName>Tuotteen hinnan perusmäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p004">
+		<TermName>Alennuksen tai veloituksen ilmaisin</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p006">
+		<TermName>Alennuksen määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-152">
+		<TermName>Tuotteen listahinta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-133">
+		<TermName>Tuotteen kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-135">
+		<TermName>Tuotteen nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p022">
+		<TermName>Ostajan tuotetunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p020">
+		<TermName>Myyjän tuotetunnus</TermName>
+		<DisplayName>Myyjän tuotetunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-136">
+		<TermName>Tuotteen standarditunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_ItemSpecReference">
+		<TermName>Tuotemäärityksen viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p007">
+		<TermName>Asiakirjaviitteen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-149">
+		<TermName>Tuotteen luokituskoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-150">
+		<TermName>Tuotteen veroluokan koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-170">
+		<TermName>Rivin verokanta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p021">
+		<TermName>Ominaisuuden luokitus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-138">
+		<TermName>Tuotteen ominaisuuden nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p024">
+		<TermName>Tuotteen ominaisuuden koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-139">
+		<TermName>Tuotteen ominaisuuden arvo</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p020">
+		<TermName>Tuotteen ominaisuuden mittayksikkö</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p021">
+		<TermName>Ominaisuuden luokitus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_ItemInstanceInformation">
+		<TermName>Tuoteyksilön tiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p023">
+		<TermName>Tuotteen sarjanumero</TermName>
+		<DisplayName>Sarjanumero</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p022">
+		<TermName>Tuotteen eränumero</TermName>
+		<DisplayName>Eränumero</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-RequestedDespatchPeriod">
+		<TermName>Toivottu lähetysajankohta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p053">
+		<TermName>Toivottu lähetyspäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-p054">
+		<TermName>Toivottu lähetyksen kellonaika</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir01-OrderlineAddress">
+		<TermName>Tilausrivin toimituspaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir76-204">
+		<TermName>Vastauksen tarkennus</TermName>
+		<DisplayName>Vastaus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir76-132">
+		<TermName>Määrä</TermName>
+		<DisplayName>Määrä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir76-p005">
+		<TermName>Jälkitoimituksen enimmäismäärä</TermName>
+		<DisplayName>Jälkitoimitus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="OrderResponse_Substituted">
+		<TermName>Korvaava tuote</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir76-201">
+		<TermName>Tilausrivin viite</TermName>
+		<DisplayName>Tilausrivi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="Order_Item">
+		<TermName>Tuote</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="OrderResponse_ItemTax">
+		<TermName>Tuotteen vero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir76-003">
+		<TermName>Tilausvahvistuksen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir76-004">
+		<TermName>Tilausvahvistuksen päivämäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-001">
+		<TermName>Vastauksen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-002">
+		<TermName>Vastauksen päivämäärä</TermName>
+		<DisplayName>Vastauksen päivämäärä ja aika</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-004">
+		<TermName>Laskuvastauksen lisätieto</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-009">
+		<TermName>Lähettäjän sähköinen osoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-020">
+		<TermName>Laskun numero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-019">
+		<TermName>Laskun päivämäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-021">
+		<TermName>Laskun tyyppikoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="InvResp-StatusLine">
+		<TermName>Tarkennustiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-015">
+		<TermName>Tarkennuskoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-015-Action">
+		<TermName>Toimenpide</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-015-Reason">
+		<TermName>Syy</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir111-016">
+		<TermName>Tarkennuksen kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="InvResp-Condition">
+		<TermName>Lisätiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="InvResp-Sender">
+		<TermName>Lähettäjä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="InvResp-Receiver">
+		<TermName>Vastaanottaja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="InvResp-Buyer">
+		<TermName>Ostaja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="InvResp-Seller">
+		<TermName>Myyjä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="InvResp-PartyID">
+		<TermName>Osapuolen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="InvResp-EndPointID">
+		<TermName>Sähköinen osoite</TermName>
+	</BusinessTerm>
+	<!--Catalogue-->
+	<BusinessTerm id="tir19-002">
+		<TermName>Määrityksen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-001">
+		<TermName>Liiketoimintaprosessin tyypin tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-003">
+		<TermName>Tuoteluettelon tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-047">
+		<TermName>Tuoteluettelon toimenpidekoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-005">
+		<TermName>Tuoteluettelon nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-006">
+		<TermName>Tuoteluettelon päivämäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-004">
+		<TermName>Tuoteluettelon versio</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-007">
+		<TermName>Voimassaolon alkupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-008">
+		<TermName>Voimassaolon päättymispäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-028">
+		<TermName>Sopimuksen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-019">
+		<TermName>Lähdeluettelon tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-009">
+		<TermName>Luettelon toimittajan sähköinen osoite</TermName>
+		<DisplayName>Sähköinen osoite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-010">
+		<TermName>Luettelon toimittajan tunnus</TermName>
+		<DisplayName>Osapuolen tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p031">
+		<TermName>Luettelon toimittajan postiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p029a">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p029b">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p029c">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p029d">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p029e">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p029f">
+		<TermName>Luettelon toimittajan maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-011">
+		<TermName>Luettelon toimittajan rekisteröity nimi</TermName>
+		<DisplayName>Rekisteröity nimi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p028a">
+		<TermName>Luettelon toimittajan virallinen rekisteröintitunnus</TermName>
+		<DisplayName>Yritystunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p028c">
+		<TermName>Luettelon toimittajan kotipaikka</TermName>
+		<DisplayName>Kotipaikka</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p028d">
+		<TermName>Luettelon toimittajan maakoodi</TermName>
+		<DisplayName>Maakoodi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-012">
+		<TermName>Luettelon vastaanottajan sähköinen osoite</TermName>
+		<DisplayName>Sähköinen osoite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-013">
+		<TermName>Luettelon vastaanottajan tunnus</TermName>
+		<DisplayName>Osapuolen tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p029">
+		<TermName>Postiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p031a">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p031b">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p031c">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p031d">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p031e">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p031f">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-014">
+		<TermName>Luettelon vastaanottajan rekisteröity nimi</TermName>
+		<DisplayName>Rekisteröity nimi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p030a">
+		<TermName>Luettelon vastaanottajan virallinen rekisteröintitunnus</TermName>
+		<DisplayName>Yritystunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p030c">
+		<TermName>Luettelon vastaanottajan kotipaikka</TermName>
+		<DisplayName>Kotipaikka</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p030d">
+		<TermName>Luettelon vastaanottajan rekisteröintimaa</TermName>
+		<DisplayName>Rekisteröintimaa</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-015">
+		<TermName>Tavarantoimittajan sähköinen osoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-016">
+		<TermName>Tavarantoimittajan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-017">
+		<TermName>Tavarantoimittajan kauppanimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-021">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-022">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-023">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-024">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-025">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-026">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-027">
+		<TermName>Yhteyshenkilön nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-030">
+		<TermName>Yhteyshenkilön puhelinnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-031">
+		<TermName>Yhteyshenkilön sähköpostiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-054">
+		<TermName>Asiakkaan sähköinen osoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-055">
+		<TermName>Asiakkaan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-079">
+		<TermName>Asiakkaan kauppanimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p041">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p042">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p043">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p044">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p045">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p047">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p046">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-080">
+		<TermName>Yhteyshenkilön nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-082">
+		<TermName>Yhteyshenkilön puhelinnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-083">
+		<TermName>Yhteyshenkilön sähköpostiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p019">
+		<TermName>Yleiset maksuehdot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-032">
+		<TermName>Rivin tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-033">
+		<TermName>Rivin toimenpidekoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-034">
+		<TermName>Tilattavissa</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-035">
+		<TermName>Tilausyksikkö</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-061">
+		<TermName>Tuotteen nettosisältö</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-037">
+		<TermName>Tilausmäärän kerrannainen</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-038">
+		<TermName>Vähimmäistilausmäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-039">
+		<TermName>Enimmäistilausmäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-040">
+		<TermName>Rivin takuutiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-102">
+		<TermName>Pakkaustaso</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-041">
+		<TermName>Voimassaolon alkupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-042">
+		<TermName>Voimassaolon päättymispäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-043">
+		<TermName>Vertailuhinta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-044">
+		<TermName>Vertailuhinnan yksikkö</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-045">
+		<TermName>Komponenttituote</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-046">
+		<TermName>Komponenttituotteen määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-118">
+		<TermName>Lisävaruste</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-119">
+		<TermName>Lisävarusteen määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-048">
+		<TermName>Vaadittu oheistuote</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-049">
+		<TermName>Vaaditun oheistuotteen määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-120">
+		<TermName>Korvattu tuote</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-121">
+		<TermName>Korvatun tuotteen määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-053">
+		<TermName>Toimitusaika tilauksesta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p025">
+		<TermName>Hinnan vähimmäistilausmäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p026">
+		<TermName>Hinnan enimmäistilausmäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-108">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-109">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-110">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-060">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-111">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-062">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-112">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-063">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-113">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-051">
+		<TermName>Tuotteen hinta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p024">
+		<TermName>Tuotteen hinnan perusmäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-093">
+		<TermName>Hintatyyppi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p035">
+		<TermName>Tilausyksikön muuntokerroin</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-056">
+		<TermName>Voimassaolon alkupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-057">
+		<TermName>Voimassaolon päättymispäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-067">
+		<TermName>Tuotteen kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-066">
+		<TermName>Pakattu määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-036">
+		<TermName>Kulutusyksiköiden määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-078">
+		<TermName>Tuotteen nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-064">
+		<TermName>Tuotteen hakusanat</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p018">
+		<TermName>Tuotemerkki</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p040">
+		<TermName>Ostajan tuotetunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-091">
+		<TermName>Myyjän tuotetunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-114">
+		<TermName>Valmistajan tuotetunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-092">
+		<TermName>Tuotteen standarditunnus</TermName>
+		<DisplayName>Standarditunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-105">
+		<TermName>Liitteen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-086a">
+		<TermName>Ulkoisen tuotemäärityksen tyyppi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-106">
+		<TermName>Liitteen kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-107">
+		<TermName>Liitetty kohde</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-086">
+		<TermName>Linkki ulkoiseen tuotemääritykseen</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-071">
+		<TermName>Tuotteen alkuperämaa</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-069">
+		<TermName>Tuotteen luokituskoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p027">
+		<TermName>Sopimustuote</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-072">
+		<TermName>Vaarallisen aineen UNDG-koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-073">
+		<TermName>Vaaraluokan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-094">
+		<TermName>Tuotteen veroluokan koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-050">
+		<TermName>Tuotteen veroprosentti</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p048">
+		<TermName>Tuotteen verolaji</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-076">
+		<TermName>Tuotteen ominaisuuden nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p039">
+		<TermName>Tuotteen ominaisuuden koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-077">
+		<TermName>Tuotteen ominaisuuden arvo</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-070">
+		<TermName>Tuotteen ominaisuuden mittayksikkö</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-103">
+		<TermName>Ominaisuuden luokitus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-075">
+		<TermName>Valmistajan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-058">
+		<TermName>Tuotteen parasta ennen -päivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-059">
+		<TermName>Tuotteen erätunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-087">
+		<TermName>Tuotemerkinnän nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-089">
+		<TermName>Tuotemerkinnän tyyppi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-088">
+		<TermName>Tuotemerkinnän arvo</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-090">
+		<TermName>Tuotemerkinnän viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-104">
+		<TermName>Ominaisuuden tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-098">
+		<TermName>Mitta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-099">
+		<TermName>Mitta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-100">
+		<TermName>Mitta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-101">
+		<TermName>Mitta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p037">
+		<TermName>Mitta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p017">
+		<TermName>Mitta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p016">
+		<TermName>Mitta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-p038">
+		<TermName>Mitan kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-115">
+		<TermName>Varastoinnin vähimmäislämpötila tai -kosteus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="OP-T19-015">
+		<TermName>Varastoinnin vähimmäislämpötila tai -kosteus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-116">
+		<TermName>Varastoinnin enimmäislämpötila tai -kosteus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="OP-T19-014">
+		<TermName>Varastoinnin enimmäislämpötila tai -kosteus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-ReceiverParty">
+		<TermName>Tuoteluettelon vastaanottaja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-ProviderParty">
+		<TermName>Tuoteluettelon toimittaja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-catalogueline">
+		<TermName>Tuoteluettelon tuotetiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-additionalitemproperty">
+		<TermName>Tuotteen lisäominaisuus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-additionalitempropertyid">
+		<TermName>Tuotteen lisäominaisuuden tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir19-certificatetypecode">
+		<TermName>Sertifikaatin tyyppikoodi</TermName>
+	</BusinessTerm>
+	<!--DespatchAdvice-->
+	<BusinessTerm id="tir16-002">
+		<TermName>Määrityksen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-001">
+		<TermName>Liiketoimintaprosessin tyypin tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-003">
+		<TermName>Asiakirjan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-004">
+		<TermName>Lähetysilmoituksen päivämäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-005">
+		<TermName>Lähetysilmoituksen kellonaika</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-088">
+		<TermName>Lähetysilmoituksen lisätieto</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-006">
+		<TermName>Tilausviite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p049">
+		<TermName>Asiakirjan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p050">
+		<TermName>Asiakirjan kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-038">
+		<TermName>Lähetyksen tunnus</TermName>
+		<DisplayName>Tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-039">
+		<TermName>Lähetyksen kuvaus</TermName>
+		<DisplayName>Kuvaus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-074">
+		<TermName>Lähetyksen bruttopaino</TermName>
+		<DisplayName>Bruttopaino</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-075">
+		<TermName>Lähetyksen bruttotilavuus</TermName>
+		<DisplayName>Bruttotilavuus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p002">
+		<TermName>Kollien kokonaismäärä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-046">
+		<TermName>Lähetysrivin tunnus</TermName>
+		<DisplayName>Rivi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-047">
+		<TermName>Lähetysrivin lisätieto</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-048">
+		<TermName>Toimitettu määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-049">
+		<TermName>Toimittamaton määrä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-050">
+		<TermName>Toimittamattoman määrän syy</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p051">
+		<TermName>Liitetty asiakirja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-071">
+		<TermName>Lähettäjän sähköinen osoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-016">
+		<TermName>Vastaanottajan sähköinen osoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-024">
+		<TermName>Yhteyshenkilön nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-027">
+		<TermName>Yhteyshenkilön puhelinnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-028">
+		<TermName>Yhteyshenkilön sähköpostiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-040">
+		<TermName>Tavaralähetyksen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-077">
+		<TermName>Ajoneuvon kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p056">
+		<TermName>Kuljetusmuoto</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-041">
+		<TermName>Toimituksen seurantatunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-051">
+		<TermName>Tilausrivin tunnus</TermName>
+		<DisplayName>Tilausrivi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p047">
+		<TermName>Myyntitilausrivin numero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p053">
+		<TermName>Asiakirjan tunnus</TermName>
+		<DisplayName>Asiakirjaviite</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p054">
+		<TermName>Asiakirjan kuvaus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p052">
+		<TermName>Ulkoisen asiakirjan URI</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p001">
+		<TermName>Lähettäjän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-postaladdress">
+		<TermName>Postiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-contact">
+		<TermName>Yhteyshenkilö</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p012">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p013">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p014">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p015">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p016">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-007">
+		<TermName>Lähettäjän nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-008">
+		<TermName>Yhteyshenkilön nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-012">
+		<TermName>Yhteyshenkilön puhelinnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-013">
+		<TermName>Yhteyshenkilön sähköpostiosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-015">
+		<TermName>Vastaanottajan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-018">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-019">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-020">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-021">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-022">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-014">
+		<TermName>Vastaanottajan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-030">
+		<TermName>Ostajan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-029">
+		<TermName>Ostajan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p025">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p026">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p027">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p028">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p029">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-066">
+		<TermName>Myyjän tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-065">
+		<TermName>Myyjän nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p018">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p019">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p020">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-052">
+		<TermName>Tuotteen nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p021">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p022">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-032">
+		<TermName>Alullepanijan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-031">
+		<TermName>Alullepanijan nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p032">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p033">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p034">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p035">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p036">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-042">
+		<TermName>Alkupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-043">
+		<TermName>Alkamisaika</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-044">
+		<TermName>Loppupäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-045">
+		<TermName>Päättymisaika</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-072">
+		<TermName>Lähetyspäivä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-073">
+		<TermName>Lähetysaika</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p010">
+		<TermName>Tilausnumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p041">
+		<TermName>Ostajan tuotetunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-053">
+		<TermName>Myyjän tuotetunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-054">
+		<TermName>Myyjän laajennettu tuotetunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-055">
+		<TermName>Tuotteen standarditunnus</TermName>
+		<DisplayName>Standarditunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-056">
+		<TermName>Tuotteen laajennettu standarditunnus</TermName>
+		<DisplayName>Laajennettu standarditunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p048">
+		<TermName>Tuotteen luokituskoodi</TermName>
+		<DisplayName>Luokituskoodi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-057">
+		<TermName>Vaarallisen aineen UNDG-koodi</TermName>
+		<DisplayName>UNDG (vaarallinen aine)</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-058">
+		<TermName>Vaaraluokan tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p039">
+		<TermName>Tuotteen ominaisuuden nimi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p042">
+		<TermName>Tuotteen ominaisuuden koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p040">
+		<TermName>Tuotteen ominaisuuden arvo</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p043">
+		<TermName>Tuotteen ominaisuuden mittayksikkö</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p044">
+		<TermName>Ominaisuuden luokitus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p057">
+		<TermName>Tuotteen jäljitettävyystunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-079">
+		<TermName>Tuotteen valmistuspäivä</TermName>
+		<DisplayName>Valmistuspäivä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-080">
+		<TermName>Tuotteen parasta ennen -päivä</TermName>
+		<DisplayName>Parasta ennen</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-083">
+		<TermName>Tuotteen sarjanumerot</TermName>
+		<DisplayName>Sarjanumerot</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-MeasurementDimension">
+		<TermName>Mitat</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-061">
+		<TermName>Kollin tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-085">
+		<TermName>Kollin tyyppi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-062">
+		<TermName>Kolli sisältää vaarallisia aineita</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-064">
+		<TermName>Kollin kuljetusmerkinnät</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p017">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p008">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p011">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p045">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p030">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-023">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p023">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p031">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p037">
+		<TermName>Osoiterivi 3</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p024">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p055">
+		<TermName>Rahdinkuljettajan tunnus</TermName>
+		<DisplayName>Osapuolen tunnus</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-076">
+		<TermName>Rahdinkuljettajan nimi</TermName>
+		<DisplayName>Nimi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p046">
+		<TermName>Tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p003">
+		<TermName>Osoiterivi 1</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p004">
+		<TermName>Osoiterivi 2</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p005">
+		<TermName>Postitoimipaikka</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p006">
+		<TermName>Postinumero</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p007">
+		<TermName>Maan osa-alue</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p059">
+		<TermName>Tuoteyksilön ominaisuuden nimi</TermName>
+		<DisplayName>Nimi</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p060">
+		<TermName>Tuoteyksilön ominaisuuden arvo</TermName>
+		<DisplayName>Arvo</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-082">
+		<TermName>Tuotteen eränumero</TermName>
+		<DisplayName>Eränumero</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-081">
+		<TermName>Tuotteen viimeinen käyttöpäivä</TermName>
+		<DisplayName>Viimeinen käyttöpäivä</DisplayName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p058 (Net volume)">
+		<TermName>Kollin netto-/bruttopaino tai netto-/bruttotilavuus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-089">
+		<TermName>Pakkauksen tunnus</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-090">
+		<TermName>Pakkaustyypin koodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-078">
+		<TermName>Kuljettajan tiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p009">
+		<TermName>Kuljettajan henkilöllisyysasiakirjan tyyppi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-DespatchSupplierParty">
+		<TermName>Lähettäjän tiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-DeliveryCustomerParty">
+		<TermName>Vastaanottajan tiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-BuyerParty">
+		<TermName>Ostaja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-SellerParty">
+		<TermName>Myyjä</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-OriginatorCustomerParty">
+		<TermName>Alullepanija</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-Shipment">
+		<TermName>Lähetyksen tiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-AdditionalDocumentReference">
+		<TermName>Lisäasiakirjat</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-Consignment">
+		<TermName>Tavaralähetyksen tiedot</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-Carrier">
+		<TermName>Rahdinkuljettaja</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-OrderlineReference">
+		<TermName>Tilausrivin viite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-Despatch">
+		<TermName>Toteutunut tai arvioitu lähetysajankohta</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-DespatchAddress">
+		<TermName>Lähtöosoite</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-DespatchLines">
+		<TermName>LÄHETYSRIVIT</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-p038">
+		<TermName>Maakoodi</TermName>
+	</BusinessTerm>
+	<BusinessTerm id="tir16-header">
+		<TermName>Lähetysilmoitus</TermName>
+	</BusinessTerm>
+</SemanticModel>

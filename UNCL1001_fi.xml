@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<CodeList xmlns="http://docs.oasis-open.org/codelist/ns/genericode/1.0/">
+	<Identification>
+		<ShortName>UNCL1001</ShortName>
+		<Version></Version>
+		<CanonicalUri></CanonicalUri>
+		<CanonicalVersionUri></CanonicalVersionUri>
+	</Identification>
+	<ColumnSet>
+		<Column Id="code" Use="required">
+			<ShortName>Code</ShortName>
+			<Data Type="string"/>
+		</Column>
+		<Column Id="name" Use="optional">
+			<ShortName>Name</ShortName>
+			<Data Type="string"/>
+		</Column>
+		<Key Id="codeKey">
+			<ShortName>CodeKey</ShortName>
+			<ColumnRef Ref="code"/>
+		</Key>
+	</ColumnSet>
+	<SimpleCodeList>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>71</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Maksupyyntö</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>80</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tavaroita tai palveluja koskeva veloituslasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>82</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Mittaukseen perustuvien palvelujen lasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>84</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rahoitusoikaisuja koskeva veloituslasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>102</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veroa koskeva ilmoitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>218</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Työn valmistumiseen perustuva loppumaksupyyntö</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>219</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Maksupyyntö valmistuneista yksiköistä</SimpleValue>
+			</Value>
+		</Row>
+		<!-- Germany only -->  
+	<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>326</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Osalasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>331</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kauppalasku, joka sisältää pakkausluettelon</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>380</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Kauppalasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>382</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Provisiolasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>383</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Veloituslasku</SimpleValue>
+			</Value>
+		</Row>
+		<!-- Germany only -->
+	<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>384</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Korjattu lasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>386</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Ennakkolasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>388</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Verolasku</SimpleValue>
+			</Value>
+		</Row>
+		<!-- Germany only -->
+	<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>389</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Itselaskutuslasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>393</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Factoring-lasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>395</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Konsignaatiolasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>553</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Huolitsijan laskun poikkeamaraportti</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>575</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Vakuutuksenantajan lasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>623</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Huolitsijan lasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>780</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rahtilasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>817</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Korvausvaatimusilmoitus</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>870</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Konsulilasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>875</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rakennustyön osalasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>876</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rakennustyön osittainen loppulasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>877</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rakennustyön loppulasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>81</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Tavaroita tai palveluja koskeva hyvityslasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>83</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Rahoitusoikaisuja koskeva hyvityslasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>381</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Hyvityslasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>396</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Factoring-hyvityslasku</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			
+			<Value ColumnRef="code">
+				<SimpleValue>532</SimpleValue>
+			</Value>
+			<Value ColumnRef="name">
+				<SimpleValue>Huolitsijan hyvityslasku</SimpleValue>
+			</Value>
+		</Row>
+	
+	</SimpleCodeList>
+</CodeList>
