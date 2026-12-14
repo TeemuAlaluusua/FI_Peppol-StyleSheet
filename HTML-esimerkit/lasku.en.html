@@ -1,0 +1,213 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html xmlns:fcn="urn:sfti:se:xsl:functions"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"><style>* {
+    box-sizing: border-box;
+}
+
+:root {
+  --white: #ffffff;
+  --grey: #f3f3f2;
+  --Line-color: #979797;
+  --font-color: #484848;
+}
+
+/* Text styles */
+
+h1 {
+  font-family: Helvetica;
+  font-size: 3.3vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 3.5vw;
+  letter-spacing: normal;
+  color: #484848;
+}
+
+h2 {
+  font-family: Helvetica;
+  font-size: 2.4vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 2.5vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin:0px;
+}
+
+h3 {
+  font-family: Helvetica;
+  font-size: 1.9vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 2vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin:0px;
+}
+
+
+h4 {
+  font-family: Helvetica;
+  font-size: 1.3vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin:0px;
+}
+
+p,th,td {
+  font-family: Helvetica;
+  font-size: 1.2vw;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin-top:0.5vw;
+  margin-bottom:0.5vw;
+}
+
+
+table
+{
+	
+	/*border: 2px solid black;*/
+	width: 100%;
+	
+}
+table, th, td
+{
+border-collapse: collapse;
+}
+tr
+{
+	vertical-align: top;
+}
+tr:nth-child(even) {
+    background-color: #f3f3f2;
+}
+
+td
+{
+	vertical-align: top;
+	border-bottom:1px solid #979797;
+	/*border:2px solid black;*/
+}
+
+
+th
+{
+	border-bottom: 2px solid #979797;
+	font-weight:normal;
+}
+
+
+td.UBLLine
+{
+	color:#979797;
+	margin: 0em;
+}
+
+hr
+{
+color:var(--Line-color);
+
+}
+
+
+
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+[class*="col-"] {
+    float: left;
+    padding: 1px;
+	margin-top:1px;
+	border: solid 0px #979797;
+}
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+#bottomrow{
+
+border-bottom:2px solid #979797;
+}
+#wrapper{
+padding:1vw;
+border: 1px solid #979797;
+}
+#footer
+{
+border-top: 2px solid #979797;
+background-color: #f3f3f2;
+padding:0px;
+margin-top:1vw;
+}
+#header
+{
+padding: 0.5vw;
+}
+#headerrow
+{
+padding-top:1vw;
+border-bottom:1px solid #979797;
+}
+#tablerow
+{
+padding-top:1vw;
+}
+
+</style><head><link rel="Stylesheet" type="text/css" href="PEPPOL.css"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PEPPOL BIS-BILLING 3 Invoice AND CREDIT NOTE</title></head><body><div id="wrapper"><div class="row" id="bottomrow"><div class="col-6"><h2 style="margin-bottom:0px">Commercial Invoice</h2><h1>Pohjolan Toimistotarvike Oy</h1></div><div class="col-6" id="header"><div class="col-6"><p align="left"><b>Invoice issue date</b><br>2026-11-30<br></p><p align="left"><b>Payment due date</b><br>2026-12-14<br></p><p align="left"><b>Period start date</b><br>2026-11-01<br></p><p align="left"><b>Period end date</b><br>2026-11-30</p></div><div class="col-6"><p align="left"><b>Invoice number</b><br>20260417<br></p><p align="left"><b>Order reference</b><br>TIL-2026-0457<br></p><p align="left"><b>Buyer reference</b><br>HANKINTA-2026-118<br></p><p align="left"><b>Amount due for payment</b><br>492.64 EUR<br></p></div></div></div><div class="row" id="headerrow"><div class="col-3"><p><b>BUYER</b><br>Mallilan kaupunki, tilapalvelut<br><b>Address</b><br><span class="UBLStreetName">Kaupungintalonkatu 5</span><span class="UBLCityName"><br>12340 Mallila</span><br>FI<br><small><b>ID: </b>ASIAKAS-10023</small><br><small>Legal registration ID: 7654321-0 [0212]
+
+					</small><br><small>Buyer name: Mallilan kaupunki</small><small><br>VAT ID: FI76543210</small></p></div><div class="col-3"><p><b>BUYER CONTACT</b><br>Olli Ostaja<br><span class="UBLTelephone">Telephone number: +358 40 000 0199</span><br><span class="UBLElectronicMail">e-mail: olli.ostaja@mallila.example</span><br><b>Buyer accounting reference: </b>4010-220-TOIMISTO</p></div><div class="col-6"><p><b>Contract reference: </b>PUITESOPIMUS 12/2025</p><p><b>Invoice note</b><br>Kiitos tilauksestanne. Huomautusaika 8 päivää.</p></div></div><div class="row" id="headerrow"><div class="col-4"><p><b>SELLER</b><br><b>Pohjolan Toimistotarvike Oy</b><br><b>Address</b><br><span class="UBLStreetName">Esimerkkikatu 1</span><br><span class="UBLAdditionalStreetName">PL 100</span><br><span class="UBLCityName">00100 Helsinki</span><br>FI<br><small>Seller identifier: TOIMITTAJA-4471 </small><br><small>Legal registration identifier: 1234567-8 [0212]
+						
+					</small><br><small>Pohjolan Toimistotarvike Oy</small><small><br>Kotipaikka Helsinki. Ennakkoperintärekisterissä.</small><small><br>VAT identifier: FI12345678</small></p></div><div class="col-4"><p><b>SELLER CONTACT</b><br>Contact Point: Maija Myyjä<br><span class="UBLTelephone">Telephone number: +358 9 000 0100</span><br><span class="UBLElectronicMail">E-mail address: laskutus@pohjolantoimistotarvike.example</span></p><p align="left"><b>Sales order reference: </b>MT-88213<br></p></div><div class="col-4"></div></div><div class="row" id="headerrow"><div class="col-3"><p><b>DELIVERY INFORMATION<br></b>Mallilan keskusvarasto<br>Location ID: 6430012345678 [0088]
+						<br><b>Address</b><br><span class="UBLStreetName">Varastotie 12</span><br><span class="UBLAdditionalStreetName">Lastauslaituri B</span><br><span class="UBLCityName">12350 Mallila</span><br>FI<br><br></p><p><b>Actual delivery date: </b>2026-11-27</p></div><div class="col-3"></div><div class="col-6"><p><b>ADDITIONAL SUPPORTING DOCUMENTS</b><br>Reference: TYOAIKA-11-2026<small>	
+			- Asennustyön tuntierittely<br>
+			- Link to external document: https://esimerkki.example/liitteet/tyoaika-11-2026.pdf<br></small><br><b>Despatch advice reference: </b>LAH-2026-3301<br><b>Project reference: </b>PROJ-TOIMITILA-7</p></div></div><div class="row" id="tablerow"><div class="col-12"><table><tr class="UBLInvoiceLineHeader"><th align="left" valign="top" width="5%"><b>Line ID</b></th><th align="left" valign="top" width="10%"><b>Seller's ID</b></th><th align="left" valign="top" width="35%"><b>Name</b></th><th valign="top" align="left" width="10%"><b>Quantity</b></th><th align="left" valign="top" width="10%"><b>Net price</b></th><th align="left" valign="top" width="10%"><b>VAT rate</b></th><th align="left" valign="top" width="10%"><b>Charge<br>Allowance</b></th><th align="right" valign="top" width="10%"><b>Net amount</b></th></tr><tr><td>1</td><td>PT-10480</td><td>Kopiopaperi A4 80 g<br><br><small><b>Standard ID: </b>06430012345012<small> [0160]</small><br><b>Description: </b>Valkoinen monitoimipaperi, 500 arkkia / pakkaus<br><b>Attribute: </b>Väri
+		= valkoinen<br><b>Note: </b>Toimitettu lavalla<br><b>Classification code: </b>30197630<small> [CPV]</small><br><b>Item Buyer's identifier: </b>MK-PAPERI-01<br><b>Buyer accounting reference: </b>4010-220<br><b>Item price discount: </b>0.60<br><b>Item gross price: </b>6.50<br><b>Country of origin: </b>FI<br><b>Purchase order line reference: </b>1<br></small></td><td align="left">20 Package<br><small>(Unit of measure: XPK)</small></td><td>5.90 EUR<small><br><b>Base quantity: </b>1</small></td><td>S, 25.5%
+
+						</td><td>Allowance: 5.00<small>
+					(95)
+					<br></small></td><td align="right">113.00</td></tr><tr><td>2</td><td>TYO-ASENNUS</td><td>Asennustyö<br><br><small><b>Description: </b>Kalusteiden asennus ja säätö asiakkaan tiloissa<br><b>INVOICING PERIOD: </b>2026-11-26 - 2026-11-27 <br><b>Purchase order line reference: </b>2<br></small></td><td align="left">3 hour<br><small>(Unit of measure: HUR)</small></td><td>68.00 EUR</td><td>S, 25.5%
+
+						</td><td></td><td align="right">204.00</td></tr><tr><td>3</td><td>PT-55012</td><td>Kahvi, tumma paahto 500 g<br><br><small><b>Standard ID: </b>06430012345029<small> [0160]</small><br><b>Purchase order line reference: </b>3<br></small></td><td align="left">12 one<br><small>(Unit of measure: C62)</small></td><td>6.50 EUR</td><td>S, 13.5%
+
+						</td><td></td><td align="right">78.00</td></tr></table></div></div><div class="row" id="sum"><div class="col-6"><p align="left"><b>Sum of Invoice line net amount: </b></p></div><div class="col-6"><p align="right"><b>395.00 EUR</b></p></div></div><div class="row" id="tablerow"><div class="col-12"><h3>ALLOWANCES</h3><table><tr><th align="left" valign="top" colspan="2" width="20%"><b>Reason code</b></th><th align="left" valign="top" colspan="2" width="20%"><b>Reason</b></th><th align="left" valign="top" width="20%"><b>VAT category code</b></th><th align="right" valign="top" width="20%"><b>Basis for calculation</b></th><th valign="top" align="right" width="20%"><b>Amount</b></th></tr><tr><td valign="top" colspan="2">95</td><td valign="top" colspan="2">Discount</td><td>VAT: S,
+							 25.5%
+
+						</td><td valign="top" align="right"></td><td valign="top" align="right">10.00</td></tr></table></div></div><div class="row" id="sum"><div class="col-6"><p align="left"><b>Sum of allowances on document level: </b></p></div><div class="col-6"><p align="right"><b>10.00 EUR</b></p></div></div><div class="row" id="tablerow"><div class="col-12"><h3>CHARGES</h3><table><tr><th align="left" valign="top" colspan="2" width="20%"><b>Reason code</b></th><th align="left" valign="top" colspan="2" width="20%"><b>Reason</b></th><th align="left" valign="top" width="20%"><b>VAT category code</b></th><th align="right" valign="top" width="20%"><b>Basis for calculation</b></th><th valign="top" align="right" width="20%"><b>Amount</b></th></tr><tr><td valign="top" colspan="2">FC</td><td valign="top" colspan="2">Freight service</td><td>VAT: S,
+							 25.5%
+
+						</td><td valign="top" align="right"></td><td valign="top" align="right">15.00</td></tr></table></div></div><div class="row" id="sum"><div class="col-6"><p align="left"><b>Sum of charges on document level: </b></p></div><div class="col-6"><p align="right"><b>15.00 EUR</b></p></div></div><div class="row" id="tablerow"><div class="col-12"><h3>VAT BREAKDOWN</h3><p><b>Value added tax point date: </b>2026-11-27</p></div></div><div class="row" id="tablerow"><div class="col-12"><table><tr class="TAXInformationHeader"><th align="left" valign="top" colspan="2" width="25%"><b>VAT category code</b></th><th align="left" valign="top" colspan="2" width="25%"><b>VAT exemption reason text</b></th><th align="left" valign="top" colspan="2" width="25%"><b>VAT category taxable amount</b></th><th valign="top" align="right" width="25%"><b>VAT category tax amount</b></th></tr><tr class="TAXInformation"><td colspan="2">VAT
+				: S <small>(Standard),</small> 25.5%
+					</td><td colspan="2"></td><td colspan="2">322.00</td><td align="right">82.11</td></tr><tr class="TAXInformation"><td colspan="2">VAT
+				: S <small>(Standard),</small> 13.5%
+					</td><td colspan="2"></td><td colspan="2">78.00</td><td align="right">10.53</td></tr></table></div></div><div class="row" id="headerrow"><div class="col-6"><p><b>Invoice total VAT amount: </b></p></div><div class="col-3"><p align="right"> </p></div><div class="col-3"><p align="right"><b>92.64 EUR</b></p></div></div><div class="row" id="headerrow"><div class="col-6"><p align="left"><b>Invoice total amount without VAT: </b></p></div><div class="col-6"><p align="right">400.00</p></div></div><div class="row" id="headerrow"><div class="col-6"><p align="left"><b>Invoice total amount with VAT: </b></p></div><div class="col-6"><p align="right"><b>492.64</b></p></div></div><div class="row" id="headerrow"><div class="col-6"><h2 align="left">Amount due for payment</h2></div><div class="col-6"><h2 align="right">492.64 EUR</h2></div></div><div class="row" id="tablerow"><div class="col-12"><h3>Payment terms: </h3><p>14 päivää netto. Viivästyskorko korkolain mukaan.</p></div></div><div class="row" id="tablerow"><div class="col-12"><h3>PAYMENT INSTRUCTIONS</h3><table><tr><th align="left" valign="top"><b>Payment means type code</b>  
+								</th><th align="left" valign="top" colspan="2"><b>Payment service provider identifier</b></th><th align="left" valign="top" colspan="2"><b>Payment account identifier</b></th><th align="left" valign="top" colspan="2"><b>Payment account name</b></th><th align="right" valign="top"><b>Remittance information</b></th></tr><tr><td valign="top">30<smaller> (Credit transfer) 
+			</smaller></td><td valign="top" colspan="2">NDEAFIHH </td><td valign="top" colspan="2">FI2112345600000785 </td><td valign="top" colspan="2">Pohjolan Toimistotarvike Oy</td><td valign="top" align="right">1232</td></tr></table></div></div><div class="row" id="tablerow"><div class="col-12"><p><small>
+								UBLVersion: <br>Business process type: urn:fdc:peppol.eu:2017:poacc:billing:01:1.0<br>Specification identifier: urn:cen.eu:en16931:2017#compliant#urn:fdc:peppol.eu:2017:poacc:billing:3.0<br>Seller electronic address: 003712345678
+											[0216]
+										<br>Buyer electronic address: 003776543210
+										[0216]
+										<br>This invoice visualization is generated from SFTI BIS Billing 3 XSL Stylesheet Version 1.1<br>
+					This stylesheet uses business terms defined the CEN/EN16931-1 and is reproduced with permission from CEN. CEN bears no liability from the use of the content and implementation of this stylesheet and gives no warranties expressed or implied for any purpose.<br></small></p></div></div></div></body></html>

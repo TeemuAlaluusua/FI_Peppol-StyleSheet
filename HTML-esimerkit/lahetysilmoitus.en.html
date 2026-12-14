@@ -1,0 +1,233 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"><style>* {
+    box-sizing: border-box;
+}
+
+:root {
+  --white: #ffffff;
+  --grey: #f3f3f2;
+  --Line-color: #979797;
+  --font-color: #484848;
+}
+
+/* Text styles */
+
+h1 {
+  font-family: Helvetica;
+  font-size: 3.3vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 3.5vw;
+  letter-spacing: normal;
+  color: #484848;
+}
+
+h2 {
+  font-family: Helvetica;
+  font-size: 2.4vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 2.5vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin:0px;
+}
+
+h3 {
+  font-family: Helvetica;
+  font-size: 1.9vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 2vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin:0px;
+}
+
+
+h4 {
+  font-family: Helvetica;
+  font-size: 1.3vw;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin:0px;
+}
+
+p,th,td {
+  font-family: Helvetica;
+  font-size: 1.2vw;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5vw;
+  letter-spacing: normal;
+  color: #484848;
+  margin-top:0.5vw;
+  margin-bottom:0.5vw;
+}
+
+
+table
+{
+	
+	/*border: 2px solid black;*/
+	width: 100%;
+	
+}
+table, th, td
+{
+border-collapse: collapse;
+}
+tr
+{
+	vertical-align: top;
+}
+tr:nth-child(even) {
+    background-color: #f3f3f2;
+}
+
+td
+{
+	vertical-align: top;
+	border-bottom:1px solid #979797;
+	/*border:2px solid black;*/
+}
+
+
+th
+{
+	border-bottom: 2px solid #979797;
+	font-weight:normal;
+}
+
+
+td.UBLLine
+{
+	color:#979797;
+	margin: 0em;
+}
+
+hr
+{
+color:var(--Line-color);
+
+}
+
+
+
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+[class*="col-"] {
+    float: left;
+    padding: 1px;
+	margin-top:1px;
+	border: solid 0px #979797;
+}
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+#bottomrow{
+
+border-bottom:2px solid #979797;
+}
+#wrapper{
+padding:1vw;
+border: 1px solid #979797;
+}
+#footer
+{
+border-top: 2px solid #979797;
+background-color: #f3f3f2;
+padding:0px;
+margin-top:1vw;
+}
+#header
+{
+padding: 0.5vw;
+}
+#headerrow
+{
+padding-top:1vw;
+border-bottom:1px solid #979797;
+}
+#tablerow
+{
+padding-top:1vw;
+}
+
+</style><head><link rel="Stylesheet" type="text/css" href="PEPPOL.css"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PEPPOL BIS 3 Despatch Advice</title></head><body><div id="wrapper"><div class="row" id="bottomrow"><div class="col-6"><h2 style="margin-bottom:0px">Despatch Advice</h2><h1>Pohjolan Toimistotarvike Oy</h1></div><div class="col-6" id="header"><div class="col-6"><p align="left"><b>Dispatch advice issue date</b><br>2026-11-25<br></p><p align="left"><b>Dispatch advice issue time</b><br>15:40:00<br></p><p align="left"><b>Dispatch note</b><br>Kahvista toimitetaan nyt 10 kpl, loput 2 kpl jälkitoimituksena.<br></p></div><div class="col-6"><p align="left"><b>Document identifier</b><br>LAH-2026-3301<br></p><p align="left"><b>Order reference</b><br>TIL-2026-0457<br></p></div></div></div><div class="row" id="headerrow"><div class="col-6"><p><b>Despatching party information</b><br>Despatch party electronic address: 003712345678
+						    [0216]
+					      <br>Despatching party identifier: 6430012345999
+						  [0088]
+						  <br><b>Postal Address</b><br>Logistiikkakuja 3<br>Vantaa<br>01510<br>FI<br>Dispatching party name: Pohjolan Toimistotarvike Oy<br><b>Contact</b><br>Lauri Lähettäjä<br>+358 9 000 0120<br>lahettamo@pohjolantoimistotarvike.example<br></p></div><div class="col-6"><p><b>Seller</b><br><b>Pohjolan Toimistotarvike Oy</b><br><b>Address</b><br><span class="UBLStreetName">Esimerkkikatu 1</span><br><span class="UBLCityName">00100 Helsinki</span><br>FI<br><small>Seller identifier: 6430012345999 [0088]
+
+					 </small><br></p></div></div><div class="row" id="headerrow"><div class="col-6"><p><b>Consignee information</b><br>Consignee party electronic address: 003776543210
+						[0216]
+					<br>Consignee party identifier: 6430012345678
+						[0088]
+						<br><b>Postal Address</b><br>Varastotie 12<br>Lastauslaituri B<br>Mallila<br>12350<br>FI<br>Consignee party name: Mallilan keskusvarasto<br></p></div><div class="col-3"><p><b>Buyer</b><br>Mallilan kaupunki, tilapalvelut<br><b>Address</b><br><span class="UBLStreetName">Kaupungintalonkatu 5</span><span class="UBLCityName"><br>12340 Mallila</span><br>FI<br><small><b>ID: </b>6430012345005 [0088]
+
+					</small><br></p></div><div class="col-3"><p><b>Originator customer party</b><br><br></p></div></div><div class="row" id="headerrow"><div class="col-6"><p><b>Additional documents</b><br>RAHTIKIRJA-778812<br>Rahtikirja<br><b>External document URI<br></b>https://esimerkki.example/rahtikirjat/778812.pdf<br></p></div><div class="col-6"><p><b>Shipment information</b><br><br>Shipment identifier: NA<br>Shipment description: Yksi lava ja yksi pahvilaatikko<br>Shipment gross weight: 58.5
+ [
+KGM
+]
+<br>Shipment gross volume: 0.4
+ [
+MTQ
+]
+<br>Total number of transport handling units: 2<br><b>Consignment information</b><br>Consignment identifier: 778812<br>Vehicle description: Pakettiauto ABC-123<br><b>Carrier Party</b><br>Carrier party identifier: 2345678-9
+ [
+0212
+]
+<br>Carrier name: Esimerkkikuljetus Oy<br><br>Delivery tracking identifier: JJFI65432100000001234<br>Period start date: 2026-11-26<br>Period start time: 08:00:00<br>Period end date: 2026-11-26<br>Period end time: 15:00:00<br><b>Actual or expected despatch period<br></b>Shipment dispatch date: 2026-11-25<br>Shipment dispatch time: 16:30:00<br><b>Despatch address<br></b>Logistiikkakuja 3<br>Vantaa<br>01510<br>FI<br><br></p></div></div><div class="col-12"><br><h3>DESPATCH LINES</h3></div><div class="row" id="tablerow"><div class="col-12"><table><tr class="UBLOrderLineHeader"><th align="left" valign="top" width="5%"><b>Line ID</b></th><th align="left" valign="top" width="10%"><b>Order Line Reference</b></th><th align="left" valign="top" width="35%"><b>Item</b></th><th valign="top" align="left" width="10%"><b>Quantity</b></th><th align="left" valign="top" width="10%"><b>Dispatch line note<br></b></th><th align="left" valign="top" width="30%"><b>Shipment information</b></th></tr><tr><td>1</td><td><b>Order Line ID: </b>1<br><b>Order identifier: </b>TIL-2026-0457<br></td><td><b>Item name: </b>Kopiopaperi A4 80 g<br><b>Buyers item identifier: </b>MK-PAPERI-01<br><b>The Sellers item identifier: </b>PT-10480<br><b>Item standard identifier: </b>06430012345012
+(
+0160
+)
+<br></td><td><b>Delivererd quantity</b><br>20
+(
+XPK
+)
+</td><td>Lavalla, kelmutettu</td><td><b>Handling unit identifier: </b>006430012345000017<br><b>Handling unit type: </b>PX<br><b>Handling unit hazardous indicator: </b>false<br><b>Handling unit shipping marks: </b><br><b>Measurement Dimension: </b>AAB
+=
+52.0
+(
+KGM
+)
+<br></td></tr><tr><td>2</td><td><b>Order Line ID: </b>2<br><b>Order identifier: </b>TIL-2026-0457<br></td><td><b>Item name: </b>Kahvi, tumma paahto 500 g<br><b>The Sellers item identifier: </b>PT-55012<br><b>Item standard identifier: </b>06430012345029
+(
+0160
+)
+<br><b>Item best before date: </b>2027-10-31<br><b>Item batch number: </b>ERA-2611<br><b>Item expiry date: </b>2028-04-30<br></td><td><b>Delivererd quantity</b><br>10
+(
+C62
+)
+<b>Outstanding quantity</b><br>2
+(
+C62
+)
+<br><b>Outstanding quantity reason</b><br>Tuote tilapäisesti loppu varastosta<br></td><td></td><td><b>Handling unit identifier: </b>006430012345000024<br><b>Handling unit type: </b>CT<br><b>Handling unit hazardous indicator: </b>false<br></td></tr></table></div></div><div class="row" id="tablerow"><div class="col-12"><p><small>Despatch party electronic address: 003712345678
+						    [0216]
+					      <br>Consignee party electronic address: 003776543210
+						[0216]
+					<br><br>Business process type: urn:fdc:peppol.eu:poacc:bis:despatch_advice:3<br>Specification identifier: urn:fdc:peppol.eu:poacc:trns:despatch_advice:3<br><br>This Despatch visualization is generated from SFTI BIS Despatch Advice 3 XSL Stylesheet Version 1.1<br></small></p></div></div></div></body></html>
