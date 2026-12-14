@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Keksitty esimerkkitilaus renderöintitestejä varten. Yritykset ja tunnukset ovat kuvitteellisia.
+     Ei ole tarkoitettu Peppol-validoinnin malliksi. -->
+<Order xmlns="urn:oasis:names:specification:ubl:schema:xsd:Order-2"
+       xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+       xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:order:3</cbc:CustomizationID>
+  <cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:ordering:3</cbc:ProfileID>
+  <cbc:ID>TIL-2026-0457</cbc:ID>
+  <cbc:SalesOrderID>MT-88213</cbc:SalesOrderID>
+  <cbc:IssueDate>2026-11-20</cbc:IssueDate>
+  <cbc:IssueTime>09:15:00</cbc:IssueTime>
+  <cbc:OrderTypeCode>220</cbc:OrderTypeCode>
+  <cbc:Note>Toimitus arkisin klo 8–15. Ilmoittakaa saapumisesta vahtimestarille.</cbc:Note>
+  <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
+  <cbc:CustomerReference>Olli Ostaja</cbc:CustomerReference>
+  <cbc:AccountingCost>4010-220-TOIMISTO</cbc:AccountingCost>
+  <cac:ValidityPeriod>
+    <cbc:EndDate>2026-11-27</cbc:EndDate>
+  </cac:ValidityPeriod>
+  <cac:QuotationDocumentReference>
+    <cbc:ID>TARJ-2026-091</cbc:ID>
+  </cac:QuotationDocumentReference>
+  <cac:OriginatorDocumentReference>
+    <cbc:ID>TARVE-3312</cbc:ID>
+  </cac:OriginatorDocumentReference>
+  <cac:AdditionalDocumentReference>
+    <cbc:ID>POHJAPIIRROS-2</cbc:ID>
+    <cbc:DocumentType>Toimituspaikan pohjapiirros</cbc:DocumentType>
+    <cac:Attachment>
+      <cac:ExternalReference>
+        <cbc:URI>https://mallila.example/liitteet/pohjapiirros-2.pdf</cbc:URI>
+      </cac:ExternalReference>
+    </cac:Attachment>
+  </cac:AdditionalDocumentReference>
+  <cac:Contract>
+    <cbc:ID>PUITESOPIMUS 12/2025</cbc:ID>
+  </cac:Contract>
+  <cac:BuyerCustomerParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0216">003776543210</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345005</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>Mallilan kaupunki, tilapalvelut</cbc:Name>
+      </cac:PartyName>
+      <cac:PostalAddress>
+        <cbc:StreetName>Kaupungintalonkatu 5</cbc:StreetName>
+        <cbc:CityName>Mallila</cbc:CityName>
+        <cbc:PostalZone>12340</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyTaxScheme>
+        <cbc:CompanyID>FI76543210</cbc:CompanyID>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:PartyTaxScheme>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Mallilan kaupunki</cbc:RegistrationName>
+        <cbc:CompanyID schemeID="0212">7654321-0</cbc:CompanyID>
+        <cac:RegistrationAddress>
+          <cbc:CityName>Mallila</cbc:CityName>
+          <cac:Country>
+            <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+          </cac:Country>
+        </cac:RegistrationAddress>
+      </cac:PartyLegalEntity>
+      <cac:Contact>
+        <cbc:Name>Olli Ostaja</cbc:Name>
+        <cbc:Telephone>+358 40 000 0199</cbc:Telephone>
+        <cbc:ElectronicMail>olli.ostaja@mallila.example</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:BuyerCustomerParty>
+  <cac:SellerSupplierParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0216">003712345678</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345999</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>Pohjolan Toimistotarvike Oy</cbc:Name>
+      </cac:PartyName>
+      <cac:PostalAddress>
+        <cbc:StreetName>Esimerkkikatu 1</cbc:StreetName>
+        <cbc:CityName>Helsinki</cbc:CityName>
+        <cbc:PostalZone>00100</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Pohjolan Toimistotarvike Oy</cbc:RegistrationName>
+        <cbc:CompanyID schemeID="0212">1234567-8</cbc:CompanyID>
+        <cac:RegistrationAddress>
+          <cbc:CityName>Helsinki</cbc:CityName>
+          <cac:Country>
+            <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+          </cac:Country>
+        </cac:RegistrationAddress>
+      </cac:PartyLegalEntity>
+      <cac:Contact>
+        <cbc:Name>Maija Myyjä</cbc:Name>
+        <cbc:Telephone>+358 9 000 0100</cbc:Telephone>
+        <cbc:ElectronicMail>myynti@pohjolantoimistotarvike.example</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:SellerSupplierParty>
+  <cac:OriginatorCustomerParty>
+    <cac:Party>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345074</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>Keskuskoulu</cbc:Name>
+      </cac:PartyName>
+      <cac:Contact>
+        <cbc:Name>Riitta Rehtori</cbc:Name>
+        <cbc:Telephone>+358 40 000 0142</cbc:Telephone>
+        <cbc:ElectronicMail>riitta.rehtori@mallila.example</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:OriginatorCustomerParty>
+  <cac:AccountingCustomerParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0216">003776543210001</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345012</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>Mallilan kaupunki, ostolaskut</cbc:Name>
+      </cac:PartyName>
+      <cac:PostalAddress>
+        <cbc:StreetName>PL 55</cbc:StreetName>
+        <cbc:CityName>Mallila</cbc:CityName>
+        <cbc:PostalZone>12341</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyTaxScheme>
+        <cbc:CompanyID>FI76543210</cbc:CompanyID>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:PartyTaxScheme>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Mallilan kaupunki</cbc:RegistrationName>
+        <cbc:CompanyID schemeID="0212">7654321-0</cbc:CompanyID>
+      </cac:PartyLegalEntity>
+      <cac:Contact>
+        <cbc:Name>Taloushallinto</cbc:Name>
+        <cbc:Telephone>+358 40 000 0110</cbc:Telephone>
+        <cbc:ElectronicMail>ostolaskut@mallila.example</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:AccountingCustomerParty>
+  <cac:Delivery>
+    <cac:DeliveryLocation>
+      <cbc:ID schemeID="0088">6430012345678</cbc:ID>
+      <cbc:Name>Mallilan keskusvarasto</cbc:Name>
+      <cac:Address>
+        <cbc:StreetName>Varastotie 12</cbc:StreetName>
+        <cbc:AdditionalStreetName>Lastauslaituri B</cbc:AdditionalStreetName>
+        <cbc:CityName>Mallila</cbc:CityName>
+        <cbc:PostalZone>12350</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:Address>
+    </cac:DeliveryLocation>
+    <cac:RequestedDeliveryPeriod>
+      <cbc:StartDate>2026-11-25</cbc:StartDate>
+      <cbc:EndDate>2026-11-27</cbc:EndDate>
+    </cac:RequestedDeliveryPeriod>
+    <cac:DeliveryParty>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345678</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>Mallilan keskusvarasto</cbc:Name>
+      </cac:PartyName>
+      <cac:Contact>
+        <cbc:Name>Ville Varastomies</cbc:Name>
+        <cbc:Telephone>+358 40 000 0177</cbc:Telephone>
+        <cbc:ElectronicMail>varasto@mallila.example</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:DeliveryParty>
+  </cac:Delivery>
+  <cac:DeliveryTerms>
+    <cbc:ID>DAP</cbc:ID>
+    <cbc:SpecialTerms>Toimitus lastauslaiturille, purku ostajan vastuulla</cbc:SpecialTerms>
+    <cac:DeliveryLocation>
+      <cbc:ID>Mallila</cbc:ID>
+    </cac:DeliveryLocation>
+  </cac:DeliveryTerms>
+  <cac:PaymentTerms>
+    <cbc:Note>14 päivää netto</cbc:Note>
+  </cac:PaymentTerms>
+  <cac:AllowanceCharge>
+    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
+    <cbc:AllowanceChargeReasonCode>FC</cbc:AllowanceChargeReasonCode>
+    <cbc:AllowanceChargeReason>Rahti</cbc:AllowanceChargeReason>
+    <cbc:Amount currencyID="EUR">15.00</cbc:Amount>
+    <cac:TaxCategory>
+      <cbc:ID>S</cbc:ID>
+      <cbc:Percent>25.5</cbc:Percent>
+      <cac:TaxScheme>
+        <cbc:ID>VAT</cbc:ID>
+      </cac:TaxScheme>
+    </cac:TaxCategory>
+  </cac:AllowanceCharge>
+  <cac:AllowanceCharge>
+    <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+    <cbc:AllowanceChargeReasonCode>95</cbc:AllowanceChargeReasonCode>
+    <cbc:AllowanceChargeReason>Sopimusalennus</cbc:AllowanceChargeReason>
+    <cbc:Amount currencyID="EUR">10.00</cbc:Amount>
+    <cac:TaxCategory>
+      <cbc:ID>S</cbc:ID>
+      <cbc:Percent>25.5</cbc:Percent>
+      <cac:TaxScheme>
+        <cbc:ID>VAT</cbc:ID>
+      </cac:TaxScheme>
+    </cac:TaxCategory>
+  </cac:AllowanceCharge>
+  <cac:TaxTotal>
+    <cbc:TaxAmount currencyID="EUR">40.62</cbc:TaxAmount>
+  </cac:TaxTotal>
+  <cac:AnticipatedMonetaryTotal>
+    <cbc:LineExtensionAmount currencyID="EUR">191.00</cbc:LineExtensionAmount>
+    <cbc:TaxExclusiveAmount currencyID="EUR">196.00</cbc:TaxExclusiveAmount>
+    <cbc:TaxInclusiveAmount currencyID="EUR">236.62</cbc:TaxInclusiveAmount>
+    <cbc:AllowanceTotalAmount currencyID="EUR">10.00</cbc:AllowanceTotalAmount>
+    <cbc:ChargeTotalAmount currencyID="EUR">15.00</cbc:ChargeTotalAmount>
+    <cbc:PayableAmount currencyID="EUR">236.62</cbc:PayableAmount>
+  </cac:AnticipatedMonetaryTotal>
+  <cac:OrderLine>
+    <cbc:Note>Toimitetaan lavalla</cbc:Note>
+    <cac:LineItem>
+      <cbc:ID>1</cbc:ID>
+      <cbc:Quantity unitCode="XPK">20</cbc:Quantity>
+      <cbc:LineExtensionAmount currencyID="EUR">113.00</cbc:LineExtensionAmount>
+      <cbc:PartialDeliveryIndicator>false</cbc:PartialDeliveryIndicator>
+      <cbc:AccountingCost>4010-220</cbc:AccountingCost>
+      <cac:Delivery>
+        <cac:RequestedDeliveryPeriod>
+          <cbc:StartDate>2026-11-25</cbc:StartDate>
+          <cbc:EndDate>2026-11-26</cbc:EndDate>
+        </cac:RequestedDeliveryPeriod>
+      </cac:Delivery>
+      <cac:OriginatorParty>
+        <cac:PartyIdentification>
+          <cbc:ID schemeID="0088">6430012345074</cbc:ID>
+        </cac:PartyIdentification>
+        <cac:PartyName>
+          <cbc:Name>Keskuskoulu</cbc:Name>
+        </cac:PartyName>
+      </cac:OriginatorParty>
+      <cac:AllowanceCharge>
+        <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+        <cbc:AllowanceChargeReasonCode>95</cbc:AllowanceChargeReasonCode>
+        <cbc:AllowanceChargeReason>Määräalennus</cbc:AllowanceChargeReason>
+        <cbc:Amount currencyID="EUR">5.00</cbc:Amount>
+        <cbc:BaseAmount currencyID="EUR">118.00</cbc:BaseAmount>
+      </cac:AllowanceCharge>
+      <cac:Price>
+        <cbc:PriceAmount currencyID="EUR">5.90</cbc:PriceAmount>
+        <cbc:BaseQuantity unitCode="XPK">1</cbc:BaseQuantity>
+        <cac:AllowanceCharge>
+          <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+          <cbc:Amount currencyID="EUR">0.60</cbc:Amount>
+          <cbc:BaseAmount currencyID="EUR">6.50</cbc:BaseAmount>
+        </cac:AllowanceCharge>
+      </cac:Price>
+      <cac:Item>
+        <cbc:Description>Valkoinen monitoimipaperi, 500 arkkia / pakkaus</cbc:Description>
+        <cbc:Name>Kopiopaperi A4 80 g</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>MK-PAPERI-01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>PT-10480</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:StandardItemIdentification>
+          <cbc:ID schemeID="0160">06430012345012</cbc:ID>
+        </cac:StandardItemIdentification>
+        <cac:ItemSpecificationDocumentReference>
+          <cbc:ID>TUOTEKORTTI-10480</cbc:ID>
+        </cac:ItemSpecificationDocumentReference>
+        <cac:CommodityClassification>
+          <cbc:ItemClassificationCode listID="STI">30197630</cbc:ItemClassificationCode>
+        </cac:CommodityClassification>
+        <cac:ClassifiedTaxCategory>
+          <cbc:ID>S</cbc:ID>
+          <cbc:Percent>25.5</cbc:Percent>
+          <cac:TaxScheme>
+            <cbc:ID>VAT</cbc:ID>
+          </cac:TaxScheme>
+        </cac:ClassifiedTaxCategory>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>Paino</cbc:Name>
+          <cbc:Value>80</cbc:Value>
+          <cbc:ValueQuantity unitCode="GRM">80</cbc:ValueQuantity>
+          <cbc:ValueQualifier>neliöpaino</cbc:ValueQualifier>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>2</cbc:ID>
+      <cbc:Quantity unitCode="C62">12</cbc:Quantity>
+      <cbc:LineExtensionAmount currencyID="EUR">78.00</cbc:LineExtensionAmount>
+      <cbc:PartialDeliveryIndicator>true</cbc:PartialDeliveryIndicator>
+      <cac:Price>
+        <cbc:PriceAmount currencyID="EUR">6.50</cbc:PriceAmount>
+      </cac:Price>
+      <cac:Item>
+        <cbc:Name>Kahvi, tumma paahto 500 g</cbc:Name>
+        <cac:SellersItemIdentification>
+          <cbc:ID>PT-55012</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:StandardItemIdentification>
+          <cbc:ID schemeID="0160">06430012345029</cbc:ID>
+        </cac:StandardItemIdentification>
+        <cac:ClassifiedTaxCategory>
+          <cbc:ID>S</cbc:ID>
+          <cbc:Percent>13.5</cbc:Percent>
+          <cac:TaxScheme>
+            <cbc:ID>VAT</cbc:ID>
+          </cac:TaxScheme>
+        </cac:ClassifiedTaxCategory>
+        <cac:ItemInstance>
+          <cbc:SerialID>SN-0001</cbc:SerialID>
+          <cac:LotIdentification>
+            <cbc:LotNumberID>ERA-2611</cbc:LotNumberID>
+          </cac:LotIdentification>
+        </cac:ItemInstance>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+</Order>

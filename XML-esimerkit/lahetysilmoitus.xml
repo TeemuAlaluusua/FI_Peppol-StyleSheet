@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Keksitty esimerkkilähetysilmoitus renderöintitestejä varten. Yritykset ja tunnukset ovat kuvitteellisia.
+     Ei ole tarkoitettu Peppol-validoinnin malliksi. -->
+<DespatchAdvice xmlns="urn:oasis:names:specification:ubl:schema:xsd:DespatchAdvice-2"
+                xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+                xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:despatch_advice:3</cbc:CustomizationID>
+  <cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:despatch_advice:3</cbc:ProfileID>
+  <cbc:ID>LAH-2026-3301</cbc:ID>
+  <cbc:IssueDate>2026-11-25</cbc:IssueDate>
+  <cbc:IssueTime>15:40:00</cbc:IssueTime>
+  <cbc:Note>Kahvista toimitetaan nyt 10 kpl, loput 2 kpl jälkitoimituksena.</cbc:Note>
+  <cac:OrderReference>
+    <cbc:ID>TIL-2026-0457</cbc:ID>
+  </cac:OrderReference>
+  <cac:AdditionalDocumentReference>
+    <cbc:ID>RAHTIKIRJA-778812</cbc:ID>
+    <cbc:DocumentType>Rahtikirja</cbc:DocumentType>
+    <cac:Attachment>
+      <cac:ExternalReference>
+        <cbc:URI>https://esimerkki.example/rahtikirjat/778812.pdf</cbc:URI>
+      </cac:ExternalReference>
+    </cac:Attachment>
+  </cac:AdditionalDocumentReference>
+  <cac:DespatchSupplierParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0216">003712345678</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345999</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PostalAddress>
+        <cbc:StreetName>Logistiikkakuja 3</cbc:StreetName>
+        <cbc:CityName>Vantaa</cbc:CityName>
+        <cbc:PostalZone>01510</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Pohjolan Toimistotarvike Oy</cbc:RegistrationName>
+      </cac:PartyLegalEntity>
+      <cac:Contact>
+        <cbc:Name>Lauri Lähettäjä</cbc:Name>
+        <cbc:Telephone>+358 9 000 0120</cbc:Telephone>
+        <cbc:ElectronicMail>lahettamo@pohjolantoimistotarvike.example</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:DespatchSupplierParty>
+  <cac:DeliveryCustomerParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0216">003776543210</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345678</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PostalAddress>
+        <cbc:StreetName>Varastotie 12</cbc:StreetName>
+        <cbc:AdditionalStreetName>Lastauslaituri B</cbc:AdditionalStreetName>
+        <cbc:CityName>Mallila</cbc:CityName>
+        <cbc:PostalZone>12350</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Mallilan keskusvarasto</cbc:RegistrationName>
+      </cac:PartyLegalEntity>
+    </cac:Party>
+    <cac:DeliveryContact>
+      <cbc:Name>Ville Varastomies</cbc:Name>
+      <cbc:Telephone>+358 40 000 0177</cbc:Telephone>
+      <cbc:ElectronicMail>varasto@mallila.example</cbc:ElectronicMail>
+    </cac:DeliveryContact>
+  </cac:DeliveryCustomerParty>
+  <cac:BuyerCustomerParty>
+    <cac:Party>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345005</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>Mallilan kaupunki, tilapalvelut</cbc:Name>
+      </cac:PartyName>
+      <cac:PostalAddress>
+        <cbc:StreetName>Kaupungintalonkatu 5</cbc:StreetName>
+        <cbc:CityName>Mallila</cbc:CityName>
+        <cbc:PostalZone>12340</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+    </cac:Party>
+  </cac:BuyerCustomerParty>
+  <cac:SellerSupplierParty>
+    <cac:Party>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345999</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>Pohjolan Toimistotarvike Oy</cbc:Name>
+      </cac:PartyName>
+      <cac:PostalAddress>
+        <cbc:StreetName>Esimerkkikatu 1</cbc:StreetName>
+        <cbc:CityName>Helsinki</cbc:CityName>
+        <cbc:PostalZone>00100</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+    </cac:Party>
+  </cac:SellerSupplierParty>
+  <cac:Shipment>
+    <cbc:ID>NA</cbc:ID>
+    <cbc:Information>Yksi lava ja yksi pahvilaatikko</cbc:Information>
+    <cbc:GrossWeightMeasure unitCode="KGM">58.5</cbc:GrossWeightMeasure>
+    <cbc:GrossVolumeMeasure unitCode="MTQ">0.4</cbc:GrossVolumeMeasure>
+    <cbc:TotalTransportHandlingUnitQuantity>2</cbc:TotalTransportHandlingUnitQuantity>
+    <cac:Consignment>
+      <cbc:ID>778812</cbc:ID>
+      <cbc:Information>Pakettiauto ABC-123</cbc:Information>
+      <cac:CarrierParty>
+        <cac:PartyIdentification>
+          <cbc:ID schemeID="0212">2345678-9</cbc:ID>
+        </cac:PartyIdentification>
+        <cac:PartyName>
+          <cbc:Name>Esimerkkikuljetus Oy</cbc:Name>
+        </cac:PartyName>
+      </cac:CarrierParty>
+    </cac:Consignment>
+    <cac:Delivery>
+      <cbc:TrackingID>JJFI65432100000001234</cbc:TrackingID>
+      <cac:EstimatedDeliveryPeriod>
+        <cbc:StartDate>2026-11-26</cbc:StartDate>
+        <cbc:StartTime>08:00:00</cbc:StartTime>
+        <cbc:EndDate>2026-11-26</cbc:EndDate>
+        <cbc:EndTime>15:00:00</cbc:EndTime>
+      </cac:EstimatedDeliveryPeriod>
+      <cac:Despatch>
+        <cbc:ActualDespatchDate>2026-11-25</cbc:ActualDespatchDate>
+        <cbc:ActualDespatchTime>16:30:00</cbc:ActualDespatchTime>
+        <cac:DespatchAddress>
+          <cbc:StreetName>Logistiikkakuja 3</cbc:StreetName>
+          <cbc:CityName>Vantaa</cbc:CityName>
+          <cbc:PostalZone>01510</cbc:PostalZone>
+          <cac:Country>
+            <cbc:IdentificationCode>FI</cbc:IdentificationCode>
+          </cac:Country>
+        </cac:DespatchAddress>
+      </cac:Despatch>
+    </cac:Delivery>
+  </cac:Shipment>
+  <cac:DespatchLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:Note>Lavalla, kelmutettu</cbc:Note>
+    <cbc:DeliveredQuantity unitCode="XPK">20</cbc:DeliveredQuantity>
+    <cac:OrderLineReference>
+      <cbc:LineID>1</cbc:LineID>
+      <cac:OrderReference>
+        <cbc:ID>TIL-2026-0457</cbc:ID>
+      </cac:OrderReference>
+    </cac:OrderLineReference>
+    <cac:Item>
+      <cbc:Name>Kopiopaperi A4 80 g</cbc:Name>
+      <cac:BuyersItemIdentification>
+        <cbc:ID>MK-PAPERI-01</cbc:ID>
+      </cac:BuyersItemIdentification>
+      <cac:SellersItemIdentification>
+        <cbc:ID>PT-10480</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:StandardItemIdentification>
+        <cbc:ID schemeID="0160">06430012345012</cbc:ID>
+      </cac:StandardItemIdentification>
+    </cac:Item>
+    <cac:Shipment>
+      <cbc:ID>NA</cbc:ID>
+      <cac:TransportHandlingUnit>
+        <cbc:ID>006430012345000017</cbc:ID>
+        <cbc:TransportHandlingUnitTypeCode>PX</cbc:TransportHandlingUnitTypeCode>
+        <cbc:HazardousRiskIndicator>false</cbc:HazardousRiskIndicator>
+        <cbc:ShippingMarks>Mallilan keskusvarasto / laituri B</cbc:ShippingMarks>
+        <cac:MeasurementDimension>
+          <cbc:AttributeID>AAB</cbc:AttributeID>
+          <cbc:Measure unitCode="KGM">52.0</cbc:Measure>
+        </cac:MeasurementDimension>
+      </cac:TransportHandlingUnit>
+    </cac:Shipment>
+  </cac:DespatchLine>
+  <cac:DespatchLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:DeliveredQuantity unitCode="C62">10</cbc:DeliveredQuantity>
+    <cbc:OutstandingQuantity unitCode="C62">2</cbc:OutstandingQuantity>
+    <cbc:OutstandingReason>Tuote tilapäisesti loppu varastosta</cbc:OutstandingReason>
+    <cac:OrderLineReference>
+      <cbc:LineID>2</cbc:LineID>
+      <cac:OrderReference>
+        <cbc:ID>TIL-2026-0457</cbc:ID>
+      </cac:OrderReference>
+    </cac:OrderLineReference>
+    <cac:Item>
+      <cbc:Name>Kahvi, tumma paahto 500 g</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>PT-55012</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:StandardItemIdentification>
+        <cbc:ID schemeID="0160">06430012345029</cbc:ID>
+      </cac:StandardItemIdentification>
+      <cac:ItemInstance>
+        <cbc:BestBeforeDate>2027-10-31</cbc:BestBeforeDate>
+        <cac:LotIdentification>
+          <cbc:LotNumberID>ERA-2611</cbc:LotNumberID>
+          <cbc:ExpiryDate>2028-04-30</cbc:ExpiryDate>
+        </cac:LotIdentification>
+      </cac:ItemInstance>
+    </cac:Item>
+    <cac:Shipment>
+      <cbc:ID>NA</cbc:ID>
+      <cac:TransportHandlingUnit>
+        <cbc:ID>006430012345000024</cbc:ID>
+        <cbc:TransportHandlingUnitTypeCode>CT</cbc:TransportHandlingUnitTypeCode>
+        <cbc:HazardousRiskIndicator>false</cbc:HazardousRiskIndicator>
+      </cac:TransportHandlingUnit>
+    </cac:Shipment>
+  </cac:DespatchLine>
+</DespatchAdvice>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Keksitty esimerkkitilausvahvistus renderöintitestejä varten. Yritykset ja tunnukset ovat kuvitteellisia.
+     Ei ole tarkoitettu Peppol-validoinnin malliksi. -->
+<OrderResponse xmlns="urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2"
+               xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+               xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:order_response:3</cbc:CustomizationID>
+  <cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:ordering:3</cbc:ProfileID>
+  <cbc:ID>TV-2026-0457-1</cbc:ID>
+  <cbc:SalesOrderID>MT-88213</cbc:SalesOrderID>
+  <cbc:IssueDate>2026-11-20</cbc:IssueDate>
+  <cbc:IssueTime>14:02:00</cbc:IssueTime>
+  <cbc:OrderResponseCode>CA</cbc:OrderResponseCode>
+  <cbc:Note>Tilaus vahvistettu muutoksin: kahvia saatavilla vain osa, loput jälkitoimituksena.</cbc:Note>
+  <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
+  <cbc:CustomerReference>Olli Ostaja</cbc:CustomerReference>
+  <cac:OrderReference>
+    <cbc:ID>TIL-2026-0457</cbc:ID>
+  </cac:OrderReference>
+  <cac:SellerSupplierParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0216">003712345678</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345999</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Pohjolan Toimistotarvike Oy</cbc:RegistrationName>
+      </cac:PartyLegalEntity>
+    </cac:Party>
+  </cac:SellerSupplierParty>
+  <cac:BuyerCustomerParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0216">003776543210</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0088">6430012345005</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Mallilan kaupunki</cbc:RegistrationName>
+      </cac:PartyLegalEntity>
+    </cac:Party>
+  </cac:BuyerCustomerParty>
+  <cac:Delivery>
+    <cac:PromisedDeliveryPeriod>
+      <cbc:StartDate>2026-11-26</cbc:StartDate>
+      <cbc:EndDate>2026-11-27</cbc:EndDate>
+    </cac:PromisedDeliveryPeriod>
+  </cac:Delivery>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>1</cbc:ID>
+      <cbc:LineStatusCode>5</cbc:LineStatusCode>
+      <cac:Item>
+        <cbc:Name>Kopiopaperi A4 80 g</cbc:Name>
+        <cac:SellersItemIdentification>
+          <cbc:ID>PT-10480</cbc:ID>
+        </cac:SellersItemIdentification>
+      </cac:Item>
+    </cac:LineItem>
+    <cac:OrderLineReference>
+      <cbc:LineID>1</cbc:LineID>
+    </cac:OrderLineReference>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>2</cbc:ID>
+      <cbc:Note>Tummaa paahtoa varastossa 10 kpl, loput toimitetaan viikolla 50</cbc:Note>
+      <cbc:LineStatusCode>3</cbc:LineStatusCode>
+      <cbc:Quantity unitCode="C62">10</cbc:Quantity>
+      <cbc:MaximumBackorderQuantity unitCode="C62">2</cbc:MaximumBackorderQuantity>
+      <cac:Delivery>
+        <cac:PromisedDeliveryPeriod>
+          <cbc:StartDate>2026-11-26</cbc:StartDate>
+          <cbc:EndDate>2026-12-11</cbc:EndDate>
+        </cac:PromisedDeliveryPeriod>
+      </cac:Delivery>
+      <cac:Price>
+        <cbc:PriceAmount currencyID="EUR">6.50</cbc:PriceAmount>
+        <cbc:BaseQuantity unitCode="C62">1</cbc:BaseQuantity>
+      </cac:Price>
+      <cac:Item>
+        <cbc:Name>Kahvi, tumma paahto 500 g</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>MK-KAHVI-02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>PT-55012</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:StandardItemIdentification>
+          <cbc:ID schemeID="0160">06430012345029</cbc:ID>
+        </cac:StandardItemIdentification>
+      </cac:Item>
+    </cac:LineItem>
+    <cac:SellerSubstitutedLineItem>
+      <cbc:ID>2</cbc:ID>
+      <cac:Item>
+        <cbc:Name>Kahvi, keskipaahto 500 g</cbc:Name>
+        <cac:SellersItemIdentification>
+          <cbc:ID>PT-55010</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:StandardItemIdentification>
+          <cbc:ID schemeID="0160">06430012345036</cbc:ID>
+        </cac:StandardItemIdentification>
+        <cac:CommodityClassification>
+          <cbc:ItemClassificationCode listID="STI">15861000</cbc:ItemClassificationCode>
+        </cac:CommodityClassification>
+        <cac:ClassifiedTaxCategory>
+          <cbc:ID>S</cbc:ID>
+          <cbc:Percent>13.5</cbc:Percent>
+          <cac:TaxScheme>
+            <cbc:ID>VAT</cbc:ID>
+          </cac:TaxScheme>
+        </cac:ClassifiedTaxCategory>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>Paahtoaste</cbc:Name>
+          <cbc:Value>3</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:SellerSubstitutedLineItem>
+    <cac:OrderLineReference>
+      <cbc:LineID>2</cbc:LineID>
+    </cac:OrderLineReference>
+  </cac:OrderLine>
+</OrderResponse>
