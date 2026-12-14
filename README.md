@@ -1,1 +1,3 @@
-# Peppol-StyleSheet-suomennos-ja-testausty-kalun-toteutus
+# Peppol-StyleSheet-suomennos-ja-testaus työkalun-toteutus
+
+Lähteet: https://github.com/SingleFaceToIndustry/bis_presentation_xslt
