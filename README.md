@@ -1,3 +1,16 @@
+# Peppol-sanomien suomenkielinen visualisointi
+
+Suomenkieliset kielitiedostot ja ylläpitotyökalut Peppol BIS 3 -sanomien muuntamiseen ihmisen luettavaksi HTML-näkymäksi.
+
+Ongelma
+
+Peppol-verkossa liikkuvat sanomat — lasku, hyvityslasku, tilaus, tilausvahvistus, lähetysilmoitus ja tuoteluettelo — ovat rakenteista UBL-XML:ää. Ne on tarkoitettu järjestelmien väliseen tiedonsiirtoon, ei ihmisen luettavaksi: tieto on elementeissä kuten cbc:DueDate ja cac:TaxTotal, määrät ja summat koodattuina (yksikkö C62, maksutapa 30, ALV-luokka S). Sanoman sisällön tarkistaminen suoraan XML:stä vaatii sekä XML-osaamista että EN 16931 -tietomallin ja UN/CEFACT-koodilistojen tuntemusta.
+
+Käytännössä ihminen joutuu kuitenkin lukemaan sanomia: käyttöönottotestauksessa, virhetilanteiden selvittelyssä, kirjanpidon tarkastuksessa ja aina kun vastaanottava järjestelmä ei vielä osaa näyttää sanomaa. Tähän tarvitaan visualisointi: muunnos, joka tuottaa XML:stä selkokielisen asiakirjan näköisen HTML-sivun — otsikot, osapuolet, rivit ja summat taulukkoina, koodit selitteiksi avattuina.
+
+Avoimia visualisointipohjia on olemassa, mutta ei suomeksi. Ilman suomenkielistä näkymää lasku näkyy suomalaiselle käyttäjälle englanniksi ("Due date", "Allowance") tai raakana XML:nä. Tämä repositorio täyttää sen aukon: se tuottaa ja ylläpitää suomenkielisen kieliversion olemassa olevaan avoimen lähdekoodin pohjaan ja sisältää testausohjelman, jolla käännöksen kattavuus ja renderöityvyys todennetaan automaattisesti.
+
+
 # Peppol-StyleSheet-suomennos-ja-testaustyökalu
 
 Suomenkieliset kielitiedostot SFTI:n (Single Face To Industry) bis_presentation_xslt-tyylitiedostoihin sekä työkalut käännösten ylläpitoon ja testaukseen.
