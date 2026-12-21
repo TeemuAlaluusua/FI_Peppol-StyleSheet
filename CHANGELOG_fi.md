@@ -32,6 +32,10 @@ ei muuttanut nykyistä arvoa.
 
 ### Muuta
 
+- Repositorio on nyt itsenäinen: tyylitiedostot ja englanninkieliset varakielitiedostot (SFTI 1.1.3,
+  muuttamattomina) ovat mukana ja `user_config.xsl`-kieli on valmiiksi `fi`
+- Työkalut lisätty: `tools/verify_fi.py` (testaus), `tools/build_fi.py` (työkirja -> XML),
+  `tools/hae_peppol_esimerkit.sh`; käännöslähde kansiossa `kaannoslahteet/`
 - `Headlines-BT_fi.xlsx` uusittu: sisältää nyt sekä termit että kaikki koodilistat lopullisessa
   muodossaan (aiemmin 712 termiä ilman koodilistoja)
 - HTML-esimerkit generoitu uudelleen päivitetyillä kielitiedostoilla
