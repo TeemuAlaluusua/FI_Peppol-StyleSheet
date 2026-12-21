@@ -183,7 +183,7 @@
 				<SimpleValue>395</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Konsignaatiolasku</SimpleValue>
+				<SimpleValue>Kaupintamyynti</SimpleValue>
 			</Value>
 		</Row>
 		<Row>

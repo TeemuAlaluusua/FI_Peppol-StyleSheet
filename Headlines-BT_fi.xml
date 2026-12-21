@@ -15,7 +15,7 @@
 		<DisplayName>Laskun valuutta</DisplayName>
 	</BusinessTerm>
 	<BusinessTerm id="BT-6">
-		<TermName>Arvonlisäveron kirjanpitovaluutan koodi</TermName>
+		<TermName>ALV:n kirjanpitovaluutta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="BT-7">
 		<TermName>Arvonlisäveron kohdistuspäivä</TermName>
@@ -103,6 +103,7 @@
 	</BusinessTerm>
 	<BusinessTerm id="BT-29">
 		<TermName>Myyjän tunnus</TermName>
+		<DisplayName>Tunnus</DisplayName>
 	</BusinessTerm>
 	<BusinessTerm id="BT-29-1">
 		<TermName>Tunnistejärjestelmän tunnus</TermName>
@@ -268,6 +269,7 @@
 	</BusinessTerm>
 	<BusinessTerm id="BT-60">
 		<TermName>Maksunsaajan tunnus</TermName>
+		<DisplayName>Tunnus</DisplayName>
 	</BusinessTerm>
 	<BusinessTerm id="BT-60-1">
 		<TermName>Tunnistejärjestelmän tunnus</TermName>
@@ -516,7 +518,7 @@
 		<TermName>Laskun verollinen kokonaissumma</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="BT-113">
-		<TermName>Maksettu summa</TermName>
+		<TermName>Ennakkoon maksettu summa</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="BT-114">
 		<TermName>Pyöristys</TermName>
@@ -749,7 +751,7 @@
 		<TermName>Määrityksen tunnus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir01-002">
-		<TermName>Liiketoimintaprosessin tyypin tunnus</TermName>
+		<TermName>Liiketoimintaprosessin tyypin tunniste</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir01-003">
 		<TermName>Tilausnumero</TermName>
@@ -764,7 +766,7 @@
 		<TermName>Tilauksen kellonaika</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir01-153">
-		<TermName>Konsignaatiotilauksen merkintä</TermName>
+		<TermName>Merkintä kaupintamyyntitilauksesta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir01-006">
 		<TermName>Asiakirjatason lisätieto</TermName>
@@ -818,7 +820,8 @@
 		<TermName>Liitteet</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir01-017">
-		<TermName>Liitetty asiakirja</TermName>
+		<TermName>Liitteenä oleva asiakirja</TermName>
+		<DisplayName>Liite</DisplayName>
 	</BusinessTerm>
 	<BusinessTerm id="Order_ExternalReference">
 		<TermName>Ulkoinen viite</TermName>
@@ -851,7 +854,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir01-141">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir01-p003">
 		<TermName>Osoiterivi 3</TermName>
@@ -1011,7 +1014,7 @@
 		<TermName>Maakoodi</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="Order_InvoiceeContactInfo">
-		<TermName>Yhteyshenkilö</TermName>
+		<TermName>Yhteystiedot</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir01-p025">
 		<TermName>Yhteyshenkilön nimi</TermName>
@@ -1442,7 +1445,7 @@
 		<TermName>Määrityksen tunnus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-001">
-		<TermName>Liiketoimintaprosessin tyypin tunnus</TermName>
+		<TermName>Liiketoimintaprosessin tyypin tunniste</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-003">
 		<TermName>Tuoteluettelon tunnus</TermName>
@@ -1495,7 +1498,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-p029e">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-p029f">
 		<TermName>Luettelon toimittajan maakoodi</TermName>
@@ -1540,7 +1543,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-p031e">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-p031f">
 		<TermName>Maakoodi</TermName>
@@ -1583,7 +1586,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-025">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-026">
 		<TermName>Maakoodi</TermName>
@@ -1619,7 +1622,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-p045">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-p047">
 		<TermName>Osoiterivi 3</TermName>
@@ -1730,10 +1733,10 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-062">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-112">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-063">
 		<TermName>Maakoodi</TermName>
@@ -1848,7 +1851,7 @@
 		<TermName>Valmistajan nimi</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-058">
-		<TermName>Tuotteen parasta ennen -päivä</TermName>
+		<TermName>Nimikkeen parasta ennen ‑päiväys</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-059">
 		<TermName>Tuotteen erätunnus</TermName>
@@ -1866,7 +1869,7 @@
 		<TermName>Tuotemerkinnän viite</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-104">
-		<TermName>Ominaisuuden tunnus</TermName>
+		<TermName>Mittatyypin tunnus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-098">
 		<TermName>Mitta</TermName>
@@ -1893,16 +1896,16 @@
 		<TermName>Mitan kuvaus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-115">
-		<TermName>Varastoinnin vähimmäislämpötila tai -kosteus</TermName>
+		<TermName>Pienin sallittu säilytyslämpötila tai -kosteus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="OP-T19-015">
-		<TermName>Varastoinnin vähimmäislämpötila tai -kosteus</TermName>
+		<TermName>Pienin sallittu säilytyslämpötila tai -kosteus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-116">
-		<TermName>Varastoinnin enimmäislämpötila tai -kosteus</TermName>
+		<TermName>Suurin sallittu säilytyslämpötila tai -kosteus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="OP-T19-014">
-		<TermName>Varastoinnin enimmäislämpötila tai -kosteus</TermName>
+		<TermName>Suurin sallittu säilytyslämpötila tai -kosteus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-ReceiverParty">
 		<TermName>Tuoteluettelon vastaanottaja</TermName>
@@ -1917,7 +1920,7 @@
 		<TermName>Tuotteen lisäominaisuus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-additionalitempropertyid">
-		<TermName>Tuotteen lisäominaisuuden tunnus</TermName>
+		<TermName>Nimikkeen lisäominaisuuden tunniste</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir19-certificatetypecode">
 		<TermName>Sertifikaatin tyyppikoodi</TermName>
@@ -1927,7 +1930,7 @@
 		<TermName>Määrityksen tunnus</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-001">
-		<TermName>Liiketoimintaprosessin tyypin tunnus</TermName>
+		<TermName>Liiketoimintaprosessin tyypin tunniste</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-003">
 		<TermName>Asiakirjan tunnus</TermName>
@@ -1986,7 +1989,8 @@
 		<TermName>Toimittamattoman määrän syy</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-p051">
-		<TermName>Liitetty asiakirja</TermName>
+		<TermName>Liitteenä oleva asiakirja</TermName>
+		<DisplayName>Liite</DisplayName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-071">
 		<TermName>Lähettäjän sähköinen osoite</TermName>
@@ -2039,7 +2043,7 @@
 		<TermName>Postiosoite</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-contact">
-		<TermName>Yhteyshenkilö</TermName>
+		<TermName>Yhteystiedot</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-p012">
 		<TermName>Osoiterivi 1</TermName>
@@ -2054,7 +2058,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-p016">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-007">
 		<TermName>Lähettäjän nimi</TermName>
@@ -2084,7 +2088,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-022">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-014">
 		<TermName>Vastaanottajan nimi</TermName>
@@ -2108,7 +2112,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-p029">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-066">
 		<TermName>Myyjän tunnus</TermName>
@@ -2132,7 +2136,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-p022">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-032">
 		<TermName>Alullepanijan tunnus</TermName>
@@ -2153,7 +2157,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-p036">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-042">
 		<TermName>Alkupäivä</TermName>
@@ -2227,8 +2231,8 @@
 		<DisplayName>Valmistuspäivä</DisplayName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-080">
-		<TermName>Tuotteen parasta ennen -päivä</TermName>
-		<DisplayName>Parasta ennen</DisplayName>
+		<TermName>Nimikkeen parasta ennen ‑päiväys</TermName>
+		<DisplayName>Parasta ennen ‑päiväys</DisplayName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-083">
 		<TermName>Tuotteen sarjanumerot</TermName>
@@ -2303,7 +2307,7 @@
 		<TermName>Postinumero</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-p007">
-		<TermName>Maan osa-alue</TermName>
+		<TermName>Maakunta</TermName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-p059">
 		<TermName>Tuoteyksilön ominaisuuden nimi</TermName>
@@ -2368,6 +2372,7 @@
 	</BusinessTerm>
 	<BusinessTerm id="tir16-Despatch">
 		<TermName>Toteutunut tai arvioitu lähetysajankohta</TermName>
+		<DisplayName>Lähetysajanjakso</DisplayName>
 	</BusinessTerm>
 	<BusinessTerm id="tir16-DespatchAddress">
 		<TermName>Lähtöosoite</TermName>

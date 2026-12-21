@@ -82,7 +82,7 @@
 				<SimpleValue>Z</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Nollaverokanta</SimpleValue>
+				<SimpleValue>0 % ALV</SimpleValue>
 			</Value>
 		</Row>		
 		<Row>

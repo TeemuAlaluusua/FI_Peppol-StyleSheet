@@ -26,7 +26,7 @@
 				<SimpleValue>AAA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Order acknowledgement document identifier</SimpleValue>
+				<SimpleValue>Tilauksen kuittauksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -42,7 +42,7 @@
 				<SimpleValue>AAC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Documentary credit identifier</SimpleValue>
+				<SimpleValue>Remburssin tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -50,7 +50,7 @@
 				<SimpleValue>AAD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Contract document addendum identifier</SimpleValue>
+				<SimpleValue>Sopimuksen lisäyksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -58,7 +58,7 @@
 				<SimpleValue>AAE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Goods declaration number</SimpleValue>
+				<SimpleValue>Tavarailmoituksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -74,7 +74,7 @@
 				<SimpleValue>AAG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Offer number</SimpleValue>
+				<SimpleValue>Tarjouksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -82,7 +82,7 @@
 				<SimpleValue>AAH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bank's batch interbank transaction reference number</SimpleValue>
+				<SimpleValue>Pankin pankkienvälisen erätapahtuman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -90,7 +90,7 @@
 				<SimpleValue>AAI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bank's individual interbank transaction reference number</SimpleValue>
+				<SimpleValue>Pankin yksittäisen pankkienvälisen tapahtuman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -114,7 +114,7 @@
 				<SimpleValue>AAL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Drawing number</SimpleValue>
+				<SimpleValue>Piirustuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -122,7 +122,7 @@
 				<SimpleValue>AAM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Waybill number</SimpleValue>
+				<SimpleValue>Rahtikirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -130,7 +130,7 @@
 				<SimpleValue>AAN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Delivery schedule number</SimpleValue>
+				<SimpleValue>Toimitusaikataulun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -138,7 +138,7 @@
 				<SimpleValue>AAO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignment identifier, consignee assigned</SimpleValue>
+				<SimpleValue>Vastaanottajan antama lähetyksen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -146,7 +146,7 @@
 				<SimpleValue>AAP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Partial shipment identifier</SimpleValue>
+				<SimpleValue>Osalähetyksen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -154,7 +154,7 @@
 				<SimpleValue>AAQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment identifier</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -162,7 +162,7 @@
 				<SimpleValue>AAR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Municipality assigned business registry number</SimpleValue>
+				<SimpleValue>Kunnan antama yritysrekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -170,7 +170,7 @@
 				<SimpleValue>AAS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport contract document identifier</SimpleValue>
+				<SimpleValue>Kuljetussopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -178,7 +178,7 @@
 				<SimpleValue>AAT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Master label number</SimpleValue>
+				<SimpleValue>Pääetiketin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -194,7 +194,7 @@
 				<SimpleValue>AAV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Enquiry number</SimpleValue>
+				<SimpleValue>Tiedustelun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -202,7 +202,7 @@
 				<SimpleValue>AAW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Docket number</SimpleValue>
+				<SimpleValue>Diaarinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -210,7 +210,7 @@
 				<SimpleValue>AAX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Civil action number</SimpleValue>
+				<SimpleValue>Siviilikanteen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -218,7 +218,7 @@
 				<SimpleValue>AAY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Carrier's agent reference number</SimpleValue>
+				<SimpleValue>Rahdinkuljettajan asiamiehen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -226,7 +226,7 @@
 				<SimpleValue>AAZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Standard Carrier Alpha Code (SCAC) number</SimpleValue>
+				<SimpleValue>SCAC-koodi (Standard Carrier Alpha Code)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -234,7 +234,7 @@
 				<SimpleValue>ABA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs valuation decision number</SimpleValue>
+				<SimpleValue>Tullausarvopäätöksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -242,7 +242,7 @@
 				<SimpleValue>ABB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>End use authorization number</SimpleValue>
+				<SimpleValue>Tietyn käyttötarkoituksen luvan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -250,7 +250,7 @@
 				<SimpleValue>ABC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Anti-dumping case number</SimpleValue>
+				<SimpleValue>Polkumyyntiasian numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -258,7 +258,7 @@
 				<SimpleValue>ABD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs tariff number</SimpleValue>
+				<SimpleValue>Tullinimike</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -266,7 +266,7 @@
 				<SimpleValue>ABE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Declarant's reference number</SimpleValue>
+				<SimpleValue>Ilmoittajan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -274,7 +274,7 @@
 				<SimpleValue>ABF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Repair estimate number</SimpleValue>
+				<SimpleValue>Korjauskustannusarvion numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -282,7 +282,7 @@
 				<SimpleValue>ABG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs decision request number</SimpleValue>
+				<SimpleValue>Tullipäätöshakemuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -290,7 +290,7 @@
 				<SimpleValue>ABH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sub-house bill of lading number</SimpleValue>
+				<SimpleValue>Sub-house-konossementin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -298,7 +298,7 @@
 				<SimpleValue>ABI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Tax payment identifier</SimpleValue>
+				<SimpleValue>Veronmaksun tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -306,7 +306,7 @@
 				<SimpleValue>ABJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Quota number</SimpleValue>
+				<SimpleValue>Kiintiön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -314,7 +314,7 @@
 				<SimpleValue>ABK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transit (onward carriage) guarantee (bond) number</SimpleValue>
+				<SimpleValue>Passitusvakuuden (jatkokuljetus) numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -322,7 +322,7 @@
 				<SimpleValue>ABL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs guarantee number</SimpleValue>
+				<SimpleValue>Tullivakuuden numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -330,7 +330,7 @@
 				<SimpleValue>ABM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Replacing part number</SimpleValue>
+				<SimpleValue>Korvaavan osan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -338,7 +338,7 @@
 				<SimpleValue>ABN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Seller's catalogue number</SimpleValue>
+				<SimpleValue>Myyjän tuoteluettelon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -354,7 +354,7 @@
 				<SimpleValue>ABP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Declarant's Customs identity number</SimpleValue>
+				<SimpleValue>Ilmoittajan tullitunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -362,7 +362,7 @@
 				<SimpleValue>ABQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Importer reference number</SimpleValue>
+				<SimpleValue>Tuojan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -370,7 +370,7 @@
 				<SimpleValue>ABR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Export clearance instruction reference number</SimpleValue>
+				<SimpleValue>Vientiselvitysohjeen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -378,7 +378,7 @@
 				<SimpleValue>ABS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Import clearance instruction reference number</SimpleValue>
+				<SimpleValue>Tuontiselvitysohjeen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -394,7 +394,7 @@
 				<SimpleValue>ABU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Article number</SimpleValue>
+				<SimpleValue>Tuotenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -402,7 +402,7 @@
 				<SimpleValue>ABV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Intra-plant routing</SimpleValue>
+				<SimpleValue>Tehtaan sisäinen reititys</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -410,7 +410,7 @@
 				<SimpleValue>ABW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Stock keeping unit number</SimpleValue>
+				<SimpleValue>Varastonimikkeen numero (SKU)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -418,7 +418,7 @@
 				<SimpleValue>ABX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Text Element Identifier deletion reference</SimpleValue>
+				<SimpleValue>Poistettavan tekstielementin tunnisteen (TEI) viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -426,7 +426,7 @@
 				<SimpleValue>ABY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Allotment identification (Air)</SimpleValue>
+				<SimpleValue>Kiintiövarauksen tunnus (lentorahti)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -434,7 +434,7 @@
 				<SimpleValue>ABZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Vehicle licence number</SimpleValue>
+				<SimpleValue>Ajoneuvon rekisteritunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -442,7 +442,7 @@
 				<SimpleValue>AC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Air cargo transfer manifest</SimpleValue>
+				<SimpleValue>Lentorahdin siirtomanifesti</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -450,7 +450,7 @@
 				<SimpleValue>ACA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cargo acceptance order reference number</SimpleValue>
+				<SimpleValue>Rahdin vastaanottomääräyksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -458,7 +458,7 @@
 				<SimpleValue>ACB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>US government agency number</SimpleValue>
+				<SimpleValue>Yhdysvaltain viranomaisen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -466,7 +466,7 @@
 				<SimpleValue>ACC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Shipping unit identification</SimpleValue>
+				<SimpleValue>Lähetysyksikön tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -490,7 +490,7 @@
 				<SimpleValue>ACF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Addressee reference</SimpleValue>
+				<SimpleValue>Adressaatin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -498,7 +498,7 @@
 				<SimpleValue>ACG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>ATA carnet number</SimpleValue>
+				<SimpleValue>ATA carnet -asiakirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -506,7 +506,7 @@
 				<SimpleValue>ACH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Packaging unit identification</SimpleValue>
+				<SimpleValue>Pakkausyksikön tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -514,7 +514,7 @@
 				<SimpleValue>ACI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Outerpackaging unit identification</SimpleValue>
+				<SimpleValue>Ulkopakkausyksikön tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -522,7 +522,7 @@
 				<SimpleValue>ACJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer material specification number</SimpleValue>
+				<SimpleValue>Asiakkaan materiaalieritelmän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -530,7 +530,7 @@
 				<SimpleValue>ACK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bank reference</SimpleValue>
+				<SimpleValue>Pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -538,7 +538,7 @@
 				<SimpleValue>ACL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Principal reference number</SimpleValue>
+				<SimpleValue>Päämiehen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -546,7 +546,7 @@
 				<SimpleValue>ACN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Collection advice document identifier</SimpleValue>
+				<SimpleValue>Perintäilmoituksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -554,7 +554,7 @@
 				<SimpleValue>ACO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Iron charge number</SimpleValue>
+				<SimpleValue>Rautapanoksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -562,7 +562,7 @@
 				<SimpleValue>ACP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Hot roll number</SimpleValue>
+				<SimpleValue>Kuumavalssatun kelan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -570,7 +570,7 @@
 				<SimpleValue>ACQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cold roll number</SimpleValue>
+				<SimpleValue>Kylmävalssatun kelan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -578,7 +578,7 @@
 				<SimpleValue>ACR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Railway wagon number</SimpleValue>
+				<SimpleValue>Rautatievaunun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -586,7 +586,7 @@
 				<SimpleValue>ACT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Unique claims reference number of the sender</SimpleValue>
+				<SimpleValue>Lähettäjän yksilöllinen vahinkoviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -594,7 +594,7 @@
 				<SimpleValue>ACU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Loss/event number</SimpleValue>
+				<SimpleValue>Vahinkotapahtuman numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -602,7 +602,7 @@
 				<SimpleValue>ACV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Estimate order reference number</SimpleValue>
+				<SimpleValue>Kustannusarviotilauksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -610,7 +610,7 @@
 				<SimpleValue>ACW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reference number to previous message</SimpleValue>
+				<SimpleValue>Edellisen sanoman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -618,7 +618,7 @@
 				<SimpleValue>ACX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Banker's acceptance</SimpleValue>
+				<SimpleValue>Pankkiaksepti</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -626,7 +626,7 @@
 				<SimpleValue>ACY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Duty memo number</SimpleValue>
+				<SimpleValue>Tullimaksumuistion numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -634,7 +634,7 @@
 				<SimpleValue>ACZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Equipment transport charge number</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen kuljetusmaksun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -642,7 +642,7 @@
 				<SimpleValue>ADA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Buyer's item number</SimpleValue>
+				<SimpleValue>Ostajan tuotenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -650,7 +650,7 @@
 				<SimpleValue>ADB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Matured certificate of deposit</SimpleValue>
+				<SimpleValue>Erääntynyt sijoitustodistus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -658,7 +658,7 @@
 				<SimpleValue>ADC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Loan</SimpleValue>
+				<SimpleValue>Laina</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -666,7 +666,7 @@
 				<SimpleValue>ADD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Analysis number/test number</SimpleValue>
+				<SimpleValue>Analyysin tai testin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -682,7 +682,7 @@
 				<SimpleValue>ADF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Treaty number</SimpleValue>
+				<SimpleValue>Jälleenvakuutussopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -690,7 +690,7 @@
 				<SimpleValue>ADG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Catastrophe number</SimpleValue>
+				<SimpleValue>Katastrofivahingon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -698,7 +698,7 @@
 				<SimpleValue>ADI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bureau signing (statement reference)</SimpleValue>
+				<SimpleValue>Bureau-allekirjoitus (tiliotteen viite)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -706,7 +706,7 @@
 				<SimpleValue>ADJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Company / syndicate reference 1</SimpleValue>
+				<SimpleValue>Yhtiön tai syndikaatin viite 1</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -714,7 +714,7 @@
 				<SimpleValue>ADK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Company / syndicate reference 2</SimpleValue>
+				<SimpleValue>Yhtiön tai syndikaatin viite 2</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -722,7 +722,7 @@
 				<SimpleValue>ADL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ordering customer consignment reference number</SimpleValue>
+				<SimpleValue>Tilaaja-asiakkaan lähetysviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -730,7 +730,7 @@
 				<SimpleValue>ADM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Shipowner's authorization number</SimpleValue>
+				<SimpleValue>Laivanvarustajan valtuutusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -738,7 +738,7 @@
 				<SimpleValue>ADN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Inland transport order number</SimpleValue>
+				<SimpleValue>Sisämaankuljetustilauksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -746,7 +746,7 @@
 				<SimpleValue>ADO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Container work order reference number</SimpleValue>
+				<SimpleValue>Kontin työmääräyksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -754,7 +754,7 @@
 				<SimpleValue>ADP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Statement number</SimpleValue>
+				<SimpleValue>Tiliotteen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -762,7 +762,7 @@
 				<SimpleValue>ADQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Unique market reference</SimpleValue>
+				<SimpleValue>Yksilöllinen markkinaviite (UMR)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -770,7 +770,7 @@
 				<SimpleValue>ADT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Group accounting</SimpleValue>
+				<SimpleValue>Konsernikirjanpidon tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -778,7 +778,7 @@
 				<SimpleValue>ADU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Broker reference 1</SimpleValue>
+				<SimpleValue>Välittäjän viite 1</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -786,7 +786,7 @@
 				<SimpleValue>ADV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Broker reference 2</SimpleValue>
+				<SimpleValue>Välittäjän viite 2</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -794,7 +794,7 @@
 				<SimpleValue>ADW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Lloyd's claims office reference</SimpleValue>
+				<SimpleValue>Lloyd’sin korvaustoimiston viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -802,7 +802,7 @@
 				<SimpleValue>ADX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Secure delivery terms and conditions agreement reference</SimpleValue>
+				<SimpleValue>Suojatun toimituksen ehtosopimuksen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -810,7 +810,7 @@
 				<SimpleValue>ADY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Report number</SimpleValue>
+				<SimpleValue>Raportin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -818,7 +818,7 @@
 				<SimpleValue>ADZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Trader account number</SimpleValue>
+				<SimpleValue>Toimijan tilinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -826,7 +826,7 @@
 				<SimpleValue>AE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Authorization for expense (AFE) number</SimpleValue>
+				<SimpleValue>Menovaltuutuksen (AFE) numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -834,7 +834,7 @@
 				<SimpleValue>AEA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Government agency reference number</SimpleValue>
+				<SimpleValue>Valtion viraston viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -842,7 +842,7 @@
 				<SimpleValue>AEB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Assembly number</SimpleValue>
+				<SimpleValue>Kokoonpanon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -850,7 +850,7 @@
 				<SimpleValue>AEC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Symbol number</SimpleValue>
+				<SimpleValue>Symbolin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -858,7 +858,7 @@
 				<SimpleValue>AED</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Commodity number</SimpleValue>
+				<SimpleValue>Tavaranimikkeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -866,7 +866,7 @@
 				<SimpleValue>AEE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Eur 1 certificate number</SimpleValue>
+				<SimpleValue>EUR.1-tavaratodistuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -874,7 +874,7 @@
 				<SimpleValue>AEF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer process specification number</SimpleValue>
+				<SimpleValue>Asiakkaan prosessieritelmän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -882,7 +882,7 @@
 				<SimpleValue>AEG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer specification number</SimpleValue>
+				<SimpleValue>Asiakkaan eritelmän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -890,7 +890,7 @@
 				<SimpleValue>AEH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Applicable instructions or standards</SimpleValue>
+				<SimpleValue>Sovellettavat ohjeet tai standardit</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -898,7 +898,7 @@
 				<SimpleValue>AEI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Registration number of previous Customs declaration</SimpleValue>
+				<SimpleValue>Edellisen tulli-ilmoituksen rekisteröintinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -906,7 +906,7 @@
 				<SimpleValue>AEJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Post-entry reference</SimpleValue>
+				<SimpleValue>Jälki-ilmoituksen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -914,7 +914,7 @@
 				<SimpleValue>AEK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payment order number</SimpleValue>
+				<SimpleValue>Maksumääräyksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -922,7 +922,7 @@
 				<SimpleValue>AEL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Delivery number (transport)</SimpleValue>
+				<SimpleValue>Toimitusnumero (kuljetus)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -930,7 +930,7 @@
 				<SimpleValue>AEM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport route</SimpleValue>
+				<SimpleValue>Kuljetusreitti</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -938,7 +938,7 @@
 				<SimpleValue>AEN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer's unit inventory number</SimpleValue>
+				<SimpleValue>Asiakkaan yksikkökohtainen inventaarionumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -946,7 +946,7 @@
 				<SimpleValue>AEO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Product reservation number</SimpleValue>
+				<SimpleValue>Tuotevarauksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -962,7 +962,7 @@
 				<SimpleValue>AEQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Drawing list number</SimpleValue>
+				<SimpleValue>Piirustusluettelon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -970,7 +970,7 @@
 				<SimpleValue>AER</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Project specification number</SimpleValue>
+				<SimpleValue>Projektieritelmän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -978,7 +978,7 @@
 				<SimpleValue>AES</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Primary reference</SimpleValue>
+				<SimpleValue>Ensisijainen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -986,7 +986,7 @@
 				<SimpleValue>AET</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Request for cancellation number</SimpleValue>
+				<SimpleValue>Peruutuspyynnön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -994,7 +994,7 @@
 				<SimpleValue>AEU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Supplier's control number</SimpleValue>
+				<SimpleValue>Toimittajan lähtötarkastuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1002,7 +1002,7 @@
 				<SimpleValue>AEV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Shipping note number</SimpleValue>
+				<SimpleValue>Laivausilmoituksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1010,7 +1010,7 @@
 				<SimpleValue>AEW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Empty container bill number</SimpleValue>
+				<SimpleValue>Tyhjän kontin konossementin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1018,7 +1018,7 @@
 				<SimpleValue>AEX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Non-negotiable maritime transport document number</SimpleValue>
+				<SimpleValue>Ei-siirtokelpoisen merikuljetusasiakirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1026,7 +1026,7 @@
 				<SimpleValue>AEY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Substitute air waybill number</SimpleValue>
+				<SimpleValue>Korvaavan lentorahtikirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1034,7 +1034,7 @@
 				<SimpleValue>AEZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Despatch note (post parcels) number</SimpleValue>
+				<SimpleValue>Postipaketin osoitekortin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1042,7 +1042,7 @@
 				<SimpleValue>AF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Airlines flight identification number</SimpleValue>
+				<SimpleValue>Lentoyhtiön lennon tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1050,7 +1050,7 @@
 				<SimpleValue>AFA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Through bill of lading number</SimpleValue>
+				<SimpleValue>Läpikuljetuskonossementin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1058,7 +1058,7 @@
 				<SimpleValue>AFB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cargo manifest number</SimpleValue>
+				<SimpleValue>Rahtimanifestin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1066,7 +1066,7 @@
 				<SimpleValue>AFC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bordereau number</SimpleValue>
+				<SimpleValue>Borderon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1074,7 +1074,7 @@
 				<SimpleValue>AFD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs item number</SimpleValue>
+				<SimpleValue>Tulli-ilmoituksen tavaraerän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1082,7 +1082,7 @@
 				<SimpleValue>AFE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Export Control Commodity number (ECCN)</SimpleValue>
+				<SimpleValue>Vientivalvontaluokitusnumero (ECCN)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1090,7 +1090,7 @@
 				<SimpleValue>AFF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Marking/label reference</SimpleValue>
+				<SimpleValue>Merkinnän tai etiketin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1098,7 +1098,7 @@
 				<SimpleValue>AFG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Tariff number</SimpleValue>
+				<SimpleValue>Tariffinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1106,7 +1106,7 @@
 				<SimpleValue>AFH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Replenishment purchase order number</SimpleValue>
+				<SimpleValue>Täydennysostotilauksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1114,7 +1114,7 @@
 				<SimpleValue>AFI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Immediate transportation no. for in bond movement</SimpleValue>
+				<SimpleValue>Välittömän kuljetuksen numero (tullaamaton tavara)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1122,7 +1122,7 @@
 				<SimpleValue>AFJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transportation exportation no. for in bond movement</SimpleValue>
+				<SimpleValue>Kuljetus- ja vientinumero (tullaamaton tavara)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1130,7 +1130,7 @@
 				<SimpleValue>AFK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Immediate exportation no. for in bond movement</SimpleValue>
+				<SimpleValue>Välittömän viennin numero (tullaamaton tavara)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1138,7 +1138,7 @@
 				<SimpleValue>AFL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Associated invoices</SimpleValue>
+				<SimpleValue>Liittyvät laskut</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1146,7 +1146,7 @@
 				<SimpleValue>AFM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Secondary Customs reference</SimpleValue>
+				<SimpleValue>Toissijainen tulliviite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1154,7 +1154,7 @@
 				<SimpleValue>AFN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Account party's reference</SimpleValue>
+				<SimpleValue>Toimeksiantajan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1170,7 +1170,7 @@
 				<SimpleValue>AFP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Second beneficiary's reference</SimpleValue>
+				<SimpleValue>Toisen edunsaajan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1178,7 +1178,7 @@
 				<SimpleValue>AFQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Applicant's bank reference</SimpleValue>
+				<SimpleValue>Hakijan pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1186,7 +1186,7 @@
 				<SimpleValue>AFR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Issuing bank's reference</SimpleValue>
+				<SimpleValue>Avaajapankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1194,7 +1194,7 @@
 				<SimpleValue>AFS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Beneficiary's bank reference</SimpleValue>
+				<SimpleValue>Edunsaajan pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1202,7 +1202,7 @@
 				<SimpleValue>AFT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Direct payment valuation number</SimpleValue>
+				<SimpleValue>Suoran maksuerälaskelman numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1210,7 +1210,7 @@
 				<SimpleValue>AFU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Direct payment valuation request number</SimpleValue>
+				<SimpleValue>Suoran maksuerälaskelman pyynnön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1218,7 +1218,7 @@
 				<SimpleValue>AFV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Quantity valuation number</SimpleValue>
+				<SimpleValue>Määrälaskelman numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1226,7 +1226,7 @@
 				<SimpleValue>AFW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Quantity valuation request number</SimpleValue>
+				<SimpleValue>Määrälaskelman pyynnön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1234,7 +1234,7 @@
 				<SimpleValue>AFX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bill of quantities number</SimpleValue>
+				<SimpleValue>Määräluettelon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1242,7 +1242,7 @@
 				<SimpleValue>AFY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payment valuation number</SimpleValue>
+				<SimpleValue>Maksuerälaskelman numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1250,7 +1250,7 @@
 				<SimpleValue>AFZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Situation number</SimpleValue>
+				<SimpleValue>Työjakson tilannenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1258,7 +1258,7 @@
 				<SimpleValue>AGA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Agreement to pay number</SimpleValue>
+				<SimpleValue>Maksusitoumuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1266,7 +1266,7 @@
 				<SimpleValue>AGB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Contract party reference number</SimpleValue>
+				<SimpleValue>Sopimusosapuolen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1274,7 +1274,7 @@
 				<SimpleValue>AGC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Account party's bank reference</SimpleValue>
+				<SimpleValue>Toimeksiantajan pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1282,7 +1282,7 @@
 				<SimpleValue>AGD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Agent's bank reference</SimpleValue>
+				<SimpleValue>Asiamiehen pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1290,7 +1290,7 @@
 				<SimpleValue>AGE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Agent's reference</SimpleValue>
+				<SimpleValue>Asiamiehen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1298,7 +1298,7 @@
 				<SimpleValue>AGF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Applicant's reference</SimpleValue>
+				<SimpleValue>Hakijan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1306,7 +1306,7 @@
 				<SimpleValue>AGG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Dispute number</SimpleValue>
+				<SimpleValue>Riita-asian numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1314,7 +1314,7 @@
 				<SimpleValue>AGH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Credit rating agency's reference number</SimpleValue>
+				<SimpleValue>Luottoluokituslaitoksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1322,7 +1322,7 @@
 				<SimpleValue>AGI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Request number</SimpleValue>
+				<SimpleValue>Pyynnön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1330,7 +1330,7 @@
 				<SimpleValue>AGJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Single transaction sequence number</SimpleValue>
+				<SimpleValue>Yksittäisen tapahtuman järjestysnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1338,7 +1338,7 @@
 				<SimpleValue>AGK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Application reference number</SimpleValue>
+				<SimpleValue>Hakemuksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1346,7 +1346,7 @@
 				<SimpleValue>AGL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Delivery verification certificate</SimpleValue>
+				<SimpleValue>Toimituksen vahvistustodistus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1354,7 +1354,7 @@
 				<SimpleValue>AGM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Number of temporary importation document</SimpleValue>
+				<SimpleValue>Väliaikaisen maahantuonnin asiakirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1362,7 +1362,7 @@
 				<SimpleValue>AGN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reference number quoted on statement</SimpleValue>
+				<SimpleValue>Tiliotteella mainittu viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1370,7 +1370,7 @@
 				<SimpleValue>AGO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sender's reference to the original message</SimpleValue>
+				<SimpleValue>Lähettäjän viite alkuperäiseen sanomaan</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1378,7 +1378,7 @@
 				<SimpleValue>AGP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Company issued equipment ID</SimpleValue>
+				<SimpleValue>Yrityksen antama laitetunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1386,7 +1386,7 @@
 				<SimpleValue>AGQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Domestic flight number</SimpleValue>
+				<SimpleValue>Kotimaan lennon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1394,7 +1394,7 @@
 				<SimpleValue>AGR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>International flight number</SimpleValue>
+				<SimpleValue>Kansainvälisen lennon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1402,7 +1402,7 @@
 				<SimpleValue>AGS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Employer identification number of service bureau</SimpleValue>
+				<SimpleValue>Palvelutoimiston työnantajatunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1410,7 +1410,7 @@
 				<SimpleValue>AGT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Service group identification number</SimpleValue>
+				<SimpleValue>Palveluryhmän tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1418,7 +1418,7 @@
 				<SimpleValue>AGU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Member number</SimpleValue>
+				<SimpleValue>Jäsennumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1426,7 +1426,7 @@
 				<SimpleValue>AGV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous member number</SimpleValue>
+				<SimpleValue>Aiempi jäsennumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1434,7 +1434,7 @@
 				<SimpleValue>AGW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Scheme/plan number</SimpleValue>
+				<SimpleValue>Palvelujärjestelyn tai -suunnitelman numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1442,7 +1442,7 @@
 				<SimpleValue>AGX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous scheme/plan number</SimpleValue>
+				<SimpleValue>Aiempi palvelujärjestelyn tai -suunnitelman numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1450,7 +1450,7 @@
 				<SimpleValue>AGY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Receiving party's member identification</SimpleValue>
+				<SimpleValue>Vastaanottavan osapuolen jäsentunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1458,7 +1458,7 @@
 				<SimpleValue>AGZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payroll number</SimpleValue>
+				<SimpleValue>Palkkanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1466,7 +1466,7 @@
 				<SimpleValue>AHA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Packaging specification number</SimpleValue>
+				<SimpleValue>Pakkauseritelmän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1474,7 +1474,7 @@
 				<SimpleValue>AHB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Authority issued equipment identification</SimpleValue>
+				<SimpleValue>Viranomaisen antama laitetunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1482,7 +1482,7 @@
 				<SimpleValue>AHC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Training flight number</SimpleValue>
+				<SimpleValue>Koulutuslennon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1490,7 +1490,7 @@
 				<SimpleValue>AHD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Fund code number</SimpleValue>
+				<SimpleValue>Määrärahakoodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1498,7 +1498,7 @@
 				<SimpleValue>AHE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Signal code number</SimpleValue>
+				<SimpleValue>Signaalikoodin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1506,7 +1506,7 @@
 				<SimpleValue>AHF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Major force program number</SimpleValue>
+				<SimpleValue>Major Force Program -numero (US)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1514,7 +1514,7 @@
 				<SimpleValue>AHG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Nomination number</SimpleValue>
+				<SimpleValue>Nominaation numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1522,7 +1522,7 @@
 				<SimpleValue>AHH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Laboratory registration number</SimpleValue>
+				<SimpleValue>Laboratorion rekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1530,7 +1530,7 @@
 				<SimpleValue>AHI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport contract reference number</SimpleValue>
+				<SimpleValue>Kuljetussopimuksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1538,7 +1538,7 @@
 				<SimpleValue>AHJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payee's reference number</SimpleValue>
+				<SimpleValue>Maksunsaajan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1546,7 +1546,7 @@
 				<SimpleValue>AHK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payer's reference number</SimpleValue>
+				<SimpleValue>Maksajan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1554,7 +1554,7 @@
 				<SimpleValue>AHL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Creditor's reference number</SimpleValue>
+				<SimpleValue>Velkojan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1562,7 +1562,7 @@
 				<SimpleValue>AHM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Debtor's reference number</SimpleValue>
+				<SimpleValue>Velallisen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1570,7 +1570,7 @@
 				<SimpleValue>AHN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Joint venture reference number</SimpleValue>
+				<SimpleValue>Yhteisyrityksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1578,7 +1578,7 @@
 				<SimpleValue>AHO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Chamber of Commerce registration number</SimpleValue>
+				<SimpleValue>Kauppakamarin rekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1594,7 +1594,7 @@
 				<SimpleValue>AHQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Wool identification number</SimpleValue>
+				<SimpleValue>Villan tunnistenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1602,7 +1602,7 @@
 				<SimpleValue>AHR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Wool tax reference number</SimpleValue>
+				<SimpleValue>Villaveron viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1610,7 +1610,7 @@
 				<SimpleValue>AHS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Meat processing establishment registration number</SimpleValue>
+				<SimpleValue>Lihanjalostuslaitoksen rekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1618,7 +1618,7 @@
 				<SimpleValue>AHT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Quarantine/treatment status reference number</SimpleValue>
+				<SimpleValue>Karanteeni- tai käsittelytilan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1626,7 +1626,7 @@
 				<SimpleValue>AHU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Request for quote number</SimpleValue>
+				<SimpleValue>Tarjouspyynnön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1634,7 +1634,7 @@
 				<SimpleValue>AHV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Manual processing authority number</SimpleValue>
+				<SimpleValue>Manuaalisen käsittelyn lupanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1642,7 +1642,7 @@
 				<SimpleValue>AHX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Rate note number</SimpleValue>
+				<SimpleValue>Taksailmoituksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1650,7 +1650,7 @@
 				<SimpleValue>AHY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Freight Forwarder number</SimpleValue>
+				<SimpleValue>Huolitsijan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1658,7 +1658,7 @@
 				<SimpleValue>AHZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs release code</SimpleValue>
+				<SimpleValue>Tullin luovutuskoodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1666,7 +1666,7 @@
 				<SimpleValue>AIA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Compliance code number</SimpleValue>
+				<SimpleValue>Vaatimustenmukaisuuskoodin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1674,7 +1674,7 @@
 				<SimpleValue>AIB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Department of transportation bond number</SimpleValue>
+				<SimpleValue>Yhdysvaltain liikenneministeriön (DOT) vakuusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1682,7 +1682,7 @@
 				<SimpleValue>AIC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Export establishment number</SimpleValue>
+				<SimpleValue>Vientilaitoksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1690,7 +1690,7 @@
 				<SimpleValue>AID</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Certificate of conformity</SimpleValue>
+				<SimpleValue>Vaatimustenmukaisuustodistus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1698,7 +1698,7 @@
 				<SimpleValue>AIE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ministerial certificate of homologation</SimpleValue>
+				<SimpleValue>Ministeriön tyyppihyväksyntätodistus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1706,7 +1706,7 @@
 				<SimpleValue>AIF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous delivery instruction number</SimpleValue>
+				<SimpleValue>Edellisen toimitusohjeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1714,7 +1714,7 @@
 				<SimpleValue>AIG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Passport number</SimpleValue>
+				<SimpleValue>Passin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1722,7 +1722,7 @@
 				<SimpleValue>AIH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Common transaction reference number</SimpleValue>
+				<SimpleValue>Yhteinen tapahtumaviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1730,7 +1730,7 @@
 				<SimpleValue>AII</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bank's common transaction reference number</SimpleValue>
+				<SimpleValue>Pankin yhteinen tapahtumaviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1738,7 +1738,7 @@
 				<SimpleValue>AIJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer's individual transaction reference number</SimpleValue>
+				<SimpleValue>Asiakkaan yksittäisen tapahtuman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1746,7 +1746,7 @@
 				<SimpleValue>AIK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bank's individual transaction reference number</SimpleValue>
+				<SimpleValue>Pankin yksittäisen tapahtuman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1754,7 +1754,7 @@
 				<SimpleValue>AIL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer's common transaction reference number</SimpleValue>
+				<SimpleValue>Asiakkaan yhteinen tapahtumaviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1762,7 +1762,7 @@
 				<SimpleValue>AIM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Individual transaction reference number</SimpleValue>
+				<SimpleValue>Yksittäisen tapahtuman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1770,7 +1770,7 @@
 				<SimpleValue>AIN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Product sourcing agreement number</SimpleValue>
+				<SimpleValue>Tuotehankintasopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1778,7 +1778,7 @@
 				<SimpleValue>AIO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs transhipment number</SimpleValue>
+				<SimpleValue>Tullin uudelleenlastausnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1786,7 +1786,7 @@
 				<SimpleValue>AIP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs preference inquiry number</SimpleValue>
+				<SimpleValue>Tullietuustiedustelun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1794,7 +1794,7 @@
 				<SimpleValue>AIQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Packing plant number</SimpleValue>
+				<SimpleValue>Pakkaamon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1802,7 +1802,7 @@
 				<SimpleValue>AIR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Original certificate number</SimpleValue>
+				<SimpleValue>Alkuperäisen todistuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1810,7 +1810,7 @@
 				<SimpleValue>AIS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Processing plant number</SimpleValue>
+				<SimpleValue>Jalostuslaitoksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1818,7 +1818,7 @@
 				<SimpleValue>AIT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Slaughter plant number</SimpleValue>
+				<SimpleValue>Teurastamon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1826,7 +1826,7 @@
 				<SimpleValue>AIU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Charge card account number</SimpleValue>
+				<SimpleValue>Maksuaikakortin tilinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1834,7 +1834,7 @@
 				<SimpleValue>AIV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Event reference number</SimpleValue>
+				<SimpleValue>Tapahtuman (event) viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1842,7 +1842,7 @@
 				<SimpleValue>AIW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport section reference number</SimpleValue>
+				<SimpleValue>Kuljetusosuuden viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1850,7 +1850,7 @@
 				<SimpleValue>AIX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Referred product for mechanical analysis</SimpleValue>
+				<SimpleValue>Mekaanisen analyysin viitetuote</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1858,7 +1858,7 @@
 				<SimpleValue>AIY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Referred product for chemical analysis</SimpleValue>
+				<SimpleValue>Kemiallisen analyysin viitetuote</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1874,7 +1874,7 @@
 				<SimpleValue>AJA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Part reference indicator in a drawing</SimpleValue>
+				<SimpleValue>Osan viitemerkintä piirustuksessa</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1882,7 +1882,7 @@
 				<SimpleValue>AJB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>U.S. Code of Federal Regulations (CFR)</SimpleValue>
+				<SimpleValue>Yhdysvaltain liittovaltion säädöskokoelma (CFR)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1890,7 +1890,7 @@
 				<SimpleValue>AJC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Purchasing activity clause number</SimpleValue>
+				<SimpleValue>Hankintayksikön lausekkeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1898,7 +1898,7 @@
 				<SimpleValue>AJD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>U.S. Defense Federal Acquisition Regulation Supplement</SimpleValue>
+				<SimpleValue>Yhdysvaltain puolustushallinnon hankintasäännösten lisäosa (DFARS)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1906,7 +1906,7 @@
 				<SimpleValue>AJE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Agency clause number</SimpleValue>
+				<SimpleValue>Viraston lausekkeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1914,7 +1914,7 @@
 				<SimpleValue>AJF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Circular publication number</SimpleValue>
+				<SimpleValue>Kiertokirjeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1922,7 +1922,7 @@
 				<SimpleValue>AJG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>U.S. Federal Acquisition Regulation</SimpleValue>
+				<SimpleValue>Yhdysvaltain liittovaltion hankintasäännöstö (FAR)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1930,7 +1930,7 @@
 				<SimpleValue>AJH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>U.S. General Services Administration Regulation</SimpleValue>
+				<SimpleValue>Yhdysvaltain GSA-viraston säännöstö</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1938,7 +1938,7 @@
 				<SimpleValue>AJI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>U.S. Federal Information Resources Management Regulation</SimpleValue>
+				<SimpleValue>Yhdysvaltain liittovaltion tietoresurssien hallintasäännöstö (FIRMR)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1946,7 +1946,7 @@
 				<SimpleValue>AJJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Paragraph</SimpleValue>
+				<SimpleValue>Kappale</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1954,7 +1954,7 @@
 				<SimpleValue>AJK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Special instructions number</SimpleValue>
+				<SimpleValue>Erityisohjeiden numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1962,7 +1962,7 @@
 				<SimpleValue>AJL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Site specific procedures, terms, and conditions number</SimpleValue>
+				<SimpleValue>Toimipaikkakohtaisten menettelyjen ja ehtojen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1970,7 +1970,7 @@
 				<SimpleValue>AJM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Master solicitation procedures, terms, and conditions</SimpleValue>
+				<SimpleValue>Yleisten tarjouspyyntömenettelyjen ja -ehtojen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1978,7 +1978,7 @@
 				<SimpleValue>AJN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>U.S. Department of Veterans Affairs Acquisition Regulation</SimpleValue>
+				<SimpleValue>Yhdysvaltain veteraaniasiainministeriön hankintasäännöstö</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1986,7 +1986,7 @@
 				<SimpleValue>AJO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Military Interdepartmental Purchase Request (MIPR) number</SimpleValue>
+				<SimpleValue>Sotilashallinnon virastojen välisen ostopyynnön (MIPR) numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -1994,7 +1994,7 @@
 				<SimpleValue>AJP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Foreign military sales number</SimpleValue>
+				<SimpleValue>Ulkomaisen sotilasmyynnin (FMS) numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2002,7 +2002,7 @@
 				<SimpleValue>AJQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Defense priorities allocation system priority rating</SimpleValue>
+				<SimpleValue>Puolustusprioriteettien kohdentamisjärjestelmän (DPAS) prioriteettiluokka</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2010,7 +2010,7 @@
 				<SimpleValue>AJR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Wage determination number</SimpleValue>
+				<SimpleValue>Palkanmäärityksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2018,7 +2018,7 @@
 				<SimpleValue>AJS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Agreement number</SimpleValue>
+				<SimpleValue>Sopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2026,7 +2026,7 @@
 				<SimpleValue>AJT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Standard Industry Classification (SIC) number</SimpleValue>
+				<SimpleValue>Toimialaluokituksen (SIC) numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2034,7 +2034,7 @@
 				<SimpleValue>AJU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>End item number</SimpleValue>
+				<SimpleValue>Lopputuotteen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2042,7 +2042,7 @@
 				<SimpleValue>AJV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Federal supply schedule item number</SimpleValue>
+				<SimpleValue>Federal Supply Schedule -nimikkeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2050,7 +2050,7 @@
 				<SimpleValue>AJW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Technical document number</SimpleValue>
+				<SimpleValue>Teknisen asiakirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2058,7 +2058,7 @@
 				<SimpleValue>AJX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Technical order number</SimpleValue>
+				<SimpleValue>Teknisen määräyksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2066,7 +2066,7 @@
 				<SimpleValue>AJY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Suffix</SimpleValue>
+				<SimpleValue>Loppuliite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2074,7 +2074,7 @@
 				<SimpleValue>AJZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transportation account number</SimpleValue>
+				<SimpleValue>Kuljetustilin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2082,7 +2082,7 @@
 				<SimpleValue>AKA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Container disposition order reference number</SimpleValue>
+				<SimpleValue>Tyhjän kontin luovutusmääräyksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2090,7 +2090,7 @@
 				<SimpleValue>AKB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Container prefix</SimpleValue>
+				<SimpleValue>Kontin etuliite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2098,7 +2098,7 @@
 				<SimpleValue>AKC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment return reference</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen palautusviite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2106,7 +2106,7 @@
 				<SimpleValue>AKD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment survey reference</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen tarkastusviite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2114,7 +2114,7 @@
 				<SimpleValue>AKE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment survey report number</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen tarkastusraportin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2122,7 +2122,7 @@
 				<SimpleValue>AKF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment stuffing order</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen lastausmääräys</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2130,7 +2130,7 @@
 				<SimpleValue>AKG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Vehicle Identification Number (VIN)</SimpleValue>
+				<SimpleValue>Ajoneuvon valmistenumero (VIN)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2138,7 +2138,7 @@
 				<SimpleValue>AKH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Government bill of lading</SimpleValue>
+				<SimpleValue>Valtion konossementti</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2146,7 +2146,7 @@
 				<SimpleValue>AKI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ordering customer's second reference number</SimpleValue>
+				<SimpleValue>Tilaaja-asiakkaan toinen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2154,7 +2154,7 @@
 				<SimpleValue>AKJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Direct debit reference</SimpleValue>
+				<SimpleValue>Suoraveloituksen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2162,7 +2162,7 @@
 				<SimpleValue>AKK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Meter reading at the beginning of the delivery</SimpleValue>
+				<SimpleValue>Mittarilukema toimituksen alussa</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2170,7 +2170,7 @@
 				<SimpleValue>AKL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Meter reading at the end of delivery</SimpleValue>
+				<SimpleValue>Mittarilukema toimituksen lopussa</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2178,7 +2178,7 @@
 				<SimpleValue>AKM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Replenishment purchase order range start number</SimpleValue>
+				<SimpleValue>Täydennysostotilausten numerovälin alkunumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2186,7 +2186,7 @@
 				<SimpleValue>AKN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Third bank's reference</SimpleValue>
+				<SimpleValue>Kolmannen pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2194,7 +2194,7 @@
 				<SimpleValue>AKO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Action authorization number</SimpleValue>
+				<SimpleValue>Toimenpiteen valtuutusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2202,7 +2202,7 @@
 				<SimpleValue>AKP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Appropriation number</SimpleValue>
+				<SimpleValue>Määrärahan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2210,7 +2210,7 @@
 				<SimpleValue>AKQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Product change authority number</SimpleValue>
+				<SimpleValue>Tuotemuutosluvan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2218,7 +2218,7 @@
 				<SimpleValue>AKR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>General cargo consignment reference number</SimpleValue>
+				<SimpleValue>Kappaletavaralähetyksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2226,7 +2226,7 @@
 				<SimpleValue>AKS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Catalogue sequence number</SimpleValue>
+				<SimpleValue>Tuoteluettelon järjestysnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2234,7 +2234,7 @@
 				<SimpleValue>AKT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Forwarding order number</SimpleValue>
+				<SimpleValue>Huolintatoimeksiannon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2242,7 +2242,7 @@
 				<SimpleValue>AKU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment survey reference number</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen tarkastuksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2258,7 +2258,7 @@
 				<SimpleValue>AKW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport costs reference number</SimpleValue>
+				<SimpleValue>Kuljetuskustannusten viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2266,7 +2266,7 @@
 				<SimpleValue>AKX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment stripping order</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen purkumääräys</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2274,7 +2274,7 @@
 				<SimpleValue>AKY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Prior policy number</SimpleValue>
+				<SimpleValue>Aiemman vakuutuskirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2282,7 +2282,7 @@
 				<SimpleValue>AKZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Policy number</SimpleValue>
+				<SimpleValue>Vakuutuskirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2290,7 +2290,7 @@
 				<SimpleValue>ALA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Procurement budget number</SimpleValue>
+				<SimpleValue>Hankintabudjetin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2298,7 +2298,7 @@
 				<SimpleValue>ALB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Domestic inventory management code</SimpleValue>
+				<SimpleValue>Kotimaan varastonhallintakoodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2306,7 +2306,7 @@
 				<SimpleValue>ALC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer reference number assigned to previous balance of</SimpleValue>
+				<SimpleValue>Aiempaan maksutasetietoon liittyvä asiakkaan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2314,7 +2314,7 @@
 				<SimpleValue>ALD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous credit advice reference number</SimpleValue>
+				<SimpleValue>Edellisen hyvitysilmoituksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2322,7 +2322,7 @@
 				<SimpleValue>ALE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reporting form number</SimpleValue>
+				<SimpleValue>Raportointilomakkeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2330,7 +2330,7 @@
 				<SimpleValue>ALF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Authorization number for exception to dangerous goods</SimpleValue>
+				<SimpleValue>Vaarallisten aineiden määräyksistä poikkeamisen lupanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2338,7 +2338,7 @@
 				<SimpleValue>ALG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Dangerous goods security number</SimpleValue>
+				<SimpleValue>Vaarallisten aineiden turvanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2346,7 +2346,7 @@
 				<SimpleValue>ALH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Dangerous goods transport licence number</SimpleValue>
+				<SimpleValue>Vaarallisten aineiden kuljetusluvan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2354,7 +2354,7 @@
 				<SimpleValue>ALI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous rental agreement number</SimpleValue>
+				<SimpleValue>Edellisen vuokrasopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2362,7 +2362,7 @@
 				<SimpleValue>ALJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Next rental agreement reason number</SimpleValue>
+				<SimpleValue>Seuraavan vuokrasopimuksen syynumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2370,7 +2370,7 @@
 				<SimpleValue>ALK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignee's invoice number</SimpleValue>
+				<SimpleValue>Vastaanottajan laskunumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2378,7 +2378,7 @@
 				<SimpleValue>ALL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Message batch number</SimpleValue>
+				<SimpleValue>Sanomaerän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2386,7 +2386,7 @@
 				<SimpleValue>ALM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous delivery schedule number</SimpleValue>
+				<SimpleValue>Edellisen toimitusaikataulun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2394,7 +2394,7 @@
 				<SimpleValue>ALN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Physical inventory recount reference number</SimpleValue>
+				<SimpleValue>Inventaarion uudelleenlaskennan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2410,7 +2410,7 @@
 				<SimpleValue>ALP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Returnable container reference number</SimpleValue>
+				<SimpleValue>Palautettavan pakkauksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2426,7 +2426,7 @@
 				<SimpleValue>ALR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sales forecast number</SimpleValue>
+				<SimpleValue>Myyntiennusteen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2434,7 +2434,7 @@
 				<SimpleValue>ALS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sales report number</SimpleValue>
+				<SimpleValue>Myyntiraportin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2442,7 +2442,7 @@
 				<SimpleValue>ALT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous tax control number</SimpleValue>
+				<SimpleValue>Edellinen verovalvontanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2450,7 +2450,7 @@
 				<SimpleValue>ALU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>AGERD (Aerospace Ground Equipment Requirement Data) number</SimpleValue>
+				<SimpleValue>AGERD-numero (ilmailun maalaitteiden vaatimustiedot)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2458,7 +2458,7 @@
 				<SimpleValue>ALV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Registered capital reference</SimpleValue>
+				<SimpleValue>Rekisteröidyn pääoman viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2466,7 +2466,7 @@
 				<SimpleValue>ALW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Standard number of inspection document</SimpleValue>
+				<SimpleValue>Tarkastusasiakirjan standardinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2482,7 +2482,7 @@
 				<SimpleValue>ALY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Financial management reference</SimpleValue>
+				<SimpleValue>Taloushallinnon viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2490,7 +2490,7 @@
 				<SimpleValue>ALZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>NOTIfication for COLlection number (NOTICOL)</SimpleValue>
+				<SimpleValue>Noutoilmoituksen numero (NOTICOL)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2498,7 +2498,7 @@
 				<SimpleValue>AMA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous request for metered reading reference number</SimpleValue>
+				<SimpleValue>Edellisen mittarilukemapyynnön viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2506,7 +2506,7 @@
 				<SimpleValue>AMB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Next rental agreement number</SimpleValue>
+				<SimpleValue>Seuraavan vuokrasopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2514,7 +2514,7 @@
 				<SimpleValue>AMC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reference number of a request for metered reading</SimpleValue>
+				<SimpleValue>Mittarilukemapyynnön viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2522,7 +2522,7 @@
 				<SimpleValue>AMD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Hastening number</SimpleValue>
+				<SimpleValue>Kiirehtimispyynnön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2530,7 +2530,7 @@
 				<SimpleValue>AME</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Repair data request number</SimpleValue>
+				<SimpleValue>Korjaustietopyynnön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2538,7 +2538,7 @@
 				<SimpleValue>AMF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consumption data request number</SimpleValue>
+				<SimpleValue>Kulutustietopyynnön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2546,7 +2546,7 @@
 				<SimpleValue>AMG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Profile number</SimpleValue>
+				<SimpleValue>Profiilin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2554,7 +2554,7 @@
 				<SimpleValue>AMH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Case number</SimpleValue>
+				<SimpleValue>Asianumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2562,7 +2562,7 @@
 				<SimpleValue>AMI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Government quality assurance and control level Number</SimpleValue>
+				<SimpleValue>Viranomaisen laadunvarmistus- ja valvontatason numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2570,7 +2570,7 @@
 				<SimpleValue>AMJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payment plan reference</SimpleValue>
+				<SimpleValue>Maksusuunnitelman viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2578,7 +2578,7 @@
 				<SimpleValue>AMK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Replaced meter unit number</SimpleValue>
+				<SimpleValue>Vaihdetun mittarin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2586,7 +2586,7 @@
 				<SimpleValue>AML</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Replenishment purchase order range end number</SimpleValue>
+				<SimpleValue>Täydennysostotilausten numerovälin loppunumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2594,7 +2594,7 @@
 				<SimpleValue>AMM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Insurer assigned reference number</SimpleValue>
+				<SimpleValue>Vakuutuksenantajan antama viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2602,7 +2602,7 @@
 				<SimpleValue>AMN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Canadian excise entry number</SimpleValue>
+				<SimpleValue>Kanadan valmisteveroilmoituksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2610,7 +2610,7 @@
 				<SimpleValue>AMO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Premium rate table</SimpleValue>
+				<SimpleValue>Vakuutusmaksutaulukko</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2618,7 +2618,7 @@
 				<SimpleValue>AMP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Advise through bank's reference</SimpleValue>
+				<SimpleValue>Välittävän ilmoittajapankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2626,7 +2626,7 @@
 				<SimpleValue>AMQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>US, Department of Transportation bond surety code</SimpleValue>
+				<SimpleValue>Yhdysvaltain liikenneministeriön (DOT) vakuuden takaajakoodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2634,7 +2634,7 @@
 				<SimpleValue>AMR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>US, Food and Drug Administration establishment indicator</SimpleValue>
+				<SimpleValue>Yhdysvaltain elintarvike- ja lääkeviraston (FDA) laitostunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2642,7 +2642,7 @@
 				<SimpleValue>AMS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>US, Federal Communications Commission (FCC) import</SimpleValue>
+				<SimpleValue>Yhdysvaltain viestintäviraston (FCC) tuontiehtonumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2650,7 +2650,7 @@
 				<SimpleValue>AMT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Goods and Services Tax identification number</SimpleValue>
+				<SimpleValue>Tavara- ja palveluveron (GST) tunnistenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2658,7 +2658,7 @@
 				<SimpleValue>AMU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Integrated logistic support cross reference number</SimpleValue>
+				<SimpleValue>Integroidun logistiikkatuen (ILS) ristiviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2666,7 +2666,7 @@
 				<SimpleValue>AMV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Department number</SimpleValue>
+				<SimpleValue>Osaston numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2674,7 +2674,7 @@
 				<SimpleValue>AMW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Buyer's catalogue number</SimpleValue>
+				<SimpleValue>Ostajan tuoteluettelon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2682,7 +2682,7 @@
 				<SimpleValue>AMX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Financial settlement party's reference number</SimpleValue>
+				<SimpleValue>Maksuliikenteen selvitysosapuolen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2690,7 +2690,7 @@
 				<SimpleValue>AMY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Standard's version number</SimpleValue>
+				<SimpleValue>Standardin versionumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2698,7 +2698,7 @@
 				<SimpleValue>AMZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Pipeline number</SimpleValue>
+				<SimpleValue>Putkilinjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2706,7 +2706,7 @@
 				<SimpleValue>ANA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Account servicing bank's reference number</SimpleValue>
+				<SimpleValue>Tiliä hoitavan pankin viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2714,7 +2714,7 @@
 				<SimpleValue>ANB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Completed units payment request reference</SimpleValue>
+				<SimpleValue>Valmistuneiden yksiköiden maksupyynnön viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2722,7 +2722,7 @@
 				<SimpleValue>ANC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payment in advance request reference</SimpleValue>
+				<SimpleValue>Ennakkomaksupyynnön viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2730,7 +2730,7 @@
 				<SimpleValue>AND</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Parent file</SimpleValue>
+				<SimpleValue>Päätiedosto</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2738,7 +2738,7 @@
 				<SimpleValue>ANE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sub file</SimpleValue>
+				<SimpleValue>Alitiedosto</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2746,7 +2746,7 @@
 				<SimpleValue>ANF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>CAD file layer convention</SimpleValue>
+				<SimpleValue>CAD-tiedoston tasokäytäntö</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2754,7 +2754,7 @@
 				<SimpleValue>ANG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Technical regulation</SimpleValue>
+				<SimpleValue>Tekninen määräys</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2762,7 +2762,7 @@
 				<SimpleValue>ANH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Plot file</SimpleValue>
+				<SimpleValue>Piirturitiedosto</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2770,7 +2770,7 @@
 				<SimpleValue>ANI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>File conversion journal</SimpleValue>
+				<SimpleValue>Tiedostomuunnosloki</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2786,7 +2786,7 @@
 				<SimpleValue>ANK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reference number assigned by third party</SimpleValue>
+				<SimpleValue>Kolmannen osapuolen antama viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2794,7 +2794,7 @@
 				<SimpleValue>ANL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Deposit reference number</SimpleValue>
+				<SimpleValue>Talletuksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2802,7 +2802,7 @@
 				<SimpleValue>ANM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Named bank's reference</SimpleValue>
+				<SimpleValue>Nimetyn pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2810,7 +2810,7 @@
 				<SimpleValue>ANN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Drawee's reference</SimpleValue>
+				<SimpleValue>Maksajan (asetetun) viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2818,7 +2818,7 @@
 				<SimpleValue>ANO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Case of need party's reference</SimpleValue>
+				<SimpleValue>Hätäosoitteen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2826,7 +2826,7 @@
 				<SimpleValue>ANP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Collecting bank's reference</SimpleValue>
+				<SimpleValue>Perivän pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2834,7 +2834,7 @@
 				<SimpleValue>ANQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Remitting bank's reference</SimpleValue>
+				<SimpleValue>Perinnän lähettävän pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2842,7 +2842,7 @@
 				<SimpleValue>ANR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Principal's bank reference</SimpleValue>
+				<SimpleValue>Päämiehen pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2850,7 +2850,7 @@
 				<SimpleValue>ANS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Presenting bank's reference</SimpleValue>
+				<SimpleValue>Esittävän pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2858,7 +2858,7 @@
 				<SimpleValue>ANT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignee's reference</SimpleValue>
+				<SimpleValue>Vastaanottajan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2866,7 +2866,7 @@
 				<SimpleValue>ANU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Financial transaction reference number</SimpleValue>
+				<SimpleValue>Rahoitustapahtuman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2874,7 +2874,7 @@
 				<SimpleValue>ANV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Credit reference number</SimpleValue>
+				<SimpleValue>Hyvityksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2882,7 +2882,7 @@
 				<SimpleValue>ANW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Receiving bank's authorization number</SimpleValue>
+				<SimpleValue>Vastaanottavan pankin valtuutusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2890,7 +2890,7 @@
 				<SimpleValue>ANX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Clearing reference</SimpleValue>
+				<SimpleValue>Selvitysviite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2898,7 +2898,7 @@
 				<SimpleValue>ANY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sending bank's reference number</SimpleValue>
+				<SimpleValue>Lähettävän pankin viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2906,7 +2906,7 @@
 				<SimpleValue>AOA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Documentary payment reference</SimpleValue>
+				<SimpleValue>Asiakirjamaksun viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2914,7 +2914,7 @@
 				<SimpleValue>AOD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Accounting file reference</SimpleValue>
+				<SimpleValue>Kirjanpitotiedoston viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2922,7 +2922,7 @@
 				<SimpleValue>AOE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sender's file reference number</SimpleValue>
+				<SimpleValue>Lähettäjän tiedostoviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2930,7 +2930,7 @@
 				<SimpleValue>AOF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Receiver's file reference number</SimpleValue>
+				<SimpleValue>Vastaanottajan tiedostoviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2938,7 +2938,7 @@
 				<SimpleValue>AOG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Source document internal reference</SimpleValue>
+				<SimpleValue>Lähdeasiakirjan sisäinen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2946,7 +2946,7 @@
 				<SimpleValue>AOH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Principal's reference</SimpleValue>
+				<SimpleValue>Päämiehen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2954,7 +2954,7 @@
 				<SimpleValue>AOI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Debit reference number</SimpleValue>
+				<SimpleValue>Veloituksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2962,7 +2962,7 @@
 				<SimpleValue>AOJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Calendar</SimpleValue>
+				<SimpleValue>Kalenteri</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2970,7 +2970,7 @@
 				<SimpleValue>AOK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Work shift</SimpleValue>
+				<SimpleValue>Työvuoro</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2978,7 +2978,7 @@
 				<SimpleValue>AOL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Work breakdown structure</SimpleValue>
+				<SimpleValue>Työn ositus (WBS)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2986,7 +2986,7 @@
 				<SimpleValue>AOM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Organisation breakdown structure</SimpleValue>
+				<SimpleValue>Organisaation ositus (OBS)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -2994,7 +2994,7 @@
 				<SimpleValue>AON</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Work task charge number</SimpleValue>
+				<SimpleValue>Työtehtävän veloitusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3002,7 +3002,7 @@
 				<SimpleValue>AOO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Functional work group</SimpleValue>
+				<SimpleValue>Toiminnallinen työryhmä</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3010,7 +3010,7 @@
 				<SimpleValue>AOP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Work team</SimpleValue>
+				<SimpleValue>Työtiimi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3018,7 +3018,7 @@
 				<SimpleValue>AOQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Department</SimpleValue>
+				<SimpleValue>Osasto</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3026,7 +3026,7 @@
 				<SimpleValue>AOR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Statement of work</SimpleValue>
+				<SimpleValue>Työn kuvaus (SOW)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3034,7 +3034,7 @@
 				<SimpleValue>AOS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Work package</SimpleValue>
+				<SimpleValue>Työpaketti</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3042,7 +3042,7 @@
 				<SimpleValue>AOT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Planning package</SimpleValue>
+				<SimpleValue>Suunnittelupaketti</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3050,7 +3050,7 @@
 				<SimpleValue>AOU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cost account</SimpleValue>
+				<SimpleValue>Kustannustili</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3058,7 +3058,7 @@
 				<SimpleValue>AOV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Work order</SimpleValue>
+				<SimpleValue>Työmääräys</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3066,7 +3066,7 @@
 				<SimpleValue>AOW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transportation Control Number (TCN)</SimpleValue>
+				<SimpleValue>Kuljetuksen valvontanumero (TCN)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3074,7 +3074,7 @@
 				<SimpleValue>AOX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Constraint notation</SimpleValue>
+				<SimpleValue>Rajoitemerkintä</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3082,7 +3082,7 @@
 				<SimpleValue>AOY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>ETERMS reference</SimpleValue>
+				<SimpleValue>ETERMS-viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3090,7 +3090,7 @@
 				<SimpleValue>AOZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Implementation version number</SimpleValue>
+				<SimpleValue>Toteutuksen versionumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3106,7 +3106,7 @@
 				<SimpleValue>APA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Incorporated legal reference</SimpleValue>
+				<SimpleValue>Viittauksella sisällytetty oikeudellinen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3114,7 +3114,7 @@
 				<SimpleValue>APB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payment instalment reference number</SimpleValue>
+				<SimpleValue>Maksuerän viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3122,7 +3122,7 @@
 				<SimpleValue>APC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Equipment owner reference number</SimpleValue>
+				<SimpleValue>Laitteen omistajan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3130,7 +3130,7 @@
 				<SimpleValue>APD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cedent's claim number</SimpleValue>
+				<SimpleValue>Sedentin vahinkonumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3138,7 +3138,7 @@
 				<SimpleValue>APE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reinsurer's claim number</SimpleValue>
+				<SimpleValue>Jälleenvakuuttajan vahinkonumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3146,7 +3146,7 @@
 				<SimpleValue>APF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Price/sales catalogue response reference number</SimpleValue>
+				<SimpleValue>Hinta-/myyntiluettelovastauksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3154,7 +3154,7 @@
 				<SimpleValue>APG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>General purpose message reference number</SimpleValue>
+				<SimpleValue>Yleiskäyttöisen sanoman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3162,7 +3162,7 @@
 				<SimpleValue>APH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Invoicing data sheet reference number</SimpleValue>
+				<SimpleValue>Laskutustietolomakkeen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3170,7 +3170,7 @@
 				<SimpleValue>API</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Inventory report reference number</SimpleValue>
+				<SimpleValue>Varastoraportin viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3178,7 +3178,7 @@
 				<SimpleValue>APJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ceiling formula reference number</SimpleValue>
+				<SimpleValue>Enimmäismäärän laskentakaavan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3186,7 +3186,7 @@
 				<SimpleValue>APK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Price variation formula reference number</SimpleValue>
+				<SimpleValue>Hinnanmuutoskaavan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3194,7 +3194,7 @@
 				<SimpleValue>APL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reference to account servicing bank's message</SimpleValue>
+				<SimpleValue>Viite tiliä hoitavan pankin sanomaan</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3202,7 +3202,7 @@
 				<SimpleValue>APM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Party sequence number</SimpleValue>
+				<SimpleValue>Osapuolen järjestysnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3210,7 +3210,7 @@
 				<SimpleValue>APN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Purchaser's request reference</SimpleValue>
+				<SimpleValue>Ostajan pyynnön viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3218,7 +3218,7 @@
 				<SimpleValue>APO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Contractor request reference</SimpleValue>
+				<SimpleValue>Urakoitsijan pyynnön viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3226,7 +3226,7 @@
 				<SimpleValue>APP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Accident reference number</SimpleValue>
+				<SimpleValue>Onnettomuuden viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3234,7 +3234,7 @@
 				<SimpleValue>APQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Commercial account summary reference number</SimpleValue>
+				<SimpleValue>Kaupallisen tiliyhteenvedon viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3242,7 +3242,7 @@
 				<SimpleValue>APR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Contract breakdown reference</SimpleValue>
+				<SimpleValue>Sopimuksen erittelyn viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3250,7 +3250,7 @@
 				<SimpleValue>APS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Contractor registration number</SimpleValue>
+				<SimpleValue>Urakoitsijan rekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3258,7 +3258,7 @@
 				<SimpleValue>APT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Applicable coefficient identification number</SimpleValue>
+				<SimpleValue>Sovellettavan kertoimen tunnistenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3266,7 +3266,7 @@
 				<SimpleValue>APU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Special budget account number</SimpleValue>
+				<SimpleValue>Erityisbudjettitilin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3274,7 +3274,7 @@
 				<SimpleValue>APV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Authorisation for repair reference</SimpleValue>
+				<SimpleValue>Korjausvaltuutuksen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3282,7 +3282,7 @@
 				<SimpleValue>APW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Manufacturer defined repair rates reference</SimpleValue>
+				<SimpleValue>Valmistajan määrittämien korjaushintojen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3290,7 +3290,7 @@
 				<SimpleValue>APX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Original submitter log number</SimpleValue>
+				<SimpleValue>Alkuperäisen esittäjän lokinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3298,7 +3298,7 @@
 				<SimpleValue>APY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Original submitter, parent Data Maintenance Request (DMR)</SimpleValue>
+				<SimpleValue>Alkuperäinen esittäjä, ylätason tietojen ylläpitopyyntö (DMR)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3306,7 +3306,7 @@
 				<SimpleValue>APZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Original submitter, child Data Maintenance Request (DMR)</SimpleValue>
+				<SimpleValue>Alkuperäinen esittäjä, alatason tietojen ylläpitopyyntö (DMR)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3314,7 +3314,7 @@
 				<SimpleValue>AQA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Entry point assessment log number</SimpleValue>
+				<SimpleValue>Vastaanottopisteen arvioinnin lokinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3322,7 +3322,7 @@
 				<SimpleValue>AQB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Entry point assessment log number, parent DMR</SimpleValue>
+				<SimpleValue>Vastaanottopisteen arvioinnin lokinumero, ylätason DMR</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3330,7 +3330,7 @@
 				<SimpleValue>AQC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Entry point assessment log number, child DMR</SimpleValue>
+				<SimpleValue>Vastaanottopisteen arvioinnin lokinumero, alatason DMR</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3338,7 +3338,7 @@
 				<SimpleValue>AQD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Data structure tag</SimpleValue>
+				<SimpleValue>Tietorakenteen tunniste</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3346,7 +3346,7 @@
 				<SimpleValue>AQE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Central secretariat log number</SimpleValue>
+				<SimpleValue>Keskussihteeristön lokinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3354,7 +3354,7 @@
 				<SimpleValue>AQF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Central secretariat log number, parent Data Maintenance</SimpleValue>
+				<SimpleValue>Keskussihteeristön lokinumero, ylätason DMR</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3362,7 +3362,7 @@
 				<SimpleValue>AQG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Central secretariat log number, child Data Maintenance</SimpleValue>
+				<SimpleValue>Keskussihteeristön lokinumero, alatason DMR</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3370,7 +3370,7 @@
 				<SimpleValue>AQH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>International assessment log number</SimpleValue>
+				<SimpleValue>Kansainvälisen arvioinnin lokinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3378,7 +3378,7 @@
 				<SimpleValue>AQI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>International assessment log number, parent Data</SimpleValue>
+				<SimpleValue>Kansainvälisen arvioinnin lokinumero, ylätason DMR</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3386,7 +3386,7 @@
 				<SimpleValue>AQJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>International assessment log number, child Data Maintenance</SimpleValue>
+				<SimpleValue>Kansainvälisen arvioinnin lokinumero, alatason DMR</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3394,7 +3394,7 @@
 				<SimpleValue>AQK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Status report number</SimpleValue>
+				<SimpleValue>Tilanneraportin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3402,7 +3402,7 @@
 				<SimpleValue>AQL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Message design group number</SimpleValue>
+				<SimpleValue>Sanomasuunnitteluryhmän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3410,7 +3410,7 @@
 				<SimpleValue>AQM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>US Customs Service (USCS) entry code</SimpleValue>
+				<SimpleValue>Yhdysvaltain tullin (USCS) tuloilmoituskoodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3418,7 +3418,7 @@
 				<SimpleValue>AQN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Beginning job sequence number</SimpleValue>
+				<SimpleValue>Työn aloitusjärjestysnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3426,7 +3426,7 @@
 				<SimpleValue>AQO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sender's clause number</SimpleValue>
+				<SimpleValue>Lähettäjän lausekenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3434,7 +3434,7 @@
 				<SimpleValue>AQP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Dun and Bradstreet Canada's 8 digit Standard Industrial</SimpleValue>
+				<SimpleValue>Dun &amp; Bradstreet Kanadan 8-numeroinen SIC-toimialakoodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3442,7 +3442,7 @@
 				<SimpleValue>AQQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Activite Principale Exercee (APE) identifier</SimpleValue>
+				<SimpleValue>APE-tunnus (Activité Principale Exercée)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3450,7 +3450,7 @@
 				<SimpleValue>AQR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Dun and Bradstreet US 8 digit Standard Industrial</SimpleValue>
+				<SimpleValue>Dun &amp; Bradstreet USA:n 8-numeroinen SIC-toimialakoodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3458,7 +3458,7 @@
 				<SimpleValue>AQS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Nomenclature Activity Classification Economy (NACE)</SimpleValue>
+				<SimpleValue>NACE-toimialaluokituksen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3466,7 +3466,7 @@
 				<SimpleValue>AQT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Norme Activite Francaise (NAF) identifier</SimpleValue>
+				<SimpleValue>NAF-tunnus (ranskalainen toimialaluokitus)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3474,7 +3474,7 @@
 				<SimpleValue>AQU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Registered contractor activity type</SimpleValue>
+				<SimpleValue>Rekisteröidyn urakoitsijan toimintatyyppi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3482,7 +3482,7 @@
 				<SimpleValue>AQV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Statistic Bundes Amt (SBA) identifier</SimpleValue>
+				<SimpleValue>SBA-tunnus (Statistisches Bundesamt)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3490,7 +3490,7 @@
 				<SimpleValue>AQW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>State or province assigned entity identification</SimpleValue>
+				<SimpleValue>Osavaltion tai provinssin antama yhteisötunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3498,7 +3498,7 @@
 				<SimpleValue>AQX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Institute of Security and Future Market Development (ISFMD)</SimpleValue>
+				<SimpleValue>ISFMD-sarjanumero (Institute of Security and Future Market Development)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3506,7 +3506,7 @@
 				<SimpleValue>AQY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>File identification number</SimpleValue>
+				<SimpleValue>Tiedoston tunnistenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3514,7 +3514,7 @@
 				<SimpleValue>AQZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bankruptcy procedure number</SimpleValue>
+				<SimpleValue>Konkurssimenettelyn numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3522,7 +3522,7 @@
 				<SimpleValue>ARA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>National government business identification number</SimpleValue>
+				<SimpleValue>Kansallinen yritystunnus (valtion antama)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3530,7 +3530,7 @@
 				<SimpleValue>ARB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Prior Data Universal Number System (DUNS) number</SimpleValue>
+				<SimpleValue>Aiempi DUNS-numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3538,7 +3538,7 @@
 				<SimpleValue>ARC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Companies Registry Office (CRO) number</SimpleValue>
+				<SimpleValue>CRO-numero (Companies Registry Office)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3546,7 +3546,7 @@
 				<SimpleValue>ARD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Costa Rican judicial number</SimpleValue>
+				<SimpleValue>Costa Rican oikeushenkilönumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3554,7 +3554,7 @@
 				<SimpleValue>ARE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Numero de Identificacion Tributaria (NIT)</SimpleValue>
+				<SimpleValue>NIT-verotunniste (Número de Identificación Tributaria)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3562,7 +3562,7 @@
 				<SimpleValue>ARF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Patron number</SimpleValue>
+				<SimpleValue>Patrón-numero (työnantajan numero)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3570,7 +3570,7 @@
 				<SimpleValue>ARG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Registro Informacion Fiscal (RIF) number</SimpleValue>
+				<SimpleValue>RIF-numero (Registro de Información Fiscal)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3578,7 +3578,7 @@
 				<SimpleValue>ARH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Registro Unico de Contribuyente (RUC) number</SimpleValue>
+				<SimpleValue>RUC-numero (Registro Único de Contribuyente)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3586,7 +3586,7 @@
 				<SimpleValue>ARI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Tokyo SHOKO Research (TSR) business identifier</SimpleValue>
+				<SimpleValue>Tokyo Shoko Research (TSR) -yritystunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3602,7 +3602,7 @@
 				<SimpleValue>ARK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Systeme Informatique pour le Repertoire des ENtreprises</SimpleValue>
+				<SimpleValue>SIREN-numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3610,7 +3610,7 @@
 				<SimpleValue>ARL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Systeme Informatique pour le Repertoire des ETablissements</SimpleValue>
+				<SimpleValue>SIRET-numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3618,7 +3618,7 @@
 				<SimpleValue>ARM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Publication issue number</SimpleValue>
+				<SimpleValue>Julkaisun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3626,7 +3626,7 @@
 				<SimpleValue>ARN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Original filing number</SimpleValue>
+				<SimpleValue>Alkuperäisen ilmoituksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3634,7 +3634,7 @@
 				<SimpleValue>ARO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Document page identifier</SimpleValue>
+				<SimpleValue>Asiakirjan sivun tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3642,7 +3642,7 @@
 				<SimpleValue>ARP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Public filing registration number</SimpleValue>
+				<SimpleValue>Julkisen rekisteri-ilmoituksen rekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3650,7 +3650,7 @@
 				<SimpleValue>ARQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Regiristo Federal de Contribuyentes</SimpleValue>
+				<SimpleValue>RFC-tunnus (Registro Federal de Contribuyentes)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3666,7 +3666,7 @@
 				<SimpleValue>ARS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Document volume number</SimpleValue>
+				<SimpleValue>Asiakirjan nidenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3674,7 +3674,7 @@
 				<SimpleValue>ART</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Book number</SimpleValue>
+				<SimpleValue>Kirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3682,7 +3682,7 @@
 				<SimpleValue>ARU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Stock exchange company identifier</SimpleValue>
+				<SimpleValue>Yhtiön pörssitunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3690,7 +3690,7 @@
 				<SimpleValue>ARV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Imputation account</SimpleValue>
+				<SimpleValue>Kohdistustili</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3698,7 +3698,7 @@
 				<SimpleValue>ARW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Financial phase reference</SimpleValue>
+				<SimpleValue>Rahoitusvaiheen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3706,7 +3706,7 @@
 				<SimpleValue>ARX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Technical phase reference</SimpleValue>
+				<SimpleValue>Teknisen vaiheen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3714,7 +3714,7 @@
 				<SimpleValue>ARY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Prior contractor registration number</SimpleValue>
+				<SimpleValue>Urakoitsijan aiempi rekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3722,7 +3722,7 @@
 				<SimpleValue>ARZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Stock adjustment number</SimpleValue>
+				<SimpleValue>Varastokorjauksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3730,7 +3730,7 @@
 				<SimpleValue>ASA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Dispensation reference</SimpleValue>
+				<SimpleValue>Erivapauden viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3738,7 +3738,7 @@
 				<SimpleValue>ASB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Investment reference number</SimpleValue>
+				<SimpleValue>Sijoituksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3746,7 +3746,7 @@
 				<SimpleValue>ASC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Assuming company</SimpleValue>
+				<SimpleValue>Vastaanottava yhtiö (jälleenvakuutus)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3754,7 +3754,7 @@
 				<SimpleValue>ASD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Budget chapter</SimpleValue>
+				<SimpleValue>Talousarvion luku</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3762,7 +3762,7 @@
 				<SimpleValue>ASE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Duty free products security number</SimpleValue>
+				<SimpleValue>Tullittomien tuotteiden turvanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3770,7 +3770,7 @@
 				<SimpleValue>ASF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Duty free products receipt authorisation number</SimpleValue>
+				<SimpleValue>Tullittomien tuotteiden vastaanottoluvan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3778,7 +3778,7 @@
 				<SimpleValue>ASG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Party information message reference</SimpleValue>
+				<SimpleValue>Osapuolitietosanoman viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3786,7 +3786,7 @@
 				<SimpleValue>ASH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Formal statement reference</SimpleValue>
+				<SimpleValue>Virallisen lausuman viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3794,7 +3794,7 @@
 				<SimpleValue>ASI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Proof of delivery reference number</SimpleValue>
+				<SimpleValue>Toimitustodisteen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3802,7 +3802,7 @@
 				<SimpleValue>ASJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Supplier's credit claim reference number</SimpleValue>
+				<SimpleValue>Toimittajan hyvitysvaatimuksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3810,7 +3810,7 @@
 				<SimpleValue>ASK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Picture of actual product</SimpleValue>
+				<SimpleValue>Kuva todellisesta tuotteesta</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3818,7 +3818,7 @@
 				<SimpleValue>ASL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Picture of a generic product</SimpleValue>
+				<SimpleValue>Kuva yleistuotteesta</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3826,7 +3826,7 @@
 				<SimpleValue>ASM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Trading partner identification number</SimpleValue>
+				<SimpleValue>Kauppakumppanin tunnistenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3834,7 +3834,7 @@
 				<SimpleValue>ASN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Prior trading partner identification number</SimpleValue>
+				<SimpleValue>Kauppakumppanin aiempi tunnistenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3842,7 +3842,7 @@
 				<SimpleValue>ASO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Password</SimpleValue>
+				<SimpleValue>Salasana</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3850,7 +3850,7 @@
 				<SimpleValue>ASP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Formal report number</SimpleValue>
+				<SimpleValue>Virallisen raportin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3858,7 +3858,7 @@
 				<SimpleValue>ASQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Fund account number</SimpleValue>
+				<SimpleValue>Rahastotilin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3866,7 +3866,7 @@
 				<SimpleValue>ASR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Safe custody number</SimpleValue>
+				<SimpleValue>Arvopaperisäilytyksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3874,7 +3874,7 @@
 				<SimpleValue>ASS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Master account number</SimpleValue>
+				<SimpleValue>Päätilin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3882,7 +3882,7 @@
 				<SimpleValue>AST</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Group reference number</SimpleValue>
+				<SimpleValue>Ryhmän viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3890,7 +3890,7 @@
 				<SimpleValue>ASU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Accounting transmission number</SimpleValue>
+				<SimpleValue>Kirjanpitoviennin lähetysnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3898,7 +3898,7 @@
 				<SimpleValue>ASV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Product data file number</SimpleValue>
+				<SimpleValue>Tuotetietotiedoston numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3906,7 +3906,7 @@
 				<SimpleValue>ASW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cadastro Geral do Contribuinte (CGC)</SimpleValue>
+				<SimpleValue>CGC-tunnus (Cadastro Geral do Contribuinte)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3914,7 +3914,7 @@
 				<SimpleValue>ASX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Foreign resident identification number</SimpleValue>
+				<SimpleValue>Ulkomailla asuvan tunnistenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3930,7 +3930,7 @@
 				<SimpleValue>ASZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Physical medium</SimpleValue>
+				<SimpleValue>Fyysinen tallenne</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3938,7 +3938,7 @@
 				<SimpleValue>ATA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Financial cancellation reference number</SimpleValue>
+				<SimpleValue>Rahoitustapahtuman peruutuksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3946,7 +3946,7 @@
 				<SimpleValue>ATB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Purchase for export Customs agreement number</SimpleValue>
+				<SimpleValue>Vientiin ostamista koskevan tullisopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3954,7 +3954,7 @@
 				<SimpleValue>ATC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Judgment number</SimpleValue>
+				<SimpleValue>Tuomion numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3962,7 +3962,7 @@
 				<SimpleValue>ATD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Secretariat number</SimpleValue>
+				<SimpleValue>Sihteeristön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3970,7 +3970,7 @@
 				<SimpleValue>ATE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous banking status message reference</SimpleValue>
+				<SimpleValue>Edellisen pankin tilasanoman viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3978,7 +3978,7 @@
 				<SimpleValue>ATF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Last received banking status message reference</SimpleValue>
+				<SimpleValue>Viimeksi vastaanotetun pankin tilasanoman viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3986,7 +3986,7 @@
 				<SimpleValue>ATG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bank's documentary procedure reference</SimpleValue>
+				<SimpleValue>Pankin asiakirjamenettelyn viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -3994,7 +3994,7 @@
 				<SimpleValue>ATH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer's documentary procedure reference</SimpleValue>
+				<SimpleValue>Asiakkaan asiakirjamenettelyn viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4002,7 +4002,7 @@
 				<SimpleValue>ATI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Safe deposit box number</SimpleValue>
+				<SimpleValue>Tallelokeron numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4010,7 +4010,7 @@
 				<SimpleValue>ATJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Receiving Bankgiro number</SimpleValue>
+				<SimpleValue>Vastaanottava Bankgiro-numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4018,7 +4018,7 @@
 				<SimpleValue>ATK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sending Bankgiro number</SimpleValue>
+				<SimpleValue>Lähettävä Bankgiro-numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4026,7 +4026,7 @@
 				<SimpleValue>ATL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bankgiro reference</SimpleValue>
+				<SimpleValue>Bankgiro-viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4034,7 +4034,7 @@
 				<SimpleValue>ATM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Guarantee number</SimpleValue>
+				<SimpleValue>Takauksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4042,7 +4042,7 @@
 				<SimpleValue>ATN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Collection instrument number</SimpleValue>
+				<SimpleValue>Maksuvälineen numero (perintä)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4050,7 +4050,7 @@
 				<SimpleValue>ATO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Converted Postgiro number</SimpleValue>
+				<SimpleValue>Muunnettu Postgiro-numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4058,7 +4058,7 @@
 				<SimpleValue>ATP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cost centre alignment number</SimpleValue>
+				<SimpleValue>Kustannuspaikan kohdistusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4066,7 +4066,7 @@
 				<SimpleValue>ATQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Kamer Van Koophandel (KVK) number</SimpleValue>
+				<SimpleValue>KVK-numero (Kamer van Koophandel)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4074,7 +4074,7 @@
 				<SimpleValue>ATR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Institut Belgo-Luxembourgeois de Codification (IBLC) number</SimpleValue>
+				<SimpleValue>IBLC-numero (Institut Belgo-Luxembourgeois de Codification)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4090,7 +4090,7 @@
 				<SimpleValue>ATT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Exceptional transport authorisation number</SimpleValue>
+				<SimpleValue>Erikoiskuljetusluvan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4098,7 +4098,7 @@
 				<SimpleValue>ATU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Clave Unica de Identificacion Tributaria (CUIT)</SimpleValue>
+				<SimpleValue>CUIT-tunnus (Clave Única de Identificación Tributaria)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4106,7 +4106,7 @@
 				<SimpleValue>ATV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Registro Unico Tributario (RUT)</SimpleValue>
+				<SimpleValue>RUT-tunnus (Registro Único Tributario)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4114,7 +4114,7 @@
 				<SimpleValue>ATW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Flat rack container bundle identification number</SimpleValue>
+				<SimpleValue>Flat rack -konttinipun tunnistenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4122,7 +4122,7 @@
 				<SimpleValue>ATX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment acceptance order reference</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen vastaanottomääräyksen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4130,7 +4130,7 @@
 				<SimpleValue>ATY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment release order reference</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen luovutusmääräyksen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4138,7 +4138,7 @@
 				<SimpleValue>ATZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ship's stay reference number</SimpleValue>
+				<SimpleValue>Aluksen satamakäynnin viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4146,7 +4146,7 @@
 				<SimpleValue>AU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Authorization to meet competition number</SimpleValue>
+				<SimpleValue>Kilpailuun vastaamisen valtuutusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4154,7 +4154,7 @@
 				<SimpleValue>AUA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Place of positioning reference</SimpleValue>
+				<SimpleValue>Sijoituspaikan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4162,7 +4162,7 @@
 				<SimpleValue>AUB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Party reference</SimpleValue>
+				<SimpleValue>Osapuolen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4170,7 +4170,7 @@
 				<SimpleValue>AUC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Issued prescription identification</SimpleValue>
+				<SimpleValue>Annetun reseptin tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4178,7 +4178,7 @@
 				<SimpleValue>AUD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Collection reference</SimpleValue>
+				<SimpleValue>Noudon tai perinnän viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4186,7 +4186,7 @@
 				<SimpleValue>AUE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Travel service</SimpleValue>
+				<SimpleValue>Matkapalvelu</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4194,7 +4194,7 @@
 				<SimpleValue>AUF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignment stock contract</SimpleValue>
+				<SimpleValue>Kaupintavarastosopimus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4202,7 +4202,7 @@
 				<SimpleValue>AUG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Importer's letter of credit reference</SimpleValue>
+				<SimpleValue>Tuojan remburssin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4210,7 +4210,7 @@
 				<SimpleValue>AUH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Performed prescription identification</SimpleValue>
+				<SimpleValue>Toimitetun reseptin tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4218,7 +4218,7 @@
 				<SimpleValue>AUI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Image reference</SimpleValue>
+				<SimpleValue>Kuvan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4226,7 +4226,7 @@
 				<SimpleValue>AUJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Proposed purchase order reference number</SimpleValue>
+				<SimpleValue>Ehdotetun ostotilauksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4234,7 +4234,7 @@
 				<SimpleValue>AUK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Application for financial support reference number</SimpleValue>
+				<SimpleValue>Rahoitustukihakemuksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4242,7 +4242,7 @@
 				<SimpleValue>AUL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Manufacturing quality agreement number</SimpleValue>
+				<SimpleValue>Valmistuksen laatusopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4250,7 +4250,7 @@
 				<SimpleValue>AUM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Software editor reference</SimpleValue>
+				<SimpleValue>Ohjelmiston julkaisijan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4258,7 +4258,7 @@
 				<SimpleValue>AUN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Software reference</SimpleValue>
+				<SimpleValue>Ohjelmiston viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4266,7 +4266,7 @@
 				<SimpleValue>AUO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Software quality reference</SimpleValue>
+				<SimpleValue>Ohjelmiston laatuviite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4274,7 +4274,7 @@
 				<SimpleValue>AUP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consolidated orders' reference</SimpleValue>
+				<SimpleValue>Yhdistettyjen tilausten viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4282,7 +4282,7 @@
 				<SimpleValue>AUQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs binding ruling number</SimpleValue>
+				<SimpleValue>Tullin sitovan ennakkoratkaisun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4290,7 +4290,7 @@
 				<SimpleValue>AUR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs non-binding ruling number</SimpleValue>
+				<SimpleValue>Tullin ei-sitovan ennakkoratkaisun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4298,7 +4298,7 @@
 				<SimpleValue>AUS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Delivery route reference</SimpleValue>
+				<SimpleValue>Toimitusreitin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4306,7 +4306,7 @@
 				<SimpleValue>AUT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Net area supplier reference</SimpleValue>
+				<SimpleValue>Verkkoalueen toimittajan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4314,7 +4314,7 @@
 				<SimpleValue>AUU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Time series reference</SimpleValue>
+				<SimpleValue>Aikasarjan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4330,7 +4330,7 @@
 				<SimpleValue>AUW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Marketing plan identification number (MPIN)</SimpleValue>
+				<SimpleValue>Markkinointisuunnitelman tunnistenumero (MPIN)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4338,7 +4338,7 @@
 				<SimpleValue>AUX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Entity reference number, previous</SimpleValue>
+				<SimpleValue>Yhteisön aiempi viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4346,7 +4346,7 @@
 				<SimpleValue>AUY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>International Standard Industrial Classification (ISIC)</SimpleValue>
+				<SimpleValue>Kansainvälisen toimialaluokituksen (ISIC) koodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4354,7 +4354,7 @@
 				<SimpleValue>AUZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customs pre-approval ruling number</SimpleValue>
+				<SimpleValue>Tullin ennakkohyväksyntäpäätöksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4362,7 +4362,7 @@
 				<SimpleValue>AV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Account payable number</SimpleValue>
+				<SimpleValue>Ostoreskontran numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4370,7 +4370,7 @@
 				<SimpleValue>AVA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>First financial institution's transaction reference</SimpleValue>
+				<SimpleValue>Ensimmäisen rahoituslaitoksen tapahtumaviite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4378,7 +4378,7 @@
 				<SimpleValue>AVB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Product characteristics directory</SimpleValue>
+				<SimpleValue>Tuoteominaisuushakemisto</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4386,7 +4386,7 @@
 				<SimpleValue>AVC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Supplier's customer reference number</SimpleValue>
+				<SimpleValue>Toimittajan asiakasviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4394,7 +4394,7 @@
 				<SimpleValue>AVD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Inventory report request number</SimpleValue>
+				<SimpleValue>Varastoraporttipyynnön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4410,7 +4410,7 @@
 				<SimpleValue>AVF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Passenger reservation number</SimpleValue>
+				<SimpleValue>Matkustajan varausnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4418,7 +4418,7 @@
 				<SimpleValue>AVG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Slaughterhouse approval number</SimpleValue>
+				<SimpleValue>Teurastamon hyväksyntänumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4426,7 +4426,7 @@
 				<SimpleValue>AVH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Meat cutting plant approval number</SimpleValue>
+				<SimpleValue>Lihanleikkaamon hyväksyntänumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4434,7 +4434,7 @@
 				<SimpleValue>AVI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer travel service identifier</SimpleValue>
+				<SimpleValue>Asiakkaan matkapalvelun tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4442,7 +4442,7 @@
 				<SimpleValue>AVJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Export control classification number</SimpleValue>
+				<SimpleValue>Vientivalvonnan luokitusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4450,7 +4450,7 @@
 				<SimpleValue>AVK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Broker reference 3</SimpleValue>
+				<SimpleValue>Välittäjän viite 3</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4458,7 +4458,7 @@
 				<SimpleValue>AVL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignment information</SimpleValue>
+				<SimpleValue>Lähetyksen tiedot</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4466,7 +4466,7 @@
 				<SimpleValue>AVM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Goods item information</SimpleValue>
+				<SimpleValue>Tavaraerän tiedot</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4474,7 +4474,7 @@
 				<SimpleValue>AVN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Dangerous Goods information</SimpleValue>
+				<SimpleValue>Vaarallisten aineiden tiedot</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4482,7 +4482,7 @@
 				<SimpleValue>AVO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Pilotage services exemption number</SimpleValue>
+				<SimpleValue>Luotsauksesta vapautuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4498,7 +4498,7 @@
 				<SimpleValue>AVQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Place of packing approval number</SimpleValue>
+				<SimpleValue>Pakkauspaikan hyväksyntänumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4506,7 +4506,7 @@
 				<SimpleValue>AVR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Original Mandate Reference</SimpleValue>
+				<SimpleValue>Alkuperäisen valtakirjan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4522,7 +4522,7 @@
 				<SimpleValue>AVT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reservation station indentifier</SimpleValue>
+				<SimpleValue>Varausaseman tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4530,7 +4530,7 @@
 				<SimpleValue>AVU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Unique goods shipment identifier</SimpleValue>
+				<SimpleValue>Tavaralähetyksen yksilöllinen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4546,7 +4546,7 @@
 				<SimpleValue>AVW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Hash value</SimpleValue>
+				<SimpleValue>Tiivistearvo</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4554,7 +4554,7 @@
 				<SimpleValue>AVX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Movement reference number</SimpleValue>
+				<SimpleValue>Tullin viitenumero (MRN)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4562,7 +4562,7 @@
 				<SimpleValue>AVY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Economic Operators Registration and Identification Number</SimpleValue>
+				<SimpleValue>EORI-numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4570,7 +4570,7 @@
 				<SimpleValue>AVZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Local Reference Number</SimpleValue>
+				<SimpleValue>Paikallinen viitenumero (LRN)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4578,7 +4578,7 @@
 				<SimpleValue>AWA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Rate code number</SimpleValue>
+				<SimpleValue>Taksakoodin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4586,7 +4586,7 @@
 				<SimpleValue>AWB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Air waybill number</SimpleValue>
+				<SimpleValue>Lentorahtikirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4594,7 +4594,7 @@
 				<SimpleValue>AWC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Documentary credit amendment number</SimpleValue>
+				<SimpleValue>Remburssin muutoksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4602,7 +4602,7 @@
 				<SimpleValue>AWD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Advising bank's reference</SimpleValue>
+				<SimpleValue>Ilmoittavan pankin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4618,7 +4618,7 @@
 				<SimpleValue>AWF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Work item quantity determination</SimpleValue>
+				<SimpleValue>Työnimikkeen määrälaskenta</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4626,7 +4626,7 @@
 				<SimpleValue>AWG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Internal data process number</SimpleValue>
+				<SimpleValue>Sisäisen tietojenkäsittelyn numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4634,7 +4634,7 @@
 				<SimpleValue>AWH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Category of work reference</SimpleValue>
+				<SimpleValue>Työlajin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4642,7 +4642,7 @@
 				<SimpleValue>AWI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Policy form number</SimpleValue>
+				<SimpleValue>Vakuutuslomakkeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4650,7 +4650,7 @@
 				<SimpleValue>AWJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Net area</SimpleValue>
+				<SimpleValue>Verkkoalue</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4658,7 +4658,7 @@
 				<SimpleValue>AWK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Service provider</SimpleValue>
+				<SimpleValue>Palveluntarjoaja</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4666,7 +4666,7 @@
 				<SimpleValue>AWL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Error position</SimpleValue>
+				<SimpleValue>Virheen sijainti</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4674,7 +4674,7 @@
 				<SimpleValue>AWM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Service category reference</SimpleValue>
+				<SimpleValue>Palveluluokan viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4682,7 +4682,7 @@
 				<SimpleValue>AWN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Connected location</SimpleValue>
+				<SimpleValue>Liitetty sijainti</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4690,7 +4690,7 @@
 				<SimpleValue>AWO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Related party</SimpleValue>
+				<SimpleValue>Liittyvä osapuoli</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4698,7 +4698,7 @@
 				<SimpleValue>AWP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Latest accounting entry record reference</SimpleValue>
+				<SimpleValue>Viimeisimmän kirjanpitoviennin viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4722,7 +4722,7 @@
 				<SimpleValue>AWS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Hygienic Certificate number, national</SimpleValue>
+				<SimpleValue>Kansallisen hygieniatodistuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4730,7 +4730,7 @@
 				<SimpleValue>AWT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Administrative Reference Code</SimpleValue>
+				<SimpleValue>Hallinnollinen viitekoodi (ARC)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4738,7 +4738,7 @@
 				<SimpleValue>AWU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Pick-up sheet number</SimpleValue>
+				<SimpleValue>Noutolistan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4754,7 +4754,7 @@
 				<SimpleValue>AWW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Buyer's fund number</SimpleValue>
+				<SimpleValue>Ostajan rahastonumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4762,7 +4762,7 @@
 				<SimpleValue>AWX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Company trading account number</SimpleValue>
+				<SimpleValue>Yrityksen kaupankäyntitilin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4770,7 +4770,7 @@
 				<SimpleValue>AWY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reserved goods identifier</SimpleValue>
+				<SimpleValue>Varatun tavaran tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4778,7 +4778,7 @@
 				<SimpleValue>AWZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Handling and movement reference number</SimpleValue>
+				<SimpleValue>Käsittely- ja siirtosanoman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4786,7 +4786,7 @@
 				<SimpleValue>AXA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Instruction to despatch reference number</SimpleValue>
+				<SimpleValue>Lähetysohjeen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4794,7 +4794,7 @@
 				<SimpleValue>AXB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Instruction for returns number</SimpleValue>
+				<SimpleValue>Palautusohjeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4802,7 +4802,7 @@
 				<SimpleValue>AXC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Metered services consumption report number</SimpleValue>
+				<SimpleValue>Mitattujen palvelujen kulutusraportin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4810,7 +4810,7 @@
 				<SimpleValue>AXD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Order status enquiry number</SimpleValue>
+				<SimpleValue>Tilauksen tilakyselyn numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4818,7 +4818,7 @@
 				<SimpleValue>AXE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Firm booking reference number</SimpleValue>
+				<SimpleValue>Vahvistetun varauksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4826,7 +4826,7 @@
 				<SimpleValue>AXF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Product inquiry number</SimpleValue>
+				<SimpleValue>Tuotetiedustelun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4834,7 +4834,7 @@
 				<SimpleValue>AXG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Split delivery number</SimpleValue>
+				<SimpleValue>Jaetun toimituksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4842,7 +4842,7 @@
 				<SimpleValue>AXH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Service relation number</SimpleValue>
+				<SimpleValue>Palvelusuhteen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4850,7 +4850,7 @@
 				<SimpleValue>AXI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Serial shipping container code</SimpleValue>
+				<SimpleValue>SSCC-koodi (kuljetusyksikön sarjanumero)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4858,7 +4858,7 @@
 				<SimpleValue>AXJ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Test specification number</SimpleValue>
+				<SimpleValue>Testieritelmän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4866,7 +4866,7 @@
 				<SimpleValue>AXK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport status report number</SimpleValue>
+				<SimpleValue>Kuljetuksen tilaraportin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4874,7 +4874,7 @@
 				<SimpleValue>AXL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Tooling contract number</SimpleValue>
+				<SimpleValue>Työkalusopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4882,7 +4882,7 @@
 				<SimpleValue>AXM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Formula reference number</SimpleValue>
+				<SimpleValue>Kaavan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4890,7 +4890,7 @@
 				<SimpleValue>AXN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Pre-agreement number</SimpleValue>
+				<SimpleValue>Esisopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4898,7 +4898,7 @@
 				<SimpleValue>AXO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Product certification number</SimpleValue>
+				<SimpleValue>Tuotesertifioinnin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4906,7 +4906,7 @@
 				<SimpleValue>AXP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignment contract number</SimpleValue>
+				<SimpleValue>Kaupintasopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4914,7 +4914,7 @@
 				<SimpleValue>AXQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Product specification reference number</SimpleValue>
+				<SimpleValue>Tuote-eritelmän viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4922,7 +4922,7 @@
 				<SimpleValue>AXR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payroll deduction advice reference</SimpleValue>
+				<SimpleValue>Palkasta pidätyksen ilmoituksen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4930,7 +4930,7 @@
 				<SimpleValue>AXS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>TRACES party identification</SimpleValue>
+				<SimpleValue>TRACES-osapuolitunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4938,7 +4938,7 @@
 				<SimpleValue>BA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Beginning meter reading actual</SimpleValue>
+				<SimpleValue>Mittarin alkulukema, todellinen</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4954,7 +4954,7 @@
 				<SimpleValue>BD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bid number</SimpleValue>
+				<SimpleValue>Tarjouskilpailun tarjousnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4962,7 +4962,7 @@
 				<SimpleValue>BE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Beginning meter reading estimated</SimpleValue>
+				<SimpleValue>Mittarin alkulukema, arvioitu</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4970,7 +4970,7 @@
 				<SimpleValue>BH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>House bill of lading number</SimpleValue>
+				<SimpleValue>Huolitsijan konossementin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4978,7 +4978,7 @@
 				<SimpleValue>BM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bill of lading number</SimpleValue>
+				<SimpleValue>Konossementin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4986,7 +4986,7 @@
 				<SimpleValue>BN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignment identifier, carrier assigned</SimpleValue>
+				<SimpleValue>Rahdinkuljettajan antama lähetyksen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -4994,7 +4994,7 @@
 				<SimpleValue>BO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Blanket order number</SimpleValue>
+				<SimpleValue>Puitetilauksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5002,7 +5002,7 @@
 				<SimpleValue>BR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Broker or sales office number</SimpleValue>
+				<SimpleValue>Välittäjän tai myyntikonttorin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5018,7 +5018,7 @@
 				<SimpleValue>BTP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Battery and accumulator producer registration number</SimpleValue>
+				<SimpleValue>Paristo- ja akkutuottajan rekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5026,7 +5026,7 @@
 				<SimpleValue>BW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Blended with number</SimpleValue>
+				<SimpleValue>Sekoitukseen käytetyn erän numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5034,7 +5034,7 @@
 				<SimpleValue>CAS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>IATA Cargo Agent CASS Address number</SimpleValue>
+				<SimpleValue>IATA-rahtiasiamiehen CASS-osoitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5042,7 +5042,7 @@
 				<SimpleValue>CAT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Matching of entries, balanced</SimpleValue>
+				<SimpleValue>Vientien täsmäytys, tasapainossa</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5050,7 +5050,7 @@
 				<SimpleValue>CAU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Entry flagging</SimpleValue>
+				<SimpleValue>Vientien merkintä (liputus)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5058,7 +5058,7 @@
 				<SimpleValue>CAV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Matching of entries, unbalanced</SimpleValue>
+				<SimpleValue>Vientien täsmäytys, epätasapainossa</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5066,7 +5066,7 @@
 				<SimpleValue>CAW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Document reference, internal</SimpleValue>
+				<SimpleValue>Asiakirjan sisäinen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5074,7 +5074,7 @@
 				<SimpleValue>CAX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>European Value Added Tax identification</SimpleValue>
+				<SimpleValue>Eurooppalainen ALV-tunniste</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5082,7 +5082,7 @@
 				<SimpleValue>CAY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cost accounting document</SimpleValue>
+				<SimpleValue>Kustannuslaskennan tosite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5090,7 +5090,7 @@
 				<SimpleValue>CAZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Grid operator's customer reference number</SimpleValue>
+				<SimpleValue>Verkonhaltijan asiakasviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5098,7 +5098,7 @@
 				<SimpleValue>CBA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ticket control number</SimpleValue>
+				<SimpleValue>Lipun valvontanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5106,7 +5106,7 @@
 				<SimpleValue>CBB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Order shipment grouping reference</SimpleValue>
+				<SimpleValue>Tilauksen lähetysryhmittelyn viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5114,7 +5114,7 @@
 				<SimpleValue>CD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Credit note number</SimpleValue>
+				<SimpleValue>Hyvityslaskun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5122,7 +5122,7 @@
 				<SimpleValue>CEC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ceding company</SimpleValue>
+				<SimpleValue>Luovuttava yhtiö</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5130,7 +5130,7 @@
 				<SimpleValue>CED</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Debit letter number</SimpleValue>
+				<SimpleValue>Veloituskirjeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5138,7 +5138,7 @@
 				<SimpleValue>CFE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignee's further order</SimpleValue>
+				<SimpleValue>Vastaanottajan jälkimääräys</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5146,7 +5146,7 @@
 				<SimpleValue>CFF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Animal farm licence number</SimpleValue>
+				<SimpleValue>Eläintilan lupanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5154,7 +5154,7 @@
 				<SimpleValue>CFO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignor's further order</SimpleValue>
+				<SimpleValue>Lähettäjän jälkimääräys</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5162,7 +5162,7 @@
 				<SimpleValue>CG</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignee's order number</SimpleValue>
+				<SimpleValue>Vastaanottajan tilausnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5170,7 +5170,7 @@
 				<SimpleValue>CH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Customer catalogue number</SimpleValue>
+				<SimpleValue>Asiakkaan tuoteluettelon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5178,7 +5178,7 @@
 				<SimpleValue>CK</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cheque number</SimpleValue>
+				<SimpleValue>Sekin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5186,7 +5186,7 @@
 				<SimpleValue>CKN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Checking number</SimpleValue>
+				<SimpleValue>Tarkastusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5194,7 +5194,7 @@
 				<SimpleValue>CM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Credit memo number</SimpleValue>
+				<SimpleValue>Hyvitystositteen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5202,7 +5202,7 @@
 				<SimpleValue>CMR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Road consignment note number</SimpleValue>
+				<SimpleValue>CMR-rahtikirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5210,7 +5210,7 @@
 				<SimpleValue>CN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Carrier's reference number</SimpleValue>
+				<SimpleValue>Rahdinkuljettajan viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5218,7 +5218,7 @@
 				<SimpleValue>CNO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Charges note document attachment indicator</SimpleValue>
+				<SimpleValue>Kululaskelman liitemerkintä</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5234,7 +5234,7 @@
 				<SimpleValue>CP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Condition of purchase document number</SimpleValue>
+				<SimpleValue>Ostoehtoasiakirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5250,7 +5250,7 @@
 				<SimpleValue>CRN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport means journey identifier</SimpleValue>
+				<SimpleValue>Kuljetusvälineen matkan tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5258,7 +5258,7 @@
 				<SimpleValue>CS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Condition of sale document number</SimpleValue>
+				<SimpleValue>Myyntiehtoasiakirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5266,7 +5266,7 @@
 				<SimpleValue>CST</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Team assignment number</SimpleValue>
+				<SimpleValue>Tiimin tehtävänumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5282,7 +5282,7 @@
 				<SimpleValue>CU</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignment identifier, consignor assigned</SimpleValue>
+				<SimpleValue>Lähettäjän antama lähetyksen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5290,7 +5290,7 @@
 				<SimpleValue>CV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Container operators reference number</SimpleValue>
+				<SimpleValue>Konttioperaattorin viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5306,7 +5306,7 @@
 				<SimpleValue>CZ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cooperation contract number</SimpleValue>
+				<SimpleValue>Yhteistyösopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5314,7 +5314,7 @@
 				<SimpleValue>DA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Deferment approval number</SimpleValue>
+				<SimpleValue>Maksunlykkäysluvan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5322,7 +5322,7 @@
 				<SimpleValue>DAN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Debit account number</SimpleValue>
+				<SimpleValue>Veloitustilin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5330,7 +5330,7 @@
 				<SimpleValue>DB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Buyer's debtor number</SimpleValue>
+				<SimpleValue>Ostajan velallisnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5338,7 +5338,7 @@
 				<SimpleValue>DI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Distributor invoice number</SimpleValue>
+				<SimpleValue>Jakelijan laskunumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5370,7 +5370,7 @@
 				<SimpleValue>DR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Dock receipt number</SimpleValue>
+				<SimpleValue>Satamakuitin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5378,7 +5378,7 @@
 				<SimpleValue>EA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ending meter reading actual</SimpleValue>
+				<SimpleValue>Mittarin loppulukema, todellinen</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5386,7 +5386,7 @@
 				<SimpleValue>EB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Embargo permit number</SimpleValue>
+				<SimpleValue>Kauppasaartoluvan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5394,7 +5394,7 @@
 				<SimpleValue>ED</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Export declaration</SimpleValue>
+				<SimpleValue>Vienti-ilmoitus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5402,7 +5402,7 @@
 				<SimpleValue>EE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ending meter reading estimated</SimpleValue>
+				<SimpleValue>Mittarin loppulukema, arvioitu</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5410,7 +5410,7 @@
 				<SimpleValue>EEP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Electrical and electronic equipment producer registration</SimpleValue>
+				<SimpleValue>Sähkö- ja elektroniikkalaitteiden tuottajan rekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5418,7 +5418,7 @@
 				<SimpleValue>EI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Employer's identification number</SimpleValue>
+				<SimpleValue>Työnantajan tunnistenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5426,7 +5426,7 @@
 				<SimpleValue>EN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Embargo number</SimpleValue>
+				<SimpleValue>Kauppasaartonumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5434,7 +5434,7 @@
 				<SimpleValue>EQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Equipment number</SimpleValue>
+				<SimpleValue>Laitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5442,7 +5442,7 @@
 				<SimpleValue>ER</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Container/equipment receipt number</SimpleValue>
+				<SimpleValue>Kontin tai laitteen vastaanottokuitin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5450,7 +5450,7 @@
 				<SimpleValue>ERN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Exporter's reference number</SimpleValue>
+				<SimpleValue>Viejän viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5458,7 +5458,7 @@
 				<SimpleValue>ET</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Excess transportation number</SimpleValue>
+				<SimpleValue>Ylimääräisen kuljetuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5466,7 +5466,7 @@
 				<SimpleValue>EX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Export permit identifier</SimpleValue>
+				<SimpleValue>Vientiluvan tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5482,7 +5482,7 @@
 				<SimpleValue>FF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignment identifier, freight forwarder assigned</SimpleValue>
+				<SimpleValue>Huolitsijan antama lähetyksen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5490,7 +5490,7 @@
 				<SimpleValue>FI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>File line identifier</SimpleValue>
+				<SimpleValue>Tiedoston rivin tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5498,7 +5498,7 @@
 				<SimpleValue>FLW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Flow reference number</SimpleValue>
+				<SimpleValue>Tavaravirran viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5506,7 +5506,7 @@
 				<SimpleValue>FN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Freight bill number</SimpleValue>
+				<SimpleValue>Rahtilaskun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5514,7 +5514,7 @@
 				<SimpleValue>FO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Foreign exchange</SimpleValue>
+				<SimpleValue>Valuutanvaihto</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5522,7 +5522,7 @@
 				<SimpleValue>FS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Final sequence number</SimpleValue>
+				<SimpleValue>Viimeinen järjestysnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5530,7 +5530,7 @@
 				<SimpleValue>FT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Free zone identifier</SimpleValue>
+				<SimpleValue>Vapaa-alueen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5538,7 +5538,7 @@
 				<SimpleValue>FV</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>File version number</SimpleValue>
+				<SimpleValue>Tiedoston versionumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5546,7 +5546,7 @@
 				<SimpleValue>FX</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Foreign exchange contract number</SimpleValue>
+				<SimpleValue>Valuuttakauppasopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5554,7 +5554,7 @@
 				<SimpleValue>GA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Standard's number</SimpleValue>
+				<SimpleValue>Standardin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5562,7 +5562,7 @@
 				<SimpleValue>GC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Government contract number</SimpleValue>
+				<SimpleValue>Valtion sopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5570,7 +5570,7 @@
 				<SimpleValue>GD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Standard's code number</SimpleValue>
+				<SimpleValue>Standardin koodinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5578,7 +5578,7 @@
 				<SimpleValue>GDN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>General declaration number</SimpleValue>
+				<SimpleValue>Yleisilmoituksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5594,7 +5594,7 @@
 				<SimpleValue>HS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Harmonised system number</SimpleValue>
+				<SimpleValue>Harmonoidun järjestelmän (HS) nimike</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5602,7 +5602,7 @@
 				<SimpleValue>HWB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>House waybill number</SimpleValue>
+				<SimpleValue>Huolitsijan rahtikirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5618,7 +5618,7 @@
 				<SimpleValue>IB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>In bond number</SimpleValue>
+				<SimpleValue>Tullaamattoman tavaran valvontanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5626,7 +5626,7 @@
 				<SimpleValue>ICA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>IATA cargo agent code number</SimpleValue>
+				<SimpleValue>IATA-rahtiasiamiehen koodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5634,7 +5634,7 @@
 				<SimpleValue>ICE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Insurance certificate reference number</SimpleValue>
+				<SimpleValue>Vakuutustodistuksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5642,7 +5642,7 @@
 				<SimpleValue>ICO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Insurance contract reference number</SimpleValue>
+				<SimpleValue>Vakuutussopimuksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5650,7 +5650,7 @@
 				<SimpleValue>II</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Initial sample inspection report number</SimpleValue>
+				<SimpleValue>Ensinäytteen tarkastusraportin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5666,7 +5666,7 @@
 				<SimpleValue>INB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Intermediary broker</SimpleValue>
+				<SimpleValue>Välittävän meklarin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5674,7 +5674,7 @@
 				<SimpleValue>INN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Interchange number new</SimpleValue>
+				<SimpleValue>Uusi siirron numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5682,7 +5682,7 @@
 				<SimpleValue>INO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Interchange number old</SimpleValue>
+				<SimpleValue>Vanha siirron numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5690,7 +5690,7 @@
 				<SimpleValue>IP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Import permit identifier</SimpleValue>
+				<SimpleValue>Tuontiluvan tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5698,7 +5698,7 @@
 				<SimpleValue>IS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Invoice number suffix</SimpleValue>
+				<SimpleValue>Laskunumeron loppuliite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5722,7 +5722,7 @@
 				<SimpleValue>JB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Job number</SimpleValue>
+				<SimpleValue>Työn numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5730,7 +5730,7 @@
 				<SimpleValue>JE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ending job sequence number</SimpleValue>
+				<SimpleValue>Työn lopetusjärjestysnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5738,7 +5738,7 @@
 				<SimpleValue>LA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Shipping label serial number</SimpleValue>
+				<SimpleValue>Lähetysetiketin sarjanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5746,7 +5746,7 @@
 				<SimpleValue>LAN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Loading authorisation identifier</SimpleValue>
+				<SimpleValue>Lastausluvan tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5754,7 +5754,7 @@
 				<SimpleValue>LAR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Lower number in range</SimpleValue>
+				<SimpleValue>Numerovälin alaraja</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5762,7 +5762,7 @@
 				<SimpleValue>LB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Lockbox</SimpleValue>
+				<SimpleValue>Lockbox-palvelu</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5770,7 +5770,7 @@
 				<SimpleValue>LC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Letter of credit number</SimpleValue>
+				<SimpleValue>Remburssin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5786,7 +5786,7 @@
 				<SimpleValue>LO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Load planning number</SimpleValue>
+				<SimpleValue>Lastaussuunnitelman numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5794,7 +5794,7 @@
 				<SimpleValue>LRC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Reservation office identifier</SimpleValue>
+				<SimpleValue>Varaustoimiston tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5802,7 +5802,7 @@
 				<SimpleValue>LS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Bar coded label serial number</SimpleValue>
+				<SimpleValue>Viivakooditarran sarjanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5810,7 +5810,7 @@
 				<SimpleValue>MA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ship notice/manifest number</SimpleValue>
+				<SimpleValue>Lähetysilmoituksen tai manifestin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5818,7 +5818,7 @@
 				<SimpleValue>MB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Master bill of lading number</SimpleValue>
+				<SimpleValue>Master-konossementin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5850,7 +5850,7 @@
 				<SimpleValue>MR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Message recipient</SimpleValue>
+				<SimpleValue>Sanoman vastaanottaja</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5858,7 +5858,7 @@
 				<SimpleValue>MRN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Mailing reference number</SimpleValue>
+				<SimpleValue>Postitusosoitteen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5866,7 +5866,7 @@
 				<SimpleValue>MS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Message sender</SimpleValue>
+				<SimpleValue>Sanoman lähettäjä</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5874,7 +5874,7 @@
 				<SimpleValue>MSS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Manufacturer's material safety data sheet number</SimpleValue>
+				<SimpleValue>Valmistajan käyttöturvallisuustiedotteen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5882,7 +5882,7 @@
 				<SimpleValue>MWB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Master air waybill number</SimpleValue>
+				<SimpleValue>Master-lentorahtikirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5890,7 +5890,7 @@
 				<SimpleValue>NA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>North American hazardous goods classification number</SimpleValue>
+				<SimpleValue>Pohjoisamerikkalainen vaarallisten aineiden luokitusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5906,7 +5906,7 @@
 				<SimpleValue>OH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Current invoice number</SimpleValue>
+				<SimpleValue>Nykyisen laskun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5938,7 +5938,7 @@
 				<SimpleValue>OR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>General order number</SimpleValue>
+				<SimpleValue>Noutamattoman tullitavaran numero (general order)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5954,7 +5954,7 @@
 				<SimpleValue>PC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Production code</SimpleValue>
+				<SimpleValue>Tuotantokoodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5978,7 +5978,7 @@
 				<SimpleValue>PF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Prime contractor contract number</SimpleValue>
+				<SimpleValue>Pääurakoitsijan sopimusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -5986,7 +5986,7 @@
 				<SimpleValue>PI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Price list version number</SimpleValue>
+				<SimpleValue>Hinnaston versionumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6042,7 +6042,7 @@
 				<SimpleValue>PS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Purchase order number suffix</SimpleValue>
+				<SimpleValue>Ostotilausnumeron loppuliite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6050,7 +6050,7 @@
 				<SimpleValue>PW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Prior purchase order number</SimpleValue>
+				<SimpleValue>Aiemman ostotilauksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6074,7 +6074,7 @@
 				<SimpleValue>RC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Rail/road routing code</SimpleValue>
+				<SimpleValue>Rautatie- tai maantiereittikoodi</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6082,7 +6082,7 @@
 				<SimpleValue>RCN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Railway consignment note number</SimpleValue>
+				<SimpleValue>Rautatiekuljetuksen rahtikirjan (CIM) numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6090,7 +6090,7 @@
 				<SimpleValue>RE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Release number</SimpleValue>
+				<SimpleValue>Julkaisuversion numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6098,7 +6098,7 @@
 				<SimpleValue>REN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Consignment receipt identifier</SimpleValue>
+				<SimpleValue>Lähetyksen vastaanottokuitin tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6106,7 +6106,7 @@
 				<SimpleValue>RF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Export reference number</SimpleValue>
+				<SimpleValue>Vientiviitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6114,7 +6114,7 @@
 				<SimpleValue>RR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payer's financial institution transit routing No.(ACH transfers)</SimpleValue>
+				<SimpleValue>Maksajan rahalaitoksen reititysnumero (ACH-siirrot)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6122,7 +6122,7 @@
 				<SimpleValue>RT</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Payee's financial institution transit routing No.</SimpleValue>
+				<SimpleValue>Maksunsaajan rahalaitoksen reititysnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6130,7 +6130,7 @@
 				<SimpleValue>SA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sales person number</SimpleValue>
+				<SimpleValue>Myyntihenkilön numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6138,7 +6138,7 @@
 				<SimpleValue>SB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sales region number</SimpleValue>
+				<SimpleValue>Myyntialueen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6146,7 +6146,7 @@
 				<SimpleValue>SD</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sales department number</SimpleValue>
+				<SimpleValue>Myyntiosaston numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6162,7 +6162,7 @@
 				<SimpleValue>SEA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Allocated seat</SimpleValue>
+				<SimpleValue>Varattu istumapaikka</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6170,7 +6170,7 @@
 				<SimpleValue>SF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ship from</SimpleValue>
+				<SimpleValue>Lähetyspaikan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6178,7 +6178,7 @@
 				<SimpleValue>SH</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous highest schedule number</SimpleValue>
+				<SimpleValue>Edellisen kauden viimeisimmän aikataulun numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6186,7 +6186,7 @@
 				<SimpleValue>SI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>SID (Shipper's identifying number for shipment)</SimpleValue>
+				<SimpleValue>SID-numero (laivaajan lähetystunnus)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6194,7 +6194,7 @@
 				<SimpleValue>SM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Sales office number</SimpleValue>
+				<SimpleValue>Myyntikonttorin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6202,7 +6202,7 @@
 				<SimpleValue>SN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment seal identifier</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen sinetin tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6210,7 +6210,7 @@
 				<SimpleValue>SP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Scan line</SimpleValue>
+				<SimpleValue>Skannausrivin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6218,7 +6218,7 @@
 				<SimpleValue>SQ</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Equipment sequence number</SimpleValue>
+				<SimpleValue>Laitteen järjestysnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6226,7 +6226,7 @@
 				<SimpleValue>SRN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Shipment reference number</SimpleValue>
+				<SimpleValue>Lähetyksen viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6242,7 +6242,7 @@
 				<SimpleValue>STA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Station reference number</SimpleValue>
+				<SimpleValue>Aseman viitenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6250,7 +6250,7 @@
 				<SimpleValue>SW</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Swap order number</SimpleValue>
+				<SimpleValue>Vaihtotilauksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6266,7 +6266,7 @@
 				<SimpleValue>TB</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Trucker's bill of lading</SimpleValue>
+				<SimpleValue>Kuorma-autoliikenteen rahtikirja</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6274,7 +6274,7 @@
 				<SimpleValue>TCR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Terminal operator's consignment reference</SimpleValue>
+				<SimpleValue>Terminaalioperaattorin lähetysviite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6282,7 +6282,7 @@
 				<SimpleValue>TE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Telex message number</SimpleValue>
+				<SimpleValue>Teleksisanoman numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6290,7 +6290,7 @@
 				<SimpleValue>TF</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transfer number</SimpleValue>
+				<SimpleValue>Siirtonumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6298,7 +6298,7 @@
 				<SimpleValue>TI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>TIR carnet number</SimpleValue>
+				<SimpleValue>TIR-carnet’n numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6306,7 +6306,7 @@
 				<SimpleValue>TIN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport instruction number</SimpleValue>
+				<SimpleValue>Kuljetusohjeen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6314,7 +6314,7 @@
 				<SimpleValue>TL</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Tax exemption licence number</SimpleValue>
+				<SimpleValue>Verovapausluvan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6338,7 +6338,7 @@
 				<SimpleValue>UAR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Upper number of range</SimpleValue>
+				<SimpleValue>Numerovälin yläraja</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6354,7 +6354,7 @@
 				<SimpleValue>UCN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Unique consignment reference number</SimpleValue>
+				<SimpleValue>Lähetyksen yksilöllinen viitenumero (UCR)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6362,7 +6362,7 @@
 				<SimpleValue>UN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>United Nations Dangerous Goods identifier</SimpleValue>
+				<SimpleValue>YK-numero (vaaralliset aineet)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6370,7 +6370,7 @@
 				<SimpleValue>UO</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Ultimate customer's order number</SimpleValue>
+				<SimpleValue>Loppuasiakkaan tilausnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6378,7 +6378,7 @@
 				<SimpleValue>URI</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Uniform Resource Identifier</SimpleValue>
+				<SimpleValue>URI-tunniste (Uniform Resource Identifier)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6394,7 +6394,7 @@
 				<SimpleValue>VC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Vendor contract number</SimpleValue>
+				<SimpleValue>Toimittajan sopimusnumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6402,7 +6402,7 @@
 				<SimpleValue>VGR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment gross mass verification reference</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen bruttomassan varmennuksen (VGM) viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6410,7 +6410,7 @@
 				<SimpleValue>VM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Vessel identifier</SimpleValue>
+				<SimpleValue>Aluksen tunnus</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6426,7 +6426,7 @@
 				<SimpleValue>VON</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Voyage number</SimpleValue>
+				<SimpleValue>Matkan numero (merimatka)</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6434,7 +6434,7 @@
 				<SimpleValue>VOR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Transport equipment gross mass verification order reference</SimpleValue>
+				<SimpleValue>Kuljetuslaitteen bruttomassan varmennustilauksen viite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6442,7 +6442,7 @@
 				<SimpleValue>VP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Vendor product number</SimpleValue>
+				<SimpleValue>Toimittajan tuotenumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6458,7 +6458,7 @@
 				<SimpleValue>VS</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Vendor order number suffix</SimpleValue>
+				<SimpleValue>Toimittajan tilausnumeron loppuliite</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6482,7 +6482,7 @@
 				<SimpleValue>WE</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Warehouse entry number</SimpleValue>
+				<SimpleValue>Tullivarastoonpanon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6490,7 +6490,7 @@
 				<SimpleValue>WM</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Weight agreement number</SimpleValue>
+				<SimpleValue>Painosopimuksen numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6498,7 +6498,7 @@
 				<SimpleValue>WN</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Well number</SimpleValue>
+				<SimpleValue>Kaivon numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6506,7 +6506,7 @@
 				<SimpleValue>WR</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Warehouse receipt number</SimpleValue>
+				<SimpleValue>Varastokuitin numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6522,7 +6522,7 @@
 				<SimpleValue>WY</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Rail waybill number</SimpleValue>
+				<SimpleValue>Rautatierahtikirjan numero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6530,7 +6530,7 @@
 				<SimpleValue>XA</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Company/place registration number</SimpleValue>
+				<SimpleValue>Yrityksen tai toimipaikan rekisterinumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6538,7 +6538,7 @@
 				<SimpleValue>XC</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Cargo control number</SimpleValue>
+				<SimpleValue>Rahdin valvontanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
@@ -6546,7 +6546,7 @@
 				<SimpleValue>XP</SimpleValue>
 			</Value>
 			<Value ColumnRef="name">
-				<SimpleValue>Previous cargo control number</SimpleValue>
+				<SimpleValue>Edellinen rahdin valvontanumero</SimpleValue>
 			</Value>
 		</Row>
 		<Row>
